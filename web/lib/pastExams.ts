@@ -65,12 +65,12 @@ function toRows(files: PastExamFile[]): PastExamRow[] {
     else row.answers.push({ label: answerLabel(file.kind), file });
     rows.set(file.subject, row);
   }
-  // "영어_정답" 하나가 "영어A형"·"영어B형" 문제에 공통으로 쓰이는 경우 그 줄들에 붙인다.
+  // "영어_정답" 하나가 "영어A형"·"영어B형" 문제에 공통으로 쓰이는 경우 그 줄들에 붙인다. 형별 해설이 따로 있어도 공통 정답은 붙인다.
   for (const [subject, row] of rows) {
     if (row.question || row.combined || !row.answers.length) continue;
-    const forms = [...rows.values()].filter((other) => other !== row && other.question && !other.answers.length && other.subject.startsWith(subject));
+    const forms = [...rows.values()].filter((other) => other !== row && other.question && !other.answers.some((answer) => answer.file.kind.startsWith("정답")) && other.subject.startsWith(subject));
     if (!forms.length) continue;
-    for (const form of forms) form.answers = [...row.answers];
+    for (const form of forms) form.answers = [...row.answers, ...form.answers];
     rows.delete(subject);
   }
   for (const row of rows.values()) row.answers.sort((x, y) => answerOrder(x.file.kind) - answerOrder(y.file.kind));
