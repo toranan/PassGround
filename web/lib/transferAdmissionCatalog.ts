@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { asksSchoolCoverage, asksToeic, asksWrittenOnly, englishTestMatches, isNonSchoolWord, ruleEnglishTest, trackMatches, writtenOnlyMatches, type EnglishTestInfo } from "@/lib/transferRuleFilters";
+import { asksPublishedGuideList, asksSchoolCoverage, asksToeic, asksWrittenOnly, englishTestMatches, isNonSchoolWord, ruleEnglishTest, trackMatches, writtenOnlyMatches, type EnglishTestInfo } from "@/lib/transferRuleFilters";
 import { detectTransferField, detectWrittenSubject, isFieldAbbreviation, scopeMatchesField, writtenSubjectsInclude, type TransferField } from "@/lib/transferFieldQuery";
 import { admissionScopeStatus, basicPlanNotice, documentBasisSummary, isBasicPlan, missingAdmissionEvidence, noAdmissionDocument, normalizeTransferUniversityName } from "@/lib/transferDocumentPolicy";
 import {
@@ -53,6 +53,8 @@ export type TransferCatalogAnswer = {
   coverageCount: number;
   matchedRuleCount: number;
   grounded: boolean;
+  /** 자료 보유 현황 답이다. 원문 근거(페이지)를 따로 모으지 않는다. */
+  coverageOnly?: boolean;
 };
 
 type SourceDocumentRow = {
@@ -939,6 +941,52 @@ function schoolCoverageAnswer(
     coverageCount: coverage,
     matchedRuleCount: 0,
     grounded: coverage > 0,
+    coverageOnly: true,
+  };
+}
+
+function guideListLabel(document: SourceDocumentRow): string {
+  const campus = document.campus?.trim() ?? "";
+  if (!campus || campus === "전체" || document.university.includes(campus)) return document.university;
+  return `${document.university} ${campus}캠퍼스`;
+}
+
+// "지금 공개된 모집요강"처럼 학교 없이 목록을 물으면 검색 대신 확보한 문서 전체를 최종 요강·사전 안내로 나눠 답한다.
+// 검색 상위 몇 건만 보고 답하면 학교가 빠지고, 최종 요강을 기본계획으로 잘못 말할 수 있다.
+function publishedGuideListAnswer(documents: SourceDocumentRow[], year: number): TransferCatalogAnswer {
+  const main = documents.filter((document) => document.admission_year === year && !isSupplementDocument(document));
+  const sortLabels = (rows: SourceDocumentRow[]) => uniqueStrings(rows.map(guideListLabel)).sort((a, b) => a.localeCompare(b, "ko"));
+  const finals = sortLabels(main.filter((document) => !isBasicPlan(document)));
+  const preliminary = sortLabels(main.filter(isBasicPlan));
+  const lines: string[] = [];
+  if (finals.length) {
+    lines.push(`${year}학년도 최종 모집요강을 확보한 학교 ${finals.length}곳:`, ...finals.map((label) => `- ${label}`));
+  }
+  if (preliminary.length) {
+    if (lines.length) lines.push("");
+    lines.push(
+      `최종 모집요강은 아직이고 기본계획·사전 안내만 확보한 학교 ${preliminary.length}곳(최종 모집요강에서 바뀔 수 있음):`,
+      ...preliminary.map((label) => `- ${label}`)
+    );
+  }
+  if (!lines.length) {
+    return {
+      answer: noAdmissionDocument(`${year}학년도`),
+      admissionYear: year,
+      coverageCount: 0,
+      matchedRuleCount: 0,
+      grounded: false,
+      coverageOnly: true,
+    };
+  }
+  lines.push("", "목록에 없는 학교는 아직 자료를 확보하지 못한 곳이다. 대학이 공개하지 않았다는 뜻은 아니다.");
+  return {
+    answer: lines.join("\n"),
+    admissionYear: year,
+    coverageCount: finals.length + preliminary.length,
+    matchedRuleCount: 0,
+    grounded: true,
+    coverageOnly: true,
   };
 }
 
@@ -1068,6 +1116,25 @@ export async function collectTransferFieldEvidence(params: {
   };
 }
 
+// 학교 이름 없이 확보한 모집요강 목록을 물을 때만 답한다. 학교가 들어 있으면 그 학교 현황 경로로 보낸다.
+export async function answerPublishedGuideList(admin: SupabaseClient, question: string): Promise<TransferCatalogAnswer | null> {
+  if (explicitUniversities(question).length) return null;
+  const { data, error } = await admin
+    .from("ai_source_documents")
+    .select("id,university,campus,admission_year,document_type,title,source_url,verified_at,metadata")
+    .eq("exam_slug", "transfer")
+    .eq("review_status", "verified")
+    .eq("lifecycle_status", "active");
+  if (error) {
+    if (isMissingCatalogError(error.message || "")) return null;
+    throw new Error(error.message);
+  }
+  const documents = selectAuthoritativeDocuments((data as SourceDocumentRow[] | null) ?? []);
+  if (!documents.length) return null;
+  const year = explicitAdmissionYear(question) ?? Math.max(...documents.map((document) => document.admission_year));
+  return publishedGuideListAnswer(documents, year);
+}
+
 export async function tryAnswerTransferCatalogQuestion(params: {
   admin: SupabaseClient;
   question: string;
@@ -1091,6 +1158,9 @@ export async function tryAnswerTransferCatalogQuestion(params: {
 
   // "왜 이 앱에 강원대는 없어?"처럼 자료 보유 여부를 물으면 그 학교의 확보 현황을 답한다.
   const coverageSchools = explicitUniversities(params.question);
+  if (!coverageSchools.length && asksPublishedGuideList(params.question)) {
+    return publishedGuideListAnswer(documents, explicitAdmissionYear(params.question) ?? currentAdmissionYear);
+  }
   if (coverageSchools.length && asksSchoolCoverage(params.question)) {
     return schoolCoverageAnswer(coverageSchools, documents, currentAdmissionYear);
   }

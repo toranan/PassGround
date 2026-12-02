@@ -50,6 +50,17 @@ function fail(message) {
   throw new Error(message);
 }
 
+// 배치 하나가 일시적인 연결 끊김(fetch failed 등)으로 실패해도 적재 전체가 멈추지 않게 몇 번 다시 보낸다.
+// upsert는 멱등이라 같은 배치를 다시 보내도 안전하다.
+async function withRetry(label, run, attempts = 3) {
+  for (let attempt = 1; ; attempt += 1) {
+    const result = await run();
+    if (!result.error || attempt >= attempts) return result;
+    console.warn(`- ${label} 실패(${attempt}/${attempts}): ${result.error.message} → 다시 시도`);
+    await new Promise((resolve) => setTimeout(resolve, 2000 * attempt));
+  }
+}
+
 function requireString(value, label) {
   const normalized = typeof value === "string" ? value.trim() : "";
   if (!normalized) fail(`${label}이(가) 필요합니다.`);
@@ -303,11 +314,16 @@ function pageLabel(start, end = start) {
 }
 
 function sourcePrefix(document, pages, heading) {
-  return `[출처: ${document.admissionYear}학년도 ${document.university} ${document.title} / PDF ${pages} / 섹션: ${heading}]`;
+  // 최종 요강 제목은 보통 "2027학년도 OO대학교 …"로 시작하므로 학년도·학교명을 겹쳐 쓰지 않는다.
+  const title = document.title.startsWith(`${document.admissionYear}학년도`)
+    ? document.title
+    : `${document.admissionYear}학년도 ${document.university} ${document.title}`;
+  return `[출처: ${title} / PDF ${pages} / 섹션: ${heading}]`;
 }
 
+// 반영하지 않는 요소(0%)는 "면접 0%, 실기 0%"처럼 문장을 늘리기만 하므로 뺀다.
 function formatWeight(label, value) {
-  return value === null || value === undefined ? "" : `${label} ${Number(value).toFixed(Number(value) % 1 ? 2 : 0)}%`;
+  return value === null || value === undefined || Number(value) === 0 ? "" : `${label} ${Number(value).toFixed(Number(value) % 1 ? 2 : 0)}%`;
 }
 
 export function buildTransferKnowledgeUnits(manifest) {
@@ -346,6 +362,9 @@ export function buildTransferKnowledgeUnits(manifest) {
     const finalWeights = [
       formatWeight("필기", rule.finalWrittenWeight),
       formatWeight("서류", rule.finalDocumentWeight),
+      // 우선선발(건국대 70%, 중앙대 30%)처럼 자격시험 실적을 따로 반영하는 전형
+      // 용인대 단증·KPGA 회원처럼 실적 이름이 정해져 있으면 그 이름으로 쓴다.
+      formatWeight(rule.metadata.qualification ?? "자격실적", rule.metadata.finalQualificationWeight ?? null),
       formatWeight("면접", rule.finalInterviewWeight),
       formatWeight("실기", rule.finalPracticalWeight),
       formatWeight("전적대학", rule.metadata.finalPriorUniversityWeight ?? null),
@@ -360,7 +379,7 @@ export function buildTransferKnowledgeUnits(manifest) {
       rule.stage1WrittenWeight === null ? "" : `1단계는 필기시험 ${rule.stage1WrittenWeight}%를 반영한다.`,
       rule.stage1SelectionMinMultiple === null || rule.stage1SelectionMaxMultiple === null
         ? ""
-        : `1단계 합격자는 최종선발인원의 ${rule.stage1SelectionMinMultiple}~${rule.stage1SelectionMaxMultiple}배수를 선발한다.`,
+        : `1단계 합격자는 최종선발인원의 ${rule.stage1SelectionMinMultiple === rule.stage1SelectionMaxMultiple ? rule.stage1SelectionMinMultiple : `${rule.stage1SelectionMinMultiple}~${rule.stage1SelectionMaxMultiple}`}배수를 선발한다.`,
       finalWeights.length ? `최종 단계는 ${finalWeights.join(", ")}를 반영한다.` : "",
       rule.englishToeicMin === null
         ? ""
@@ -427,6 +446,34 @@ export function buildTransferKnowledgeUnits(manifest) {
     const specialText = specialQuotas.length
       ? ` 특별전형 모집인원은 ${specialQuotas.map(([label, count]) => `${label} ${count}명`).join(", ")}이다.`
       : "";
+    // 서울대처럼 일반편입을 아예 뽑지 않는 학교는 '일반편입 0명'(올해만 0명)과 구분한다.
+    // 인하대처럼 일반편입을 단과대학 계열 단위로 뽑고 학과별로는 '최대 모집 가능 인원'만 있으면, 학과 문장에 계열 인원과 상한을 함께 적는다.
+    const generalLabel = program.metadata.generalUnit;
+    const generalUnit = generalLabel ? manifest.programs.find((row) => row.major.startsWith(`${generalLabel}(`)) : null;
+    const generalMax = Number.isInteger(program.metadata.generalMax) ? `(이 모집단위 최대 ${program.metadata.generalMax}명)` : "";
+    const generalText = document.metadata.generalTransferOffered === false
+      ? "일반편입 미실시"
+      : generalUnit && program.general === 0 && generalUnit.general > 0
+        ? `일반편입은 ${generalLabel}로 ${generalUnit.general}명${generalMax}`
+        : `일반편입 ${program.general}명`;
+    // 경기대 글로벌어문학부처럼 일반편입만 전공별이고 학사·특별전형은 학부 단위로 함께 뽑으면, 전공 문장에 학부 인원을 적는다.
+    const sharedLabel = program.metadata.bachelorAndSpecialUnit;
+    const sharedUnit = sharedLabel ? manifest.programs.find((row) => row.major.startsWith(`${sharedLabel}(`)) : null;
+    const sharedSpecial = Object.entries(sharedUnit?.metadata.specialQuotas ?? {}).filter(([, count]) => Number(count) > 0);
+    // 이화여대처럼 계열 단위로 뽑되 모집단위별 상한이 있으면, 계열 인원을 학과 인원으로 오해하지 않게 상한을 함께 적는다.
+    // 광운대 컴퓨터정보공학부처럼 상한이 두세 전공 합산이면 그 사실을 덧붙여 전공별 상한으로 읽히지 않게 한다.
+    const sharedMax = program.metadata.bachelorMaxShared ? `, ${program.metadata.bachelorMaxShared}` : "";
+    const bachelorMax = Number.isInteger(program.metadata.bachelorMax) ? `(이 모집단위 최대 ${program.metadata.bachelorMax}명${sharedMax})` : "";
+    // 연세대처럼 단과대학 인원이 '8명 내외'·'1명 이내'로만 정해져 있으면 그 표현을 붙여 정확한 인원으로 읽히지 않게 한다.
+    const qualifierOf = (row) => (row?.metadata.bachelorQualifier ? ` ${row.metadata.bachelorQualifier}` : "");
+    const bachelorText = sharedUnit && program.bachelor === 0 && sharedUnit.bachelor > 0
+      ? `학사편입은 ${sharedLabel}로 ${sharedUnit.bachelor}명${qualifierOf(sharedUnit)}${bachelorMax}`
+      : `학사편입 ${program.bachelor}명${program.bachelor > 0 ? qualifierOf(program) : ""}`;
+    const sharedSpecialText = sharedSpecial.length
+      ? ` 특별전형은 ${sharedLabel}로 모집한다(${sharedSpecial.map(([label, count]) => `${label} ${count}명`).join(", ")}).`
+      : "";
+    // 고려대 경영대학·간호대학처럼 대학 단위로 뽑으면 대학명과 모집단위명이 같으므로 한 번만 쓴다.
+    const unitName = program.college === program.major ? program.major : `${program.college} ${program.major}`;
     units.push({
       ...base,
       unitKey: `program:${program.college}:${program.major}`,
@@ -438,7 +485,7 @@ export function buildTransferKnowledgeUnits(manifest) {
       generalCount: program.general,
       bachelorCount: program.bachelor,
       nursingNightCount: program.nursingNight,
-      content: `${prefix}\n${document.university} ${campusLabel}${program.college} ${program.major}(${program.category})의 모집인원은 일반편입 ${program.general}명, 학사편입 ${program.bachelor}명, ${nursing}이다.${specialText}`,
+      content: `${prefix}\n${document.university} ${campusLabel}${unitName}(${program.category})의 모집인원은 ${generalText}, ${bachelorText}, ${nursing}이다.${specialText}${sharedSpecialText}`,
       sourcePages: [program.sourcePage],
       metadata: { ...program.metadata },
     });
@@ -595,11 +642,13 @@ async function syncManifest(manifest, units, embeddingResult) {
 
   for (let start = 0; start < unitRows.length; start += DATABASE_UPSERT_BATCH_SIZE) {
     const batch = unitRows.slice(start, start + DATABASE_UPSERT_BATCH_SIZE);
-    const { error: unitError } = await admin.from("transfer_knowledge_units").upsert(batch, {
-      onConflict: "document_id,unit_key,chunk_index",
-    });
+    const batchNumber = Math.floor(start / DATABASE_UPSERT_BATCH_SIZE) + 1;
+    const { error: unitError } = await withRetry(`transfer_knowledge_units ${batchNumber}번 배치`, () =>
+      admin.from("transfer_knowledge_units").upsert(batch, {
+        onConflict: "document_id,unit_key,chunk_index",
+      })
+    );
     if (unitError) {
-      const batchNumber = Math.floor(start / DATABASE_UPSERT_BATCH_SIZE) + 1;
       fail(`transfer_knowledge_units ${batchNumber}번 배치 upsert 실패: ${unitError.message}`);
     }
   }

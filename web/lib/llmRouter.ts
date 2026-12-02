@@ -4,7 +4,8 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { generateStructuredJson, generateText, streamText } from "@/lib/aiRag";
 import { buildCoachingTopicGuides } from "@/lib/coachingTopics";
 import { buildMockExamCoachingPrompts, type MockExamReference } from "@/lib/mockExamCoaching";
-import { collectSchoolEvidence, collectTransferFieldEvidence, tryAnswerTransferCatalogQuestion, type EvidenceSource } from "@/lib/transferAdmissionCatalog";
+import { answerPublishedGuideList, collectSchoolEvidence, collectTransferFieldEvidence, tryAnswerTransferCatalogQuestion, type EvidenceSource } from "@/lib/transferAdmissionCatalog";
+import { asksPublishedGuideList } from "@/lib/transferRuleFilters";
 import { selectAnswerCitations, type AnswerCitation } from "@/lib/answerCitations";
 
 type HistoryMessage = { role: "user" | "assistant"; text: string };
@@ -92,7 +93,7 @@ export async function planWithRouter(question: string, history: HistoryMessage[]
 
 export type RoutedResult = { request: RoutedRequest; answer: string | null; grounded: boolean; sources?: EvidenceSource[] };
 
-async function runRequest(admin: SupabaseClient, request: RoutedRequest, history: HistoryMessage[]): Promise<RoutedResult> {
+async function runRequest(admin: SupabaseClient, request: RoutedRequest, history: HistoryMessage[], question: string): Promise<RoutedResult> {
   if (request.kind === "counseling") return { request, answer: null, grounded: false };
   if (request.kind === "field_search" && request.fieldKeywords.length) {
     // 계열 찾기는 중간 요약 없이 학교별 원문을 그대로 넘긴다.
@@ -123,9 +124,17 @@ async function runRequest(admin: SupabaseClient, request: RoutedRequest, history
       return { request, answer: `${found}${missing}`.trim(), grounded: evidence.schools.length > 0, sources: evidence.sources };
     }
   }
+  // "지금 공개된 모집요강"처럼 학교 없이 목록을 물으면 검색 대신 확보한 문서 전체 목록을 넘긴다.
+  // 분배기가 질문을 바꿔 써도 놓치지 않게 원래 질문으로도 확인한다.
+  if (asksPublishedGuideList(request.query) || asksPublishedGuideList(question)) {
+    const list = await answerPublishedGuideList(admin, request.query);
+    if (list) return { request, answer: list.answer, grounded: list.grounded };
+  }
   // 학교 없이 조건으로 여러 학교를 찾는 질문은 기존 구조화 조회를 쓴다.
   const result = await tryAnswerTransferCatalogQuestion({ admin, question: request.query, historyMessages: history });
   if (!result?.grounded) return { request, answer: result?.answer ?? null, grounded: false };
+  // 자료 보유 현황(학교 목록)은 원문 근거가 필요 없다. 수십 개 학교 원문을 모으지 않는다.
+  if (result.coverageOnly) return { request, answer: result.answer, grounded: true };
   // 조회 결과에 나온 학교의 원문 조각은 답변 근거 페이지를 고르는 데만 쓴다.
   const listedSchools = [...new Set(result.answer.match(/[가-힣]{2,12}대학교/g) ?? [])];
   const evidence = listedSchools.length ? await collectSchoolEvidence({ admin, universities: listedSchools }) : null;
@@ -166,8 +175,12 @@ export async function answerWithRouter(params: {
 }): Promise<RouterAnswer> {
   const history = params.history ?? [];
   const plan = await planWithRouter(params.question, history);
+  // 분배기가 목록 질문을 상담으로만 분류해도 확보 문서 목록 조회는 반드시 넣는다.
+  if (asksPublishedGuideList(params.question) && !plan.requests.some((request) => request.kind !== "counseling")) {
+    plan.requests.push({ kind: "admission_lookup", query: params.question, universities: [], fieldLabel: null, fieldKeywords: [] });
+  }
   const [results, mockReferences] = await Promise.all([
-    Promise.all(plan.requests.map((request) => runRequest(params.admin, request, history))),
+    Promise.all(plan.requests.map((request) => runRequest(params.admin, request, history, params.question))),
     plan.coachingTopics.includes("mock_exam") ? loadMockExamReferences(params.admin) : Promise.resolve([]),
   ]);
 

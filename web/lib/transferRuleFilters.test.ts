@@ -3,7 +3,7 @@ import { readdir, readFile } from "node:fs/promises";
 import { test } from "node:test";
 import { buildTransferKnowledgeUnits, parseManifest } from "../scripts/ingest-transfer-manifest.mjs";
 // @ts-expect-error Node's native TypeScript test runner requires the explicit extension.
-import { asksSchoolCoverage, asksWrittenOnly, englishTestMatches, isNonSchoolWord, ruleEnglishTest, trackMatches } from "./transferRuleFilters.ts";
+import { asksPublishedGuideList, asksSchoolCoverage, asksWrittenOnly, englishTestMatches, isNonSchoolWord, ruleEnglishTest, trackMatches } from "./transferRuleFilters.ts";
 
 type Unit = { unitType: string; university: string; metadata: Record<string, unknown>; category: string | null };
 
@@ -100,4 +100,28 @@ test("학교 자료가 앱에 있는지 묻는 질문을 알아본다", () => {
   assert.equal(asksSchoolCoverage("달력에 강원대 왜 안나와"), true);
   assert.equal(asksSchoolCoverage("강원대 수의학과 필기 과목 알려줘"), false);
   assert.equal(asksSchoolCoverage("강원대 면접 있어?"), false);
+});
+
+test("학교 없이 공개된 모집요강 목록을 묻는 질문만 목록 답으로 보낸다", () => {
+  for (const question of [
+    "지금 공개된 모집요강",
+    "현재 공개된 2027학년도 편입학 모집요강 목록",
+    "모집요강 나온 학교 어디야",
+    "요강 뭐뭐 나왔어?",
+    "어디어디 요강 나왔어",
+    "앱에 있는 모집요강 다 알려줘",
+    "확보한 모집요강 목록",
+    "모집요강 몇 개 나왔어?",
+  ]) {
+    assert.equal(asksPublishedGuideList(question), true, question);
+  }
+  for (const question of [
+    "공개된 모집요강 중에 토익 보는 곳",
+    "수학만 보는 학교 요강 나온 곳",
+    "모집요강 공개되면 알려줘",
+    "편입 공부 어떻게 시작해?",
+    "필기 없는 학교 알려줘",
+  ]) {
+    assert.equal(asksPublishedGuideList(question), false, question);
+  }
 });

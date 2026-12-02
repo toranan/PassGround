@@ -69,6 +69,22 @@ export function writtenOnlyMatches(row: { final_written_weight: number | null })
   return Number(row.final_written_weight ?? 0) >= 100;
 }
 
+// "지금 공개된 모집요강", "요강 나온 학교 어디야"처럼 학교 없이 확보한 모집요강 목록을 묻는 질문.
+// "공개된 요강 중 토익 보는 곳"처럼 조건이 붙으면 조건 검색으로 보낸다.
+export function asksPublishedGuideList(question: string): boolean {
+  const compact = question.replace(/\s+/g, "");
+  if (!/(모집요강|요강|기본계획)/.test(compact)) return false;
+  if (/(수학|영어|토익|토플|텝스|필기|면접|서류|실기|학점|전적대|반영|비율|과목|인원|티오|자격|학과|계열|전형료|마감|접수|날짜|합격)/.test(compact)) return false;
+  // 분배기가 "현재 공개된 2027학년도 편입학 모집요강"처럼 학년도를 끼워 넣어도 잡히게 사이 글자를 조금 허용한다.
+  return /(공개|발표|확보|게시)(된|한|되어있는|돼있는).{0,12}(모집요강|요강|기본계획)/.test(compact)
+    || /(공개|발표|확보)(된|한)(학교|대학|곳)/.test(compact)
+    || /(나온|올라온|뜬|있는).{0,12}(모집요강|요강|기본계획)/.test(compact)
+    || /(모집요강|요강|기본계획)(이|가|은|는|만)?(나온|나왔|올라온|뜬|공개된|발표된|있는)(학교|대학|곳|데)/.test(compact)
+    || /(모집요강|요강|기본계획)(목록|리스트|현황|전체|다)/.test(compact)
+    || /(어디|어느학교|어느대학|몇개|몇곳|몇군데|뭐뭐).*(모집요강|요강|기본계획).*(나왔|공개|떴|발표|올라)/.test(compact)
+    || /(모집요강|요강|기본계획).*(어디|몇개|몇곳|몇군데|뭐뭐).*(나왔|공개|떴|발표|올라|있)/.test(compact);
+}
+
 // "왜 이 어플에 강원대는 없어?", "강원대 자료 있어?"처럼 학교 자료가 서비스에 있는지 묻는 질문
 export function asksSchoolCoverage(question: string): boolean {
   const compact = question.replace(/\s+/g, "");
