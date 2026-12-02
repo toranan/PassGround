@@ -1,0 +1,39 @@
+{
+  "kind": "schedule_notice",
+  "document": {
+    "examSlug": "transfer",
+    "university": "광운대학교",
+    "campus": "전체",
+    "admissionYear": 2027,
+    "documentType": "일정 사전 안내",
+    "title": "2027학년도 편입학전형 필답고사 일정(예정) 사전 안내",
+    "sourceFile": null,
+    "sourceUrl": null,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-10-29T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "publicationStage": "schedule_notice",
+      "publishedOn": null,
+      "publisher": "광운대학교 입학처",
+      "notice": "일정은 예정이며 대학 사정에 따라 변경될 수 있다. 모집단위별 고사시간·고사장소·입실시간은 2027학년도 편입학 모집요강에서 확인해야 한다.",
+      "extractionScope": "입학처 공지의 필답고사 일자만. 일정 전용 문서라 지식 적재 대상이 아니고 달력 반영에만 쓴다."
+    }
+  },
+  "scheduleEvents": [
+    {
+      "key": "written-exam",
+      "audience": "전체 지원자",
+      "label": "필답고사",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-13",
+      "endsOn": null,
+      "displayText": "2027. 1. 13.(수) (예정)",
+      "details": "고사시간·고사장소·입실시간은 추후 발표되는 모집요강에서 안내.",
+      "sourcePage": null,
+      "metadata": { "precision": "day", "factStatus": "provisional" }
+    }
+  ]
+}

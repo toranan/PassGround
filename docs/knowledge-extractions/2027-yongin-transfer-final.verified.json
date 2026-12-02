@@ -1,0 +1,1249 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "용인대학교",
+    "campus": "전체",
+    "admissionYear": 2027,
+    "documentType": "최종 모집요강",
+    "title": "2027학년도 용인대학교 편입학 모집요강",
+    "sourceFile": "253923_2026112624_01.pdf",
+    "sourceUrl": null,
+    "sha256": "f896ffa103c266a82cf7bfab5e426339ba5603d3c8728ed92fdd9fd5aa72fcaf",
+    "fileSizeBytes": 574145,
+    "pageCount": 39,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-11-26T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "final",
+      "pdfCreatedOn": "2026-11-25",
+      "admissionsHomepage": "https://ipsi.yongin.ac.kr",
+      "tableExtraction": "PyMuPDF get_text + 3·4·5·6·26쪽 렌더링 육안 대조, 모집인원 소계 행(일반 287·학사 25·농어촌 9·특성화고 8·의료인력 3·재외국민 α)과 행 합계 대조, 일정 요일 검산",
+      "supersedes": null,
+      "basicPlanNote": "서비스에 적재된 2027 용인대학교 기본계획·일정·공지가 없어 대체할 문서가 없다.",
+      "noWrittenExam": "자체 필기고사가 없고 면접·실기·TOEIC·단증·회원증으로 선발한다.",
+      "sourceErrata": [
+        "32쪽 장학금 안내의 학과지정장학금은 동양무예학과(택견), 무도스포츠학과(씨름), 문화재학과처럼 2027학년도에 이름이 바뀐 옛 학과명을 그대로 쓴다.",
+        "17쪽 의료인력 제출서류의 계절학기 성적 미반영 안내가 같은 내용으로 두 번 적혀 있다."
+      ],
+      "notice": "본 요강에 명시되지 않은 사항은 관련 법령, 관련 지침, 본교의 편입학 사정원칙 및 대학입학전형관리위원회가 정하는 결정에 의한다."
+    }
+  },
+  "sections": [
+    {
+      "key": "changes",
+      "heading": "주요 변경사항",
+      "pageStart": 5,
+      "pageEnd": 5,
+      "content": "2027학년도 용인대학교 편입학의 주요 변경사항은 다음과 같다. 골프학과가 골프학부(골프, 골프매니지먼트 전공)로 바뀌었고 반영비율이 2026학년도 전적대학 성적 50%·면접고사 40%·회원증 10%에서 전적대학 성적 40%·면접고사 40%·KPGA/KLPGA 회원 증명 20%로 바뀌었다. 편입생의 전(과)부가 2026학년도에는 불가했으나 2027학년도부터 2개 학기 이상의 과정을 수료한 뒤 가능하다. 모집단위 이름도 동양무예학과·무도스포츠학과는 무도학과로, 산업환경보건학과는 보건환경안전학과로, AI학부는 AI융합학부로, 생명과학과는 바이오생명공학과로, 문화재학과는 문화유산학과로 바뀌었다."
+    },
+    {
+      "key": "quota",
+      "heading": "모집단위 및 모집인원",
+      "pageStart": 3,
+      "pageEnd": 4,
+      "content": "2027학년도 용인대학교 편입학 모집인원은 정원 내 일반편입 287명과 정원 외 학사편입 25명, 농어촌학생 9명, 특성화고교출신자 8명, 의료인력 3명이며, 재외국민(전 교육과정 이수자, 북한이탈주민)은 정원 제한 없이 뽑아 총계는 332명+α다. 의료인력 편입학은 물리치료학과 4학년 편입이고 나머지는 3학년 편입이다. 무도대학은 유도학과 10명(학사 2명), 유도경기지도학과 5명(학사 1명), 무도학과 15명(레슬링 4명, 복싱 4명, 검도 2명, 용무도 4명, 택견 1명, 학사편입은 학과 단위 2명), 태권도학과 겨루기 및 품새 11명(학사 3명), 경호학과 9명(학사 1명)을 뽑는다. 체육과학대학은 스포츠레저학과 13명(학사 1명, 농어촌 1명), 체육학과 21명(학사 1명), 골프학부 11명(골프·골프매니지먼트 구분 없이, 학사 1명)이다. 문화예술대학 예능 모집단위는 무용과 8명(학사 1명), 미디어디자인학과 9명(학사 1명, 특성화고 1명), 회화학과 7명, 연극학과 연기 11명(학사 1명, 특성화고 1명), 국악과 12명(현악·관악·성악·타악 구분 없이), 실용음악과 보컬 3명·작곡 1명·기악(피아노, 기타, 베이스, 드럼 구분 없이) 5명, 영화영상학과 8명(특성화고 1명)이다. 인문사회 계열은 경영학과 15명(학사 1명, 농어촌 2명, 특성화고 1명), 관광경영학과 9명(학사 1명), 경찰행정학과 18명(학사 1명, 농어촌 2명), 중국학과 12명(학사 1명), 사회복지학과 6명(학사 1명), 문화콘텐츠학과 5명(농어촌 1명)이다. 자연과학 계열은 보건환경안전학과 10명(학사 1명, 농어촌 1명), AI융합학부 17명(AI·빅데이터 구분 없이, 학사 2명, 특성화고 3명), 바이오생명공학과 11명, 식품조리학부 11명(식품영양·외식조리 구분 없이, 학사 1명, 특성화고 1명), 물리치료학과 5명(학사 1명, 농어촌 1명, 의료인력 3명), 문화유산학과 9명(농어촌 1명)이다. 무도대학과 체육과학대학은 면접고사, 문화예술대학 예능 모집단위는 실기고사를 치른다. 일반편입과 학사편입은 서로 중복 지원할 수 있지만 일반편입과 다른 정원 외 편입학 사이에는 중복 지원할 수 없고, 전형별로 한 모집단위만 고를 수 있다. 일부 모집단위는 전공별 인원 없이 전공 구분 없이 석차순으로 뽑는다."
+    },
+    {
+      "key": "schedule-overview",
+      "heading": "입학전형 일정",
+      "pageStart": 5,
+      "pageEnd": 5,
+      "content": "입학원서 접수는 2026년 12월 1일(화) 10:00부터 12월 9일(수) 18:00까지 유웨이어플라이(uwayapply.com)에서 인터넷으로만 받는다. 면접·실기 전형일은 2027년 1월 14일(목)부터 1월 15일(금)까지이며 지원자별 자세한 일정과 시간대는 2027년 1월 8일(금) 입학관리실 홈페이지에 공고한다. 서류제출 기간은 2027년 1월 11일(월)부터 1월 25일(월) 17:00까지이며 입학관리실로 등기우편을 보내고 1월 25일(월) 발송분까지 인정한다. 최초 합격자 발표는 2027년 2월 5일(금) 15:00 이후 입학관리실 홈페이지에서 하고, 합격통지서와 등록금고지서를 출력해 2월 11일(목) 09:00부터 2월 12일(금) 13:00까지 등록한다. 충원 합격자 발표는 2월 12일(금)부터 2월 18일(목) 18:00까지이며 등록 마감은 2월 19일(금) 15:00이다. 면접·실기 일정과 시간대는 바꿀 수 없고, 면접·실기 전형 지원자가 불참하면 불합격이다. 지원자 수에 따라 전형 기간이 늘거나 줄 수 있고 일정은 학교 사정으로 바뀔 수 있다."
+    },
+    {
+      "key": "selection-weights",
+      "heading": "전형요소별 반영비율",
+      "pageStart": 6,
+      "pageEnd": 6,
+      "content": "총점은 모두 200점이다. 일반·농어촌학생·특성화고교출신자 편입학은 모집단위별로 반영비율이 다르다. 유도학과·유도경기지도학과·태권도학과는 전적대학 성적 40%, 면접고사 40%, 단증 20%이고, 무도학과·경호학과와 스포츠레저학과·체육학과는 전적대학 성적 60%, 면접고사 40%다. 골프학부는 전적대학 성적 40%, 면접고사 40%, KPGA/KLPGA 회원 증명 20%다. 무용과·미디어디자인학과·회화학과·연극학과·국악과·실용음악과는 전적대학 성적 60%, 실기고사 40%이고 영화영상학과는 전적대학 성적 60%, 실기고사 40%(구술실기)다. 인문사회·자연과학 계열은 전적대학 성적 40%, 공인외국어 성적(ETS TOEIC) 60%다. 학사편입은 모든 모집단위가 전적대학 성적 40%, ETS TOEIC 60%이고 면접·실기가 없다. 의료인력 편입학(물리치료학과)도 전적대학 성적 40%, ETS TOEIC 60%다. 재외국민 편입학은 전 모집단위 서류 100%이며 서류상 지원 자격에 미달하면 불합격이다. 유도학과·유도경기지도학과는 단증이 없어도 지원할 수 있고 3단 이상 40점, 2단 30점, 초단 20점을 주며 대한유도회 발급 단증(대단증, 소단증)만 인정한다. 태권도학과도 단증 없이 지원할 수 있고 4단 이상 40점, 3단 30점, 2단 20점, 1단 10점을 주며 국기원 발급 단증만 인정하고 품증은 인정하지 않는다. 골프학부는 KPGA/KLPGA 회원이 아니어도 지원할 수 있고 정회원 40점, 준회원 30점을 준다. ETS TOEIC 정기시험 성적만 인정(국외 취득, 군대·기업체 등 별도 기관 성적 불인정)하며 2025. 3. 1.~2026. 12. 27. 응시 성적에 한한다. 최저점은 없지만 성적이 없으면 지원할 수 없다."
+    },
+    {
+      "key": "selection-method",
+      "heading": "학생선발 방법 및 동점자 처리",
+      "pageStart": 9,
+      "pageEnd": 9,
+      "content": "모집단위별 총점 석차순으로 선발한다. 전적대학 성적표에는 평점평균이 반드시 적혀 있어야 하고, 서류제출 마감일까지 확정되지 않은 성적(계절학기 등)은 전적대학 성적에 반영하지 않지만 수료·졸업 예정 학점 같은 지원자격 판단에는 인정한다. 외국대학 출신자의 전적대학 성적은 외국인 등 서류전형위원회 심의로 정한다. 동점자는 일반·농어촌학생·특성화고교출신자 중 유도학과·유도경기지도학과·태권도학과가 전적대학 성적, 면접고사 성적, 4년제 대학교 졸업(재학)자, 취득학점이 많은 자, 최종 학기 평점평균이 높은 자, 단증의 단이 높은 자 순이다. 그 밖의 면접·실기 실시 학과는 전적대학 성적, 면접(실기)고사 성적, 4년제 졸업(재학)자, 취득학점, 최종 학기 평점평균 순이고, 면접·실기 미실시 학과는 ETS TOEIC, 전적대학 성적, 4년제 졸업(재학)자, 취득학점, 최종 학기 평점평균 순이다. 학사·의료인력 편입학은 ETS TOEIC, 전적대학 성적, 취득학점, 최종 학기 평점평균 순이다. 결원은 예비순위자 중 성적순으로 충원한다. 면접·실기고사 불참자, 서류 미제출자, 자격 미달자는 성적과 관계없이 불합격이다."
+    },
+    {
+      "key": "application",
+      "heading": "원서접수 및 유의사항",
+      "pageStart": 7,
+      "pageEnd": 8,
+      "content": "원서는 2026년 12월 1일(화) 10:00부터 12월 9일(수) 18:00까지 용인대학교 입학관리실 홈페이지(ipsi.yongin.ac.kr)를 거쳐 유웨이어플라이에서 지원자 본인 명의로 접수한다. 최근 3개월 내 증명사진 파일이 필요하다. 전형료를 결제하면 수험번호가 나오고 접수가 끝나며 이후 취소·변경·환불은 안 된다. 접수 후 우편발송용 봉투표지를 출력해 서류봉투에 붙여 등기우편으로 보낸다. 학사편입은 일반편입이나 다른 특별전형과 복수지원할 수 있지만 일반편입과 다른 특별전형 사이 복수지원은 안 되고, 전형별로 한 모집단위만 고른다. 출신 학과와 관계없이 지원할 수 있고 전적대학이 2개 이상이면 지원자격을 충족하는 1개 대학을 입력한다. 본교 재학생·휴학생·제적생은 지원할 수 없다(이수학점이 없는 제적생은 예외 가능, 학사편입은 본교 졸업생 지원 가능). 전적대학 재학·휴학 상태로 합격하면 2027년 2월 28일 전까지 전적대학 제적(자퇴)을 마쳐야 하며 이중 학적이면 입학이 취소된다. 편입생도 2개 학기 이상 수료한 뒤 전(과)부를 할 수 있다. 첨단기기를 이용한 부정행위는 불합격 처리한다."
+    },
+    {
+      "key": "eligibility-general",
+      "heading": "일반 편입학 지원자격",
+      "pageStart": 10,
+      "pageEnd": 10,
+      "content": "일반 편입학(3학년)은 다음 중 하나에 해당하면 지원할 수 있다. 국내 4년제 대학(방송통신대학교, 산업대학교, 원격대 등 포함)에서 2학년 또는 4학기 이상 수료(예정)하고 65학점 이상 취득(예정)한 자로, 계절학기 학점은 인정하되 학기 수에는 넣지 않는다. 국내 2·3년제 전문대학 졸업(예정)자, 교육부 지정 84개 전문대학 간호과 4년제 과정에서 2학년 또는 4학기 이상 수료하고 65학점 이상 취득한 자(전공심화과정 제외)도 지원할 수 있다. 학점은행제는 전문학사·학사학위 취득(예정)자와 학사학위 과정 70학점 이상 취득자가 지원할 수 있다. 외국대학은 국내 4년제에 준하는 정규대학에서 2학년(4학기) 이상 수료(예정)하고 학사학위 최저 학점의 4년제 1/2, 5년제 2/5, 6년제 1/3, 영국식 3년제 2/3 이상을 취득(예정)한 자와 외국 전문대학 전문학사 취득(예정)자가 지원할 수 있다. 본교 재학생, 휴학생, 제적생은 지원할 수 없다."
+    },
+    {
+      "key": "eligibility-bachelor",
+      "heading": "학사 편입학 지원자격",
+      "pageStart": 12,
+      "pageEnd": 12,
+      "content": "학사 편입학(3학년)은 국내·외 대학 학사학위 취득(예정)자, 학점은행제 학사학위 취득(예정)자, 독학학위제 학사학위 취득(예정)자가 지원할 수 있다. 출신 학과와 관계없이 지원할 수 있고 본교 졸업생도 지원할 수 있다. 학점인정법에 따른 학사학위 취득 예정자는 2027년 2월까지 학위를 받아야 하며 학력인정증명서로 대신할 수 없다. 전 모집단위가 전적대학 성적 40%와 ETS TOEIC 60%로 뽑고 TOEIC 성적이 없으면 지원할 수 없다."
+    },
+    {
+      "key": "eligibility-rural",
+      "heading": "농어촌학생 편입학 지원자격",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "농어촌학생 편입학(3학년)은 일반 편입학 지원자격을 갖추고 다음 유형 중 하나에 해당해야 한다. 유형 Ⅰ은 농어촌지역(읍·면, 도서·벽지) 중·고등학교에서 중학교 입학일부터 고등학교 졸업일까지 전 과정을 연속으로 이수하고 6년 동안 부·모·학생 모두 농어촌지역에 거주한 자다. 유형 Ⅱ는 농어촌지역 초·중·고등학교 12년 전 과정을 연속으로 이수하고 그 기간 본인이 농어촌지역에 거주한 자다. 재학·거주 기간은 연속된 연수만 인정하고 고교 졸업일까지 해당 지역에 거주해야 한다. 과학·외국어·예술·체육·국제 계열 특목고, 마이스터고, 검정고시 출신자와 학교생활기록부가 없는 자는 지원할 수 없다. 재학 중이나 졸업 후 동으로 개편돼도 읍·면으로 인정하며, 2개 이상 학교에 다녔으면 모두 농어촌 소재여야 한다(같은 읍·면일 필요는 없음). 부모가 이혼했으면 이혼 시점부터 졸업까지 부모 중 1인과 농어촌에 거주하면 인정한다. 모집인원은 스포츠레저학과 1명, 경영학과 2명, 경찰행정학과 2명, 문화콘텐츠학과 1명, 보건환경안전학과 1명, 물리치료학과 1명, 문화유산학과 1명으로 총 9명이다."
+    },
+    {
+      "key": "eligibility-specialized",
+      "heading": "특성화고교출신자 편입학 지원자격",
+      "pageStart": 15,
+      "pageEnd": 15,
+      "content": "특성화고교출신자 편입학(3학년)은 일반 편입학 지원자격을 갖추고, 특성화 고등학교 3개 학년(6개 학기) 졸업자로서 지원학과와 같은 계열의 기준학과를 이수했거나 해당 모집단위 교과와 유사한 전문교과를 30단위 이상 이수한 자가 지원할 수 있다. 마이스터고, 인문계고 직업과정 위탁생, 종합고 일반계 과정, 대안학교, 과학·외국어·예술·체육·국제 계열 특목고, 검정고시, 고등기술학교 출신자와 학교생활기록부가 없는 자는 지원할 수 없고, 신입학이 아니면 특성화고 1학년 1학기 성적부터 있어야 한다. 모집인원은 미디어디자인학과 1명, 연극학과 1명, 영화영상학과 1명, 경영학과 1명, AI융합학부 3명, 식품조리학부 1명으로 총 8명이다. 동일계열 기준학과 예시는 미디어디자인학과가 디자인과·만화애니메이션과·영상제작과·정보처리과 등, 연극학과가 공예과·문화콘텐츠과·미용과·방송통신과 등, 영화영상학과가 디자인과·문화콘텐츠과·방송통신과·정보컴퓨터과 등, 경영학과가 경영·사무과·관광과·금융과·유통과·회계정보과 등, AI융합학부가 기계과·전기과·전자과·정보처리과·컴퓨터응용과 등, 식품조리학부가 식품가공과·조리·식음료과다."
+    },
+    {
+      "key": "eligibility-medical",
+      "heading": "의료인력 편입학(4학년) 지원자격",
+      "pageStart": 17,
+      "pageEnd": 17,
+      "content": "의료인력 편입학은 물리치료학과 4학년 편입으로 3명을 뽑는다. 국내 3년제 전문대학 물리치료과 전문학사학위 졸업(예정)자로서 물리치료사 면허증 취득(예정)자가 지원할 수 있고 본교 재학생·휴학생·제적생은 지원할 수 없다. 전적대학 성적 40%와 ETS TOEIC 60%로 뽑으며 TOEIC 성적이 없으면 지원할 수 없다. 물리치료사 면허증(취득자) 또는 합격증(취득예정자) 원본을 내야 한다. 편입한 학과의 전공 이수학점을 포함한 졸업학점을 모두 채워야 졸업하므로 학업 성취도에 따라 재학 기간이 2개 학기를 넘을 수 있다. 전적대학 인정학점은 98학점, 본교 취득학점은 32학점(전공 20학점 이상)이다."
+    },
+    {
+      "key": "eligibility-overseas",
+      "heading": "재외국민 편입학 지원자격",
+      "pageStart": 18,
+      "pageEnd": 19,
+      "content": "재외국민 편입학은 정원 제한 없이 서류 100%로 뽑는다. 일반 편입학 지원자격을 갖추고, 국외에서 우리나라 초·중등 교육에 상응하는 교육과정을 전부 이수한 재외국민 및 귀화 허가를 받은 결혼이주민(전 교육과정 이수자) 또는 교육감이 12년 이상 국내 학교 교육과정 수료에 상응하는 학력을 인정한 북한이탈주민이 지원할 수 있다. 전 교육과정 이수자는 초·중·고 졸업증명서(아포스티유 또는 영사확인), 출생일부터의 출입국사실증명, 사실증명 발급열람 신청 위임장, 여권 사본을 내고, 북한이탈주민은 북한이탈주민등록확인서와 학력확인서·검정고시 합격증명서·국내 고교 졸업증명서 중 하나를 낸다."
+    },
+    {
+      "key": "documents",
+      "heading": "제출서류",
+      "pageStart": 11,
+      "pageEnd": 19,
+      "content": "공통으로 입학원서(인터넷 접수 후 출력)와 전적대학 성적증명서를 낸다. 성적증명서에는 총 취득학점, 전체 평균평점, 전체 백분위가 적혀 있어야 하고, 서류제출 마감일(2027. 1. 25.)까지 확정된 성적만 반영하며 2026학년도 동계 계절학기 성적이 그때까지 확정되지 않으면 반영하지 않는다. 전적대학이 2개 이상이면 인정받으려는 대학의 성적을 낸다. 학위과정에 따라 4년제 졸업(예정)자와 2·3년제 전문대 졸업(예정)자는 졸업(예정)증명서, 4년제 수료(예정)자와 4년제 전문대 간호학과 수료(예정)자는 수료(예정)증명서(발급 불가 시 본교 수료예정 확인서), 학점은행제는 국가평생교육진흥원 발행 학위수여(예정)증명서 또는 학점인정증명서(70학점 이상)를 낸다. TOEIC 반영 모집단위와 학사·의료인력 지원자는 ETS TOEIC 성적증명서(원본 또는 사본)를 반드시 낸다. 유도학과·유도경기지도학과·태권도학과 지원자는 해당 시 단증(원서접수 때 단증번호 입력 필수), 골프학부 지원자는 해당 시 KPGA/KLPGA 정회원·준회원 증명서를 낸다. 특성화고교출신자는 고등학교 학교생활기록부를, 농어촌학생은 지원자격 확인서와 유형별로 가족관계증명서·주민등록초본·중고(또는 초중고) 학교생활기록부를 추가로 낸다. 서류는 원본이 원칙이며 원서 접수일(2026. 12. 1.) 이후 발급분만 인정한다(졸업·수료자는 발급일 제한 없음). 외국대학 출신자는 아포스티유 또는 영사확인을 받은 졸업(재학)·성적증명서, 외국대학 출신자 지원 자격확인서, 졸업요구학점·성적산출기준 증빙, 학력조회 동의서를 내고, 중국 대학 출신자는 학신망·학위망 학력 인증보고서를 낸다. 서류는 2027년 1월 11일(월)부터 1월 25일(월) 17:00까지 (우)17092 경기도 용인시 처인구 용인대학로 134 용인대학교 대학본부 1층 입학관리실로 등기우편 발송하며 1월 25일 발송분까지 인정한다. 도착 여부는 원서접수 업체 홈페이지에서 확인할 수 있다."
+    },
+    {
+      "key": "toeic",
+      "heading": "ETS TOEIC 반영 방법",
+      "pageStart": 20,
+      "pageEnd": 20,
+      "content": "공인외국어 성적은 ETS TOEIC만 반영하며 60%(120점)를 환산표로 준다. TOEIC 990점은 120점이고 5점 내려갈 때마다 1점씩 줄어 900점 102점, 800점 82점, 700점 62점, 600점 42점, 500점 22점, 400점 2점이며 395점 이하는 1점이다. ETS TOEIC 정기시험 성적만 인정(국외 취득, 군대·기업체 등 별도 기관 성적 불인정)하며 2025. 3. 1.~2026. 12. 27. 응시 성적에 한한다. 최저점은 없지만 성적이 없으면 지원할 수 없다. 원서접수는 12월 9일에 끝나지만 TOEIC은 12월 27일 응시분까지 인정되고 성적표는 서류제출 기간에 낸다."
+    },
+    {
+      "key": "prior-gpa",
+      "heading": "전적대학 성적 반영 방법",
+      "pageStart": 21,
+      "pageEnd": 21,
+      "content": "전적대학 성적 환산점수는 [{(평점평균 ÷ 평점만점) × 50} + 50] × (전적대학 성적 본교 반영 총점 ÷ 100)으로 계산한다. 반영 총점은 40% 반영 모집단위가 80점, 60% 반영 모집단위가 120점이다. 예를 들어 평점 4.0/4.5인 지원자가 경영학과(40%, 80점)에 지원하면 {(4.0 ÷ 4.5) × 50 + 50} × 0.8 = 75.56점이다. 전적대학 성적은 최종 1개 대학 성적만 반영하되, 편입 후 바로 휴학해 현재 대학 성적이 없으면 편입 전 대학 성적을 반영한다."
+    },
+    {
+      "key": "practical",
+      "heading": "실기고사(문화예술대학)",
+      "pageStart": 22,
+      "pageEnd": 24,
+      "content": "실기고사는 2027년 1월 14일(목)~15일(금) 중 지원자별로 지정되며 배점은 0~80점이다. 무용과는 순수무용(한국무용, 현대무용, 발레)이나 실용무용(재즈댄스, 스트릿댄스, 엔터테인먼트댄스 등) 개인 작품을 발표하고, 작품곡은 USB에 2분 이내 1곡만 담는다. 복장은 긴팔 검정 레오타드와 검정 타이즈(현대무용은 라운드 네크라인 긴팔과 검정 발목 타이즈)이고 소도구는 전통춤만 허용하며 분장·액세서리·네일아트는 금지다. 미디어디자인학과는 고사 당일 주제에 맞춰 켄트지 4절에 포스터 디자인(타이포 포함)을 3시간 동안 하며 채색 재료는 제한이 없지만 라이터·스프레이·컴퍼스·자·이젤·콜라주 등 입체 표현은 쓸 수 없다. 회화학과는 제시된 사진 3개 중 하나 묘사 또는 주제(단어) 3개 중 하나 자유 표현을 켄트지 8절에 2시간 30분 동안 한다. 연극학과는 3분 이내 자유연기(2분 이내)와 특기(노래, 춤, 악기연주, 마임, 아크로바틱 등 1분 이내)이며 검은색 상·하의를 입는다. 국악과는 현악·관악·성악·타악 모두 자유곡 1곡을 반주 없이 암보로 연주·가창하고 악기는 본인이 가져온다. 영화영상학과는 고사 당일 받은 A4 1장 분량 시나리오를 분석해 장면화 방법을 3분 이내로 구술한다(구술실기). 실용음악과 보컬은 자유곡 1곡(무반주 또는 MR, 3분 이내), 작곡은 자작곡 1곡을 업라이트 피아노나 어쿠스틱 기타로 연주(악보·MR 불가), 기악은 피아노(비치된 업라이트 피아노)·기타(일렉트릭 또는 어쿠스틱, 개인 이펙터 불가)·베이스·드럼(비치된 드럼, 개인 페달·스틱 가능) 자유곡 1곡(3분 이내)이며 모두 암보, 연주자 대동 불가다."
+    },
+    {
+      "key": "interview",
+      "heading": "면접고사",
+      "pageStart": 25,
+      "pageEnd": 25,
+      "content": "면접고사는 무도대학과 체육과학대학 일반·농어촌·특성화 지원자가 치르며 2027년 1월 14일(목)~15일(금) 중 지원자별로 지정된다. 기본소양(인성 및 태도, 사고력, 표현력) 1문항 0~40점과 전공적성(이해력, 논리성, 표현력) 1문항 0~40점으로 총 80점이다. 수험표와 신분증(주민등록증, 운전면허증, 모바일 신분증, 여권)을 지참해야 한다. 면접 중 수험번호, 성명, 전적대학명, 부모의 직업·직장 등 사회적·경제적 지위를 드러내면 불이익을 받을 수 있고, 상품명이나 로고가 없는 단정한 복장을 입어야 하며 대기실과 고사장에서 휴대폰·스마트워치를 쓸 수 없다."
+    },
+    {
+      "key": "fee",
+      "heading": "전형료 및 환불",
+      "pageStart": 26,
+      "pageEnd": 27,
+      "content": "전형료는 면접·실기고사 실시 학과의 일반·농어촌학생·특성화고교출신자 편입학이 85,000원(기본전형료 35,000원 + 면접·실기 전형료 45,000원 + 접수 수수료 5,000원), 면접·실기 미실시 학과와 학사·의료인력·재외국민 편입학이 40,000원(기본전형료 35,000원 + 수수료 5,000원)이다. 원서접수 후에는 단순변심, 지원자격 미달, 면접·실기 불참(타 대학 일정 중복 포함)이어도 환불하지 않는다. 질병·사고로 입원하거나 천재지변으로 면접·실기에 응시할 수 없으면 2027년 1월 13일(수) 15:00까지 입학관리실 홈페이지(지원 서비스 → 전형료 환불 신청)나 방문으로 증빙과 함께 신청해 수수료를 뺀 전형료 전액을 돌려받는다. 전형 후 수입·지출 잔액은 2027년 4월 30일 이전 공지 기간에 납부액에 비례해 돌려준다."
+    },
+    {
+      "key": "results-registration",
+      "heading": "합격자 발표·등록·충원",
+      "pageStart": 29,
+      "pageEnd": 29,
+      "content": "최초 합격자는 2027년 2월 5일(금) 15:00 이후 입학관리실 홈페이지(ipsi.yongin.ac.kr)에 발표하고 등록기간은 2월 11일(목) 09:00~2월 12일(금) 13:00이며 가상계좌로 등록금을 낸다. 충원 합격자는 1·2차는 홈페이지에 게시하고 3·4·5차는 개별 전화로 통보하며, 발표는 2월 12일(금)부터 2월 18일(목) 18:00까지, 등록 마감은 2월 19일(금) 15:00이다. 예비순위는 최초 합격자 발표 때 공개되며 3회 통화까지 연락이 안 되면 다음 순위로 넘어간다. 다른 대학 합격으로 등록을 취소하려면 홈페이지의 등록 포기 신청으로 환불을 신청하며, 2027년 2월 28일까지는 등록금 전액을, 3월 1일부터는 규정에 따라 일부를 공제하고 돌려준다. 환불 신청 시점부터 불합격 처리되어 취소할 수 없다."
+    },
+    {
+      "key": "final-documents-credits",
+      "heading": "최종합격자 제출서류 및 인정학점",
+      "pageStart": 30,
+      "pageEnd": 30,
+      "content": "예정증명서를 낸 합격자는 2027년 2월 19일(금) 15:00까지 학위증명서·졸업증명서·수료증명서·최종 성적증명서(외국대학은 아포스티유·영사확인본)를 입학관리실로 내야 하며 기한 안에 도착하지 않으면 입학이 취소된다. 졸업이수학점은 130학점이며 3학년 일반·특별전형 편입은 전적대학 65학점 인정에 본교 65학점(전공 33학점 이상), 학사 편입은 67학점 인정에 본교 63학점(전공 33학점 이상), 4학년 의료인력 편입은 98학점 인정에 본교 32학점(전공 20학점 이상)을 이수한다."
+    },
+    {
+      "key": "campus-contact",
+      "heading": "학사·등록금·문의처",
+      "pageStart": 31,
+      "pageEnd": 33,
+      "content": "전과는 33학점 이상 취득하고 총 평점 2.5 이상이면 신청할 수 있으나 유도경기지도학과, 특수체육교육과, 물리치료학과 등으로는 전과할 수 없다. 2026학년도 학기당 수업료는 인문사회 3,850,000원, 자연과학 4,307,000원, 체능 4,292,000원, 예능 4,915,000원이며 2027학년도에는 바뀔 수 있다. 입학 문의는 입학관리실 031-8020-2917~8, 3092~4, 학점·전과는 학사관리과 031-8020-2514~5, 2993~4, 등록금은 회계과 031-8020-2529·2530, 장학은 장학과 031-8020-3058, 기숙사는 031-8020-3355~6이다."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "dan-interview",
+      "scopeType": "major",
+      "scopeValue": "유도학과, 유도경기지도학과, 태권도학과",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기고사 없이 전적대학 성적, 면접고사(80점), 단증 점수로 200점 만점 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        6,
+        9,
+        25
+      ],
+      "notes": "자격실적은 단증 20%(40점)다. 유도학과·유도경기지도학과는 3단 이상 40점, 2단 30점, 초단 20점(대한유도회 단증만), 태권도학과는 4단 이상 40점, 3단 30점, 2단 20점, 1단 10점(국기원 단증만, 품증 불인정)이며 단증이 없어도 지원할 수 있다. 면접 2027. 1. 14.~15. 중 지정. 동점자는 전적대학 성적, 면접 성적, 4년제 졸업(재학)자, 취득학점, 최종 학기 평점, 단증의 단 순. 학사편입은 이 학과도 전적대학 40%+TOEIC 60%다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "예체능"
+        ],
+        "finalPriorUniversityWeight": 40,
+        "finalQualificationWeight": 20,
+        "qualification": "단증"
+      }
+    },
+    {
+      "key": "interview",
+      "scopeType": "major",
+      "scopeValue": "무도학과(레슬링, 복싱, 검도, 용무도, 택견), 경호학과, 스포츠레저학과, 체육학과",
+      "transferTypes": [
+        "일반편입",
+        "농어촌학생"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기고사 없이 전적대학 성적과 면접고사(80점)로 200점 만점 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        6,
+        9,
+        25
+      ],
+      "notes": "면접은 기본소양 1문항 0~40점, 전공적성 1문항 0~40점. 2027. 1. 14.~15. 중 지정. 농어촌학생은 스포츠레저학과 1명. 동점자는 전적대학 성적, 면접 성적, 4년제 졸업(재학)자, 취득학점, 최종 학기 평점 순. 학사편입은 전적대학 40%+TOEIC 60%.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "예체능"
+        ],
+        "finalPriorUniversityWeight": 60
+      }
+    },
+    {
+      "key": "golf",
+      "scopeType": "major",
+      "scopeValue": "골프학부(골프, 골프매니지먼트)",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기고사 없이 전적대학 성적, 면접고사(80점), KPGA/KLPGA 회원 증명 점수로 200점 만점 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        5,
+        6,
+        9,
+        25
+      ],
+      "notes": "자격실적은 KPGA/KLPGA 회원 증명 20%(정회원 40점, 준회원 30점)이며 회원이 아니어도 지원할 수 있다. 2026학년도 골프학과(전적대학 50%, 면접 40%, 회원증 10%)에서 바뀌었다. 학사편입은 전적대학 40%+TOEIC 60%.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "예체능"
+        ],
+        "finalPriorUniversityWeight": 40,
+        "finalQualificationWeight": 20,
+        "qualification": "KPGA/KLPGA 회원"
+      }
+    },
+    {
+      "key": "arts-practical",
+      "scopeType": "major",
+      "scopeValue": "무용과, 미디어디자인학과, 회화학과, 연극학과, 국악과, 실용음악과",
+      "transferTypes": [
+        "일반편입",
+        "특성화고교출신자"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기고사 없이 전적대학 성적과 실기고사(80점)로 200점 만점 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 40,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        6,
+        9,
+        22,
+        23,
+        24
+      ],
+      "notes": "실기 2027. 1. 14.~15. 중 지정. 특성화고교출신자는 미디어디자인학과·연극학과 각 1명. 동점자는 전적대학 성적, 실기 성적, 4년제 졸업(재학)자, 취득학점, 최종 학기 평점 순. 학사편입은 전적대학 40%+TOEIC 60%.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "예체능"
+        ],
+        "finalPriorUniversityWeight": 60
+      }
+    },
+    {
+      "key": "film-oral",
+      "scopeType": "major",
+      "scopeValue": "영화영상학과",
+      "transferTypes": [
+        "일반편입",
+        "특성화고교출신자"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기고사 없이 전적대학 성적과 구술실기(시나리오 장면화, 80점)로 200점 만점 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 40,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        6,
+        23
+      ],
+      "notes": "구술실기는 고사 당일 받은 A4 1장 분량 시나리오를 분석해 장면화 방법을 3분 이내로 말하는 방식이고 추가 질문이 있을 수 있다. 개인 신분을 드러내는 복장 금지. 특성화고교출신자 1명.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "예체능"
+        ],
+        "finalPriorUniversityWeight": 60
+      }
+    },
+    {
+      "key": "toeic-general",
+      "scopeType": "category",
+      "scopeValue": "인문사회·자연과학 계열 모집단위(경영학과, 관광경영학과, 경찰행정학과, 중국학과, 사회복지학과, 문화콘텐츠학과, 보건환경안전학과, AI융합학부, 바이오생명공학과, 식품조리학부, 물리치료학과, 문화유산학과)",
+      "transferTypes": [
+        "일반편입",
+        "농어촌학생",
+        "특성화고교출신자"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기·면접 없이 전적대학 성적과 ETS TOEIC 환산점수(120점)로 200점 만점 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        6,
+        9,
+        20
+      ],
+      "notes": "ETS TOEIC 정기시험 성적만 인정(국외 취득, 군대·기업체 등 별도 기관 성적 불인정)하며 2025. 3. 1.~2026. 12. 27. 응시 성적에 한한다. 최저점은 없지만 성적이 없으면 지원할 수 없다. TOEIC 990점 120점, 5점마다 1점 감점, 395점 이하 1점. 동점자는 TOEIC, 전적대학 성적, 4년제 졸업(재학)자, 취득학점, 최종 학기 평점 순.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문",
+          "자연"
+        ],
+        "finalPriorUniversityWeight": 40,
+        "finalLanguageWeight": 60,
+        "englishTest": {
+          "role": "weighted",
+          "stage": "single",
+          "weight": 60,
+          "toeicMin": null,
+          "tests": [
+            "TOEIC"
+          ],
+          "toeicAccepted": true,
+          "submissionRequired": true,
+          "sourcePages": [
+            6,
+            20
+          ]
+        }
+      }
+    },
+    {
+      "key": "bachelor-toeic",
+      "scopeType": "all",
+      "scopeValue": "전 모집단위(무도·체육·예능 학과 포함)",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "면접·실기 없이 전적대학 성적과 ETS TOEIC 환산점수(120점)로 200점 만점 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        6,
+        9,
+        12,
+        20
+      ],
+      "notes": "학사편입은 면접·실기 실시 학과에 지원해도 전적대학 40%+TOEIC 60%로 뽑는다. ETS TOEIC 정기시험 성적만 인정(국외 취득, 군대·기업체 등 별도 기관 성적 불인정)하며 2025. 3. 1.~2026. 12. 27. 응시 성적에 한한다. 최저점은 없지만 성적이 없으면 지원할 수 없다. 동점자는 TOEIC, 전적대학 성적, 취득학점, 최종 학기 평점 순. 학사편입은 일반·특별전형과 복수지원할 수 있다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문",
+          "자연",
+          "예체능"
+        ],
+        "finalPriorUniversityWeight": 40,
+        "finalLanguageWeight": 60,
+        "englishTest": {
+          "role": "weighted",
+          "stage": "single",
+          "weight": 60,
+          "toeicMin": null,
+          "tests": [
+            "TOEIC"
+          ],
+          "toeicAccepted": true,
+          "submissionRequired": true,
+          "sourcePages": [
+            6,
+            12,
+            20
+          ]
+        }
+      }
+    },
+    {
+      "key": "medical-toeic",
+      "scopeType": "major",
+      "scopeValue": "물리치료학과(4학년 편입)",
+      "transferTypes": [
+        "의료인력"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "전적대학 성적과 ETS TOEIC 환산점수(120점)로 200점 만점 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        4,
+        6,
+        17,
+        20
+      ],
+      "notes": "3년제 전문대학 물리치료과 전문학사 졸업(예정)자로서 물리치료사 면허 취득(예정)자만 지원. 4학년 편입, 3명. ETS TOEIC 정기시험 성적만 인정(국외 취득, 군대·기업체 등 별도 기관 성적 불인정)하며 2025. 3. 1.~2026. 12. 27. 응시 성적에 한한다. 최저점은 없지만 성적이 없으면 지원할 수 없다. 동점자는 TOEIC, 전적대학 성적, 취득학점, 최종 학기 평점 순.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "finalPriorUniversityWeight": 40,
+        "finalLanguageWeight": 60,
+        "englishTest": {
+          "role": "weighted",
+          "stage": "single",
+          "weight": 60,
+          "toeicMin": null,
+          "tests": [
+            "TOEIC"
+          ],
+          "toeicAccepted": true,
+          "submissionRequired": true,
+          "sourcePages": [
+            6,
+            17,
+            20
+          ]
+        },
+        "transferGrade": 4
+      }
+    },
+    {
+      "key": "overseas",
+      "scopeType": "all",
+      "scopeValue": "전 모집단위",
+      "transferTypes": [
+        "재외국민"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "서류 100%(정원 제한 없이 선발)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 100,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        6,
+        18
+      ],
+      "notes": "전 교육과정 이수자(재외국민·귀화 결혼이주민)와 북한이탈주민 대상. 서류상 지원 자격에 미달하면 불합격.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문",
+          "자연",
+          "예체능"
+        ]
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application",
+      "audience": "전체 지원자",
+      "label": "원서접수",
+      "startsAt": "2026-12-01T10:00:00+09:00",
+      "endsAt": "2026-12-09T18:00:00+09:00",
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-09",
+      "displayText": "2026. 12. 1.(화) 10:00 ~ 12. 9.(수) 18:00",
+      "details": "유웨이어플라이(uwayapply.com) 인터넷 접수만 실시. 전형료 결제 후 취소·환불 불가.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "toeic-deadline",
+      "audience": "TOEIC 반영 모집단위·학사·의료인력 지원자",
+      "label": "TOEIC 인정 응시기간 마감",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2026-12-27",
+      "endsOn": null,
+      "displayText": "2026. 12. 27.(일)까지 응시분",
+      "details": "2025. 3. 1.~2026. 12. 27. 응시한 ETS TOEIC 정기시험 성적만 인정. 성적표는 서류제출 기간에 제출.",
+      "sourcePage": 6,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "exam-notice",
+      "audience": "면접·실기고사 실시 학과 지원자",
+      "label": "면접·실기 일정 공고",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-08",
+      "endsOn": null,
+      "displayText": "2027. 1. 8.(금)",
+      "details": "지원자별 자세한 일정과 시간대를 입학관리실 홈페이지에 공고. 일정·시간대 변경 불가.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "documents",
+      "audience": "전체 지원자",
+      "label": "서류제출",
+      "startsAt": null,
+      "endsAt": "2027-01-25T17:00:00+09:00",
+      "startsOn": "2027-01-11",
+      "endsOn": "2027-01-25",
+      "displayText": "2027. 1. 11.(월) ~ 1. 25.(월) 17:00",
+      "details": "입학관리실로 등기우편 제출, 1. 25.(월) 발송분까지 인정.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "exam",
+      "audience": "무도대학·체육과학대학(면접), 문화예술대학 예능 모집단위(실기)",
+      "label": "면접·실기고사",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-14",
+      "endsOn": "2027-01-15",
+      "displayText": "2027. 1. 14.(목) ~ 1. 15.(금)",
+      "details": "지원자별 일정은 1. 8.(금) 공고. 불참 시 불합격.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "result",
+      "audience": "전체 지원자",
+      "label": "최초합격자 발표",
+      "startsAt": "2027-02-05T15:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-05",
+      "endsOn": null,
+      "displayText": "2027. 2. 5.(금) 15:00 이후",
+      "details": "입학관리실 홈페이지에서 합격통지서·등록금고지서 출력.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "registration",
+      "audience": "최초합격자",
+      "label": "최초합격자 등록",
+      "startsAt": "2027-02-11T09:00:00+09:00",
+      "endsAt": "2027-02-12T13:00:00+09:00",
+      "startsOn": "2027-02-11",
+      "endsOn": "2027-02-12",
+      "displayText": "2027. 2. 11.(목) 09:00 ~ 2. 12.(금) 13:00",
+      "details": "본교 지정 금융기관 가상계좌 납부.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional",
+      "audience": "충원합격자",
+      "label": "충원합격자 발표",
+      "startsAt": null,
+      "endsAt": "2027-02-18T18:00:00+09:00",
+      "startsOn": "2027-02-12",
+      "endsOn": "2027-02-18",
+      "displayText": "2027. 2. 12.(금) ~ 2. 18.(목) 18:00",
+      "details": "1·2차는 입학관리실 홈페이지 게시, 3·4·5차는 개별 전화 통보.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-registration",
+      "audience": "충원합격자",
+      "label": "충원합격자 등록마감",
+      "startsAt": null,
+      "endsAt": "2027-02-19T15:00:00+09:00",
+      "startsOn": "2027-02-19",
+      "endsOn": null,
+      "displayText": "2027. 2. 19.(금) 15:00까지",
+      "details": "본교 지정 금융기관 납부.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "final-documents",
+      "audience": "예정증명서를 낸 최종합격자",
+      "label": "최종합격자 서류 제출 마감",
+      "startsAt": null,
+      "endsAt": "2027-02-19T15:00:00+09:00",
+      "startsOn": "2027-02-19",
+      "endsOn": null,
+      "displayText": "2027. 2. 19.(금) 15:00까지",
+      "details": "졸업·수료·학위증명서와 최종 성적증명서를 입학관리실로 제출(등기우편은 마감일까지 도착). 미도착 시 입학 취소.",
+      "sourcePage": 30,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "college": "무도대학",
+      "category": "예체능",
+      "major": "유도학과",
+      "general": 10,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "dan"
+      }
+    },
+    {
+      "college": "무도대학",
+      "category": "예체능",
+      "major": "유도경기지도학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "dan"
+      }
+    },
+    {
+      "college": "무도대학",
+      "category": "예체능",
+      "major": "무도학과 레슬링전공",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "interview",
+        "bachelorAndSpecialUnit": "무도학과 학과 단위",
+        "faculty": "무도학과"
+      }
+    },
+    {
+      "college": "무도대학",
+      "category": "예체능",
+      "major": "무도학과 복싱전공",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "interview",
+        "bachelorAndSpecialUnit": "무도학과 학과 단위",
+        "faculty": "무도학과"
+      }
+    },
+    {
+      "college": "무도대학",
+      "category": "예체능",
+      "major": "무도학과 검도전공",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "interview",
+        "bachelorAndSpecialUnit": "무도학과 학과 단위",
+        "faculty": "무도학과"
+      }
+    },
+    {
+      "college": "무도대학",
+      "category": "예체능",
+      "major": "무도학과 용무도전공",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "interview",
+        "bachelorAndSpecialUnit": "무도학과 학과 단위",
+        "faculty": "무도학과"
+      }
+    },
+    {
+      "college": "무도대학",
+      "category": "예체능",
+      "major": "무도학과 택견전공",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "interview",
+        "bachelorAndSpecialUnit": "무도학과 학과 단위",
+        "faculty": "무도학과"
+      }
+    },
+    {
+      "college": "무도대학",
+      "category": "예체능",
+      "major": "무도학과 학과 단위(학사편입, 일반편입은 전공별 모집)",
+      "general": 0,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "interview",
+        "unitLevel": "학과",
+        "faculty": "무도학과",
+        "majors": [
+          "레슬링",
+          "복싱",
+          "검도",
+          "용무도",
+          "택견"
+        ]
+      }
+    },
+    {
+      "college": "무도대학",
+      "category": "예체능",
+      "major": "태권도학과(겨루기 및 품새)",
+      "general": 11,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "dan"
+      }
+    },
+    {
+      "college": "무도대학",
+      "category": "예체능",
+      "major": "경호학과",
+      "general": 9,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "interview"
+      }
+    },
+    {
+      "college": "체육과학대학",
+      "category": "예체능",
+      "major": "스포츠레저학과",
+      "general": 13,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "interview",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "체육과학대학",
+      "category": "예체능",
+      "major": "체육학과",
+      "general": 21,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "interview"
+      }
+    },
+    {
+      "college": "체육과학대학",
+      "category": "예체능",
+      "major": "골프학부(골프·골프매니지먼트 전공 통합 모집)",
+      "general": 11,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "golf",
+        "detailMajors": [
+          "골프",
+          "골프매니지먼트"
+        ]
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "예체능",
+      "major": "무용과",
+      "general": 8,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "practical"
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "예체능",
+      "major": "미디어디자인학과",
+      "general": 9,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "practical",
+        "specialQuotas": {
+          "특성화고교출신자": 1
+        }
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "예체능",
+      "major": "회화학과",
+      "general": 7,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "practical"
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "예체능",
+      "major": "연극학과(연기)",
+      "general": 11,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "practical",
+        "specialQuotas": {
+          "특성화고교출신자": 1
+        }
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "예체능",
+      "major": "국악과(현악·관악·성악·타악 통합 모집)",
+      "general": 12,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "practical",
+        "detailMajors": [
+          "현악(가야금, 거문고, 아쟁)",
+          "관악(피리, 대금, 해금)",
+          "성악(정가, 경서도창, 판소리, 가야금병창)",
+          "타악"
+        ]
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "예체능",
+      "major": "실용음악과 보컬전공",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "practical"
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "예체능",
+      "major": "실용음악과 작곡전공",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "practical"
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "예체능",
+      "major": "실용음악과 기악전공(피아노·기타·베이스·드럼 통합 모집)",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "practical",
+        "detailMajors": [
+          "피아노",
+          "기타",
+          "베이스",
+          "드럼"
+        ]
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "예체능",
+      "major": "영화영상학과",
+      "general": 8,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "film",
+        "specialQuotas": {
+          "특성화고교출신자": 1
+        }
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "경영학과",
+      "general": 15,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic",
+        "specialQuotas": {
+          "농어촌학생": 2,
+          "특성화고교출신자": 1
+        }
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "관광경영학과",
+      "general": 9,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic"
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "경찰행정학과",
+      "general": 18,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic",
+        "specialQuotas": {
+          "농어촌학생": 2
+        }
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "중국학과",
+      "general": 12,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic"
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "사회복지학과",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic"
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "인문",
+      "major": "문화콘텐츠학과",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "AI바이오융합대학",
+      "category": "자연",
+      "major": "보건환경안전학과",
+      "general": 10,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "AI바이오융합대학",
+      "category": "자연",
+      "major": "AI융합학부(AI·빅데이터 전공 통합 모집)",
+      "general": 17,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic",
+        "detailMajors": [
+          "AI",
+          "빅데이터"
+        ],
+        "specialQuotas": {
+          "특성화고교출신자": 3
+        }
+      }
+    },
+    {
+      "college": "AI바이오융합대학",
+      "category": "자연",
+      "major": "바이오생명공학과",
+      "general": 11,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic"
+      }
+    },
+    {
+      "college": "AI바이오융합대학",
+      "category": "자연",
+      "major": "식품조리학부(식품영양·외식조리 전공 통합 모집)",
+      "general": 11,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic",
+        "detailMajors": [
+          "식품영양",
+          "외식조리"
+        ],
+        "specialQuotas": {
+          "특성화고교출신자": 1
+        }
+      }
+    },
+    {
+      "college": "AI바이오융합대학",
+      "category": "자연",
+      "major": "물리치료학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic",
+        "medicalTransferGrade": 4,
+        "medicalEligibility": "3년제 전문대학 물리치료과 전문학사 졸업(예정) + 물리치료사 면허 취득(예정)",
+        "specialQuotas": {
+          "농어촌학생": 1,
+          "의료인력(4학년)": 3
+        }
+      }
+    },
+    {
+      "college": "문화예술대학",
+      "category": "자연",
+      "major": "문화유산학과",
+      "general": 9,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "toeic",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    }
+  ],
+  "validation": {
+    "expectedProgramRows": 34,
+    "expectedGeneralTotal": 287,
+    "expectedBachelorTotal": 25,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 9,
+    "expectedScheduleRows": 10,
+    "tablesChecked": [
+      "PDF 3·4페이지 모집단위 및 인원 표(렌더링 육안 대조, 소계 일반 287·학사 25·농어촌 9·특성화고 8·의료인력 3·재외국민 α, 총계 332+α, 음영으로 면접·실기 학과 확인)",
+      "PDF 5페이지 주요 변경사항·입학전형 일정표(렌더링 육안 대조, 요일 검산)",
+      "PDF 6페이지 전형요소별 반영비율(렌더링 육안 대조), 9페이지 동점자, 15페이지 특성화고 기준학과 합계 8명",
+      "PDF 20페이지 TOEIC 환산표(990=120, 5점당 1점, 395 이하 1점), 26페이지 전형료 표(렌더링 육안 대조)"
+    ],
+    "notes": [
+      "PDF 텍스트 레이어 39/39페이지, 페이지 번호는 PDF 물리 페이지 기준(인쇄 쪽번호 = 물리 페이지 - 2)",
+      "무도학과는 일반편입만 전공별(레슬링 4·복싱 4·검도 2·용무도 4·택견 1)이고 학사편입 2명은 학과 단위라 별도 행(일반 0)으로 두고 전공 행에 bachelorAndSpecialUnit을 지정",
+      "골프학부·국악과·AI융합학부·식품조리학부·실용음악과 기악은 표에서 인원 칸이 전공을 가로질러 합쳐져 있어 한 행으로 둠"
+    ]
+  }
+}

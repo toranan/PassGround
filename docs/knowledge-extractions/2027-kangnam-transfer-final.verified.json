@@ -1,0 +1,942 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "강남대학교",
+    "campus": "전체",
+    "admissionYear": 2027,
+    "documentType": "최종 모집요강",
+    "title": "2027학년도 강남대학교 편입학 모집요강",
+    "sourceFile": "253934_2026112616_01.pdf",
+    "sourceUrl": null,
+    "sha256": "b879ef3c57feb90c35ff4707652b8aa5e51432635bd19ed554d84412af718b9c",
+    "fileSizeBytes": 620797,
+    "pageCount": 35,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-11-26T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "final",
+      "pdfCreatedOn": "2026-11-26",
+      "admissionsHomepage": "https://admission.kangnam.ac.kr",
+      "tableExtraction": "PyMuPDF get_text + 3·4·10·13쪽 렌더링 육안 대조(3쪽 법행정세무학부 주/야 행은 확대 대조), 모집인원 합계 행(일반 338·학사 29·특성화고 8·기초생활 6·장애인 1)과 행 합계 대조, 일정 요일 검산",
+      "supersedes": null,
+      "basicPlanNote": "서비스에 적재된 2027 강남대학교 기본계획·일정·공지가 없어 대체할 문서가 없다.",
+      "sourceErrata": [
+        "14·21쪽은 학력 조회 동의서를 P.35, 14·30쪽은 수료예정확인서를 P.36으로 안내하지만 실제 서식은 34쪽(학력 조회 동의서)과 35쪽(수료예정확인서)에 있다(29쪽은 수료예정확인서를 P.35로 맞게 적음).",
+        "16쪽 [표1] 디자인학과 동일계열 목록에 '시각조형디자인학과'가 218번과 219번에 두 번 실려 있다.",
+        "4쪽 서류제출 기간 표의 '기초생활수급자및차상취계층전형'은 '차상위'의 오기다."
+      ],
+      "notice": "본 모집요강에 명시되지 않은 사항은 강남대학교 대학입학전형관리위원회의 심의에 따른다."
+    }
+  },
+  "sections": [
+    {
+      "key": "quota",
+      "heading": "모집단위 및 모집인원",
+      "pageStart": 3,
+      "pageEnd": 3,
+      "content": "2027학년도 강남대학교 편입학은 모든 전형이 3학년 편입이다. 모집인원 합계는 정원 내 일반편입 338명, 정원 외 학사편입 29명, 특성화고교졸업자 8명, 기초생활수급자 및 차상위계층 6명, 장애인 등 대상자 1명이고 공무원위탁·군위탁은 약간 명이다. 일반·학사 인원은 복지융합대학(사회복지학전공, 사회서비스학전공, 시니어비지니스학과 단과대학 단위) 24명·4명, 사회복지학부(야) 사회복지학전공 6명·0명, 예체능대학 디자인학과 13명, 체육학과 16명, 음악학과(피아노, 성악, 관현악) 12명, 경영관리대학 상경학부(경영학, 경제금융학, 국제무역학전공) 40명·5명, 상경학부(야)(경영학, 경제금융학전공) 11명·0명, 법행정세무학부(세무학, 법행정학전공) 32명·2명, 법행정세무학부(야) 11명·0명, 글로벌문화콘텐츠대학(문화콘텐츠학과, 국제지역학과, 중국콘텐츠비지니스학과, 기독교커뮤니케이션학과 단과대학 단위) 57명·5명, 공과대학 컴퓨터공학부(소프트웨어, 메타버스게임전공) 39명·3명, 인공지능융합공학부(인공지능, 데이터사이언스전공) 30명·3명, 전자반도체공학부(전자공학, 반도체공학, 스마트모빌리티전공) 10명·3명, 부동산건설학부(부동산학, 스마트도시공학, 건축공학전공) 25명·4명, 사범대학 교육학과 4명, 유아교육과 6명, 초등특수교육과 1명, 중등특수교육과 1명이다. 예체능대학과 사범대학은 학사편입을 뽑지 않는다. 특성화고교졸업자는 디자인학과 1명, 법행정세무학부 2명, 법행정세무학부(야) 1명, 컴퓨터공학부 4명이다. 기초생활수급자 및 차상위계층은 복지융합대학 1명, 상경학부 1명, 법행정세무학부 1명, 글로벌문화콘텐츠대학 2명, 부동산건설학부 1명이다. 장애인 등 대상자는 글로벌문화콘텐츠대학 1명이다. 공무원위탁·군위탁은 야간 학부인 사회복지학부(야), 상경학부(야), 법행정세무학부(야)에서 약간 명을 뽑는다. 학부로 편입하면 학부 안에서 전공을 자유롭게 고를 수 있다. 학사편입은 총 입학정원의 2% 이내, 모집단위별 입학정원의 4% 이내에서 뽑는다. 사범대학 편입생은 교육과정 이수에 따라 정규 학기 안에 졸업하기 어려울 수 있다. 모집단위·인원·교육과정은 국고사업, 구조조정, 학칙 변경 등으로 바뀔 수 있다."
+    },
+    {
+      "key": "schedule-overview",
+      "heading": "전형일정",
+      "pageStart": 4,
+      "pageEnd": 4,
+      "content": "원서접수는 2026년 12월 2일(수)부터 12월 9일(수) 18:00까지 인터넷으로 한다. 서류제출 기간은 일반편입·학사편입·특성화고교졸업자전형이 2027년 1월 11일(월)부터 1월 20일(수) 17:00까지, 사범대학 지원자와 장애인등대상자전형이 1월 11일(월)부터 1월 15일(금) 17:00까지, 기초생활수급자및차상위계층전형이 2026년 12월 2일(수)부터 12월 18일(금)까지다. 사범대학 지원자는 성적이 2027년 1월 15일 이후 발급되면 현 성적표를 1월 15일까지 먼저 내고 최종 성적표를 1월 20일까지 낸다. 기초생활수급자및차상위계층전형은 지원자격 서류를 12월 18일까지 내고, 성적이 1월에 나오면 성적증명서를 2027년 1월 20일까지 낸다. 사범대학은 2027년 1월 20일(수) 고사장 조회, 1월 22일(금) 면접고사이며 서류 미제출자를 뺀 지원자 전원이 면접 대상이다. 음악학과는 1월 20일(수) 고사장 조회, 1월 26일(화) 실기고사다. 고사시간과 고사장은 입학학생처 홈페이지에 공지한다. 합격자 발표는 2027년 2월 5일(금) 입학학생처 홈페이지에서 하며 개별 통보하지 않는다. 등록기간은 2월 10일(수)부터 2월 11일(목) 16:00까지다. 추가합격은 1차 2월 12일(금) 14:00 발표(예정)·2월 15일(월) 16:00 등록마감, 2차 2월 15일(월) 21:00 발표(예정)·2월 16일(화) 16:00 등록마감이고 1·2차는 홈페이지로만 발표한다. 3차부터는 개별 통보하며 3차 2월 16일(화) 21:00 발표(예정)·2월 17일(수) 16:00 등록, 4차 2월 17일(수) 21:00 발표(예정)·2월 18일(목) 12:00 등록, 5차 2월 18일(목) 18:00까지 발표·2월 19일(금) 14:00 등록이다. 등록하지 않아 생긴 결원은 추후 추가모집으로 넘겨 뽑을 예정이며 '2027학년도 편입학 추가 모집요강'을 참조한다."
+    },
+    {
+      "key": "applicant-notes",
+      "heading": "지원자 유의사항",
+      "pageStart": 5,
+      "pageEnd": 5,
+      "content": "강남대학교 편입학의 모든 전형은 3학년 편입이며 입학 뒤 2년(4학기) 이상 이수해야 한다. 강남대 재적생(재학·재적·휴학생)은 지원할 수 없고 졸업생은 지원할 수 있다. 전적대학 계열과 학과에 관계없이 지원할 수 있지만 디자인학과와 체육학과는 동일계열 출신자만 지원할 수 있다. 전형과 모집단위에 관계없이 총 3회까지 복수지원할 수 있다. 합격해 등록해도 전적대학을 수료·졸업하지 못하면 합격이 취소되며, 졸업(수료)예정자는 예정증명서와 성적증명서를 2027년 1월 20일(수) 17:00까지(사범계열은 1월 15일(금)까지) 내고 등록 후 졸업·수료증명서를 2월 24일(수) 17:00까지 내야 한다. 허위 기재, 서류 변조, 대리시험 등 부정이 드러나면 입학 전후를 막론하고 편입학 허가가 취소된다. 최종 합격하면 전적대학을 반드시 자퇴해야 하며 이중 학적이 확인되면 합격이 취소된다. 서류제출 기간 안에 서류를 내지 않으면 불합격이고, 공지와 합격자 발표는 입학학생처 홈페이지에서 직접 확인해야 한다."
+    },
+    {
+      "key": "academic",
+      "heading": "학사 관련 안내",
+      "pageStart": 6,
+      "pageEnd": 6,
+      "content": "전적대학 학점은 최대 65학점까지 인정되며 강남대에서 65학점 이상을 취득해 졸업학점 130학점 이상을 채워야 한다. 제1전공은 심화전공 54학점 이상 또는 일반전공 42학점 이상이며, 심화전공을 하지 않으면 복수전공(36학점 이상), 부전공(21학점 이상), 2개 이상의 마이크로전공 중 하나를 반드시 이수해야 한다. 외국대학 졸업자 중 이수학점이 65학점 이하이면 그 학점을 그대로 인정하고 졸업학점 130학점 이상을 채워야 한다. 편입생은 3학년 1학기 평균평점 2.5 이상이면 1회 전부(전과)할 수 있고 3학년 1학기 후 하계 방학 기간에 신청한다. 사범대학으로의 전과는 여석이 있을 때만 가능하고 교직적성·인성검사를 할 수 있으며, 예체능계열로의 전과는 실기능력 평가를 할 수 있고, 주·야간 동일 학부(과) 간 전과는 할 수 없다. 편입생은 4주 이상 치료가 필요한 질병(정신건강 질환은 6개월 이상 치료 확인)과 입대 휴학 등을 빼고 입학과 동시에 휴학할 수 없다. 강남대는 기독교 정신으로 세운 대학이라 모든 편입생은 졸업 때까지 기초교양 「인성과 학문」과 「채플」을 각각 2회 이상 이수해야 한다. 학사 문의는 학사지원팀(031-280-3461)이다."
+    },
+    {
+      "key": "application",
+      "heading": "원서접수",
+      "pageStart": 7,
+      "pageEnd": 7,
+      "content": "원서는 2026년 12월 2일(수)부터 12월 9일(수) 18:00까지 입학학생처 홈페이지(admission.kangnam.ac.kr)에 연결된 유웨이어플라이(www.uwayapply.com)에서 온라인으로만 접수한다. 회원가입, 전형 선택과 유의사항 확인, 원서 작성, 전형료 결제 순이며 수험번호가 부여되면 접수가 끝난다. 결제 뒤에는 접수를 취소하거나 원서를 바꿀 수 없고 원서 수정은 결제 전에만 할 수 있다. 사진은 최근 6개월 이내 반명함 사진을 쓴다. 연락처가 바뀌면 입학학생처 홈페이지 '편입생 원서수정 요청' 메뉴로 고친다. 접수 문의는 유웨이어플라이 1588-8988, 입학전형관리팀 031-280-3851~4(팩스 031-280-3859)이다."
+    },
+    {
+      "key": "fee",
+      "heading": "전형료",
+      "pageStart": 8,
+      "pageEnd": 9,
+      "content": "전형료는 인문사회계열, 자연계열, 디자인학과, 체육학과가 55,000원, 사범대학과 음악학과가 100,000원이다. 기초생활수급자 및 차상위계층 편입은 55,000원을 내고 50,000원을 감면받는다. 결제 뒤에는 접수를 취소할 수 없고 전형료를 환불하지 않는다. 국민기초생활수급자, 차상위계층, 한부모가족, 국가보훈대상자는 원서와 증빙서류(2026. 12. 2. 이후 발급)를 2026년 12월 11일(금)까지(소인 인정) 우편으로 내면 결제한 전형료에서 5,000원을 뺀 금액을 돌려받는다. 사범대학 면접고사와 음악학과 실기고사는 대학 귀책, 천재지변, 질병·사고로 응시하지 못하고 고사일 기준 3일 안에 증빙을 내 인정받으면 100,000원을 환불하며 결시자는 해당하지 않는다. 전형 후 수입·지출 잔액은 납부한 전형료에 비례해 환불계좌 이체나 방문으로 돌려준다."
+    },
+    {
+      "key": "results-registration",
+      "heading": "합격자 발표 및 등록",
+      "pageStart": 10,
+      "pageEnd": 11,
+      "content": "최초합격자는 2027년 2월 5일(금), 1차 추가합격자는 2월 12일(금) 14:00 예정, 2차 추가합격자는 2월 15일(월) 21:00 예정에 입학학생처 홈페이지에서 발표하고 개별 통보하지 않는다. 등록은 최초합격자 2월 10일(수)~2월 11일(목) 16:00, 1차 추가 2월 15일(월) 16:00까지, 2차 추가 2월 16일(화) 16:00까지다. 3차 이후 추가합격자는 2월 16일(화) 21:00부터 2월 18일(목) 18:00까지 전화로 개별 통보하고 2월 19일(금) 14:00까지 등록한다. 5분 간격 3번 통화 후에도 연락이 안 되거나 3회 통화까지 등록 여부를 정하지 않으면 다음 순위로 넘어간다. 합격통지서와 등록금 고지서는 인터넷으로만 출력하고 등록기간 안에 등록하지 않으면 합격이 취소된다. 국가보훈대상자와 자녀는 수업료 면제대상자 증명서를 가지고 학생지원팀(인문사회관 4층, 031-280-3551~3)을 방문해 등록한다. 등록을 포기하려면 2027년 2월 11일(목) 16:00 이후부터 2월 18일(목) 12:00까지 입학학생처 홈페이지 '등록금 환불 신청'에서 유웨이 본인 확인과 환불계좌 입력을 거쳐 인터넷으로 신청하며, 그 뒤에는 교육부 반환기준에 따라 환불한다. 당일 17시 전 신청은 다음날 환불되고 신청 완료 후 번복할 수 없다. 최종 합격하면 2027학년도 1학기 개시 전까지 전적대학을 자퇴해야 한다."
+    },
+    {
+      "key": "eligibility-general",
+      "heading": "일반편입 지원자격",
+      "pageStart": 12,
+      "pageEnd": 12,
+      "content": "일반편입 지원자격은 다음 중 하나다. 국내 4년제 대학(방송통신대, 산업대, 사이버대 등 포함)에서 2학년(4학기) 이상 수료(예정)하고 65학점 이상 취득한 자. 외국 정규대학(학사과정)에서 2학년(4학기) 이상 수료(예정)하고 학사학위 최저학점의 기준 이상(4년제 1/2, 5년제 2/5, 6년제 1/3, 영국학제 3년제 2/3)을 취득(예정)한 자. 국내·외 전문대학(2·3년제) 전문학사 취득(예정)자. 교육부 지정 84개 전문대학 간호과 4년제 과정에서 2학년(4학기) 이상 수료(예정)하고 65학점 이상 취득(예정)한 자. 학점은행제 학사학위과정 70학점(학점인정증명서) 이상 이수자 또는 전문학사학위 취득(예정)자. 독학사 학사학위 소지(예정)자. 관계 법령상 전문대학 졸업자와 동등 이상 학력 인정자. 계절학기는 학기 수에 넣지 않고 이수학점만 인정하며, 수료는 전적대학 기준의 2학년(4학기) 이상 등록과 수료 학점 취득을 뜻한다. 성적증명서에 2학년(4학기) 이상 성적이 없으면 지원할 수 없다. 디자인학과와 체육학과는 동일계열 출신자만 지원할 수 있으며 15~18쪽 [표1] 디자인학과 동일계열 학과명(378개)과 19~20쪽 [표2] 체육학과 동일계열 학과명(220개) 외에는 대학입학전형관리위원회 심의로 정한다."
+    },
+    {
+      "key": "selection",
+      "heading": "전형요소 및 선발방법",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "강남대학교 편입학은 필기시험이 없는 일괄합산 전형이다. 인문사회계열, 자연계열, 디자인학과, 체육학과는 전적대학 성적 100%로 뽑는다. 사범계열(교육학과, 유아교육과, 초등특수교육과, 중등특수교육과)은 전적대학 성적 70%와 면접고사 30%, 음악학과는 전적대학 성적 20%와 실기고사 80%다. 학사편입, 특성화고교졸업자, 기초생활수급자 및 차상위계층, 장애인 등 대상자도 일반편입과 같은 반영비율과 선발방법을 쓴다. 사범대학 면접은 제출서류에 기반한 블라인드 면접으로 7분 이내이며 교직적성 및 지원동기, 학업의지 및 발전가능성, 인성 및 의사소통을 평가한다. 종합성적 총점순으로 전형유형별·모집단위별 모집인원의 100%를 뽑고 지원자격 미달자는 불합격이다. 동점자는 인문·사회·자연계열과 디자인·체육학과의 경우 전적대학 취득학점, 전공과목 이수학점, 최종학기 취득학점(계절학기 제외), 최종학기 성적 백분율 순이고, 사범대학은 여기에 면접점수가 다섯째 기준으로 붙으며, 음악학과는 실기고사 점수, 전적대학 취득학점, 전공과목 이수학점 순이다. 독학사는 취득학점 65학점(학사편입은 130학점), 전공과목 이수학점 0학점으로 보고, 학점은행제 최종학기 취득학점은 12학점으로 보며, 독학사끼리는 총득점으로 가린다. 그래도 정해지지 않으면 대학입학전형관리위원회가 정한다. 충원 후보는 최초합격자 발표 때 후보 순위로 발표한다. 전적대학 성적은 최종대학 성적만 쓰고 성적증명서의 100점 기준 백분율 환산성적을 그대로 반영하며, 없으면 본교 기준으로 환산한다. 서류 제출일까지 확정되지 않은 성적은 반영하지 않고 점수는 소수점 셋째 자리에서 반올림한다."
+    },
+    {
+      "key": "documents",
+      "heading": "일반편입 제출서류",
+      "pageStart": 14,
+      "pageEnd": 14,
+      "content": "제출서류는 2026년 12월 2일(수) 기준 2개월 이내 발급분이어야 한다. 모든 지원자는 원서접수 후 출력한 편입학원서와 전 학년 취득학점·평균평점·백분율 환산점수가 적힌 최종대학 성적증명서를 낸다. 4년제 졸업(예정)자는 졸업(예정)증명서, 4년제 2년 이상 수료(예정)자와 84개 전문대학 간호과 4년제 과정 수료(예정)자는 수료(예정)증명서(발급되지 않으면 본교 수료예정확인서 서식), 전문대학 졸업(예정)자는 전문학사 학위번호가 적힌 졸업(예정)증명서, 학점은행제 전문학사는 전문학사학위(예정)증명서, 학점은행제 학사는 70학점 이상 학점인정증명서, 독학사는 학위수여(예정)증명서를 낸다. 외국 대학 출신자는 졸업(예정) 또는 수료(예정)증명서, 성적증명서, 필요 시 재학사실증명서, 졸업소요학점·이수학기·성적산출기준 증빙, 출입국사실증명서, 학력조회 동의서를 내며 외국 발급 서류는 아포스티유나 영사확인을 받고 영어 외 서류는 한국어 번역 공증본을 낸다(2026. 12. 2. 기준 24개월 이내 발급분). 각종학교 출신자는 대학학력인정 증빙서류를 추가로 낸다."
+    },
+    {
+      "key": "bachelor",
+      "heading": "학사편입",
+      "pageStart": 21,
+      "pageEnd": 21,
+      "content": "학사편입은 국내·외 4년제 대학(방통대, 산업대 등 포함) 학사학위 취득(예정)자(학점인정제·독학학위제 학사 포함)와 법령상 동등 이상 학력 인정자가 지원할 수 있다. 학점인정법에 따른 학점 취득자는 학사학위를 취득한 경우만 인정한다. 학사학위 취득예정자는 2027년 2월까지 학위를 받아야 하며 학사학위수여증명서를 2027년 2월 24일(수)까지 입학전형관리팀에 내지 않으면 불합격이다. 전형요소·반영비율과 선발방법은 일반편입과 같다. 서류는 편입학원서, 학위명·학위번호가 적힌 졸업(예정)증명서(학점은행제·독학사는 국가평생교육진흥원 학사학위(예정)증명서), 전 학년 성적증명서이며 외국대학 출신자는 일반편입과 같은 추가 서류를 낸다."
+    },
+    {
+      "key": "specialized",
+      "heading": "특성화고교졸업자 편입",
+      "pageStart": 22,
+      "pageEnd": 23,
+      "content": "특성화고교졸업자 편입은 일반편입 지원자격을 갖추고, 특성화고등학교(체험 위주 대안교육 특성화고 제외, 일반고에 설치된 같은 교육과정 학과 포함) 졸업(예정)자로서 졸업 학과가 지원 모집단위의 기준학과에 해당하는 자가 지원할 수 있다. 기준학과는 디자인학과가 공예과, 디자인과, 문화콘텐츠과, 정보컴퓨터과, 법행정세무학부(주/야)가 경영·사무과, 금융과, 유통과, 재무·회계과, 정보컴퓨터과, 판매과, 컴퓨터공학부가 기계과, 문화콘텐츠과, 방송·통신과, 전자과, 정보컴퓨터과다. 기준학과가 아니어도 모집단위별 고교 전문교과를 30단위 이상 이수했으면 지원할 수 있다. 반영비율과 선발방법은 일반편입과 같고, 일반편입 공통서류에 고등학교 학교생활기록부 1부를 더해 우편으로 낸다."
+    },
+    {
+      "key": "low-income",
+      "heading": "기초생활수급자 및 차상위계층 편입",
+      "pageStart": 24,
+      "pageEnd": 24,
+      "content": "기초생활수급자 및 차상위계층 편입은 일반편입 지원자격을 갖추고 국민기초생활보장법상 수급권자·수급자, 차상위계층, 한부모가족지원법상 지원대상자 중 하나에 해당하는 자가 지원할 수 있다. 반영비율과 선발방법은 일반편입과 같다. 일반편입 공통서류에 더해 지원자 본인 기준으로 발급한 국민기초생활수급자증명서, 차상위본인부담경감증명서·장애인연금 등 대상자 확인서·자활근로자 확인서·차상위계층 확인서 중 해당 서류, 한부모가족 증명서 중 하나를 지원자격 산정기준일(2026. 11. 25.~12. 16.) 안에 발급받아 2026년 12월 2일(수)부터 12월 18일(금)까지 우편으로 낸다. 성적이 1월에 나오면 성적증명서는 2027년 1월 20일까지 낸다. 주민등록번호가 나오는 서류는 뒷자리까지 전체 공개로 발급받아야 한다."
+    },
+    {
+      "key": "disabled",
+      "heading": "장애인 등 대상자 편입",
+      "pageStart": 25,
+      "pageEnd": 25,
+      "content": "장애인 등 대상자 편입은 일반편입 지원자격을 갖추고 장애인복지법에 따라 등록된 장애인 또는 국가유공자법상 보훈처에 등록된 상이등급자가 지원할 수 있다. 모집인원은 글로벌문화콘텐츠대학 1명이다. 반영비율과 선발방법은 일반편입과 같다. 일반편입 공통서류에 장애인증명서(장애인등록증 불가) 또는 국가유공자확인원(상이등급자)을 2026년 12월 2일 기준 3개월 이내 발급분으로 더해 2027년 1월 15일(금) 17:00까지 우편으로 낸다."
+    },
+    {
+      "key": "commission",
+      "heading": "공무원위탁·군위탁 편입",
+      "pageStart": 26,
+      "pageEnd": 27,
+      "content": "공무원위탁 편입은 일반편입 지원자격을 갖추고 공무원 교육훈련법 등에 따라 위탁교육훈련 대상으로 선발된 공무원으로서 교육부장관이 추천한 자, 군위탁 편입은 일반편입 지원자격을 갖추고 국방부장관이 추천하고 교육부장관이 승인한 자가 지원할 수 있다. 모집단위는 사회복지학부(야), 상경학부(야), 법행정세무학부(야)이고 인원은 약간 명이다. 서류심사 100%로 지원자격만 심사해 합격 여부를 정한다. 일반편입 공통서류에 공무원위탁은 재직증명서, 군위탁은 군복무확인서를 더해 우편으로 낸다."
+    },
+    {
+      "key": "music-practical",
+      "heading": "음악학과 실기고사",
+      "pageStart": 28,
+      "pageEnd": 28,
+      "content": "음악학과 실기고사는 2027년 1월 26일(화)에 치르고 세부 시간과 고사실은 추후 공지한다. 수험표와 신분증(주민등록번호가 적힌 학생증, 주민등록증, 운전면허증, 여권, 학교생활기록부 중 하나)을 지참해야 하고 모든 곡은 암보로 연주한다. 악기는 지원자가 가져오되 피아노는 학교가 제공하며 성악과 관현악은 반주자 1명을 본인이 동반해야 하고 미동반 시 응시할 수 없다. 피아노는 자유곡 2곡(각 400점), 성악은 독일가곡 1곡(400점)과 이태리 가곡 또는 이태리어 오페라 아리아 1곡(400점)을 원어로(아리아는 원조로) 부르고, 관현악은 자유곡 1곡(협주곡 중 빠른 한 악장 또는 이에 준하는 곡, 800점)이며 모집악기는 바이올린, 첼로, 플루트, 클라리넷이다. 실기 총점 800점 중 480점 미만이면 불합격이고 결시자, 부정행위자, 중도 포기자도 불합격이다."
+    },
+    {
+      "key": "document-submission",
+      "heading": "서류제출 유의사항 및 최종 등록자 서류",
+      "pageStart": 29,
+      "pageEnd": 30,
+      "content": "일반편입과 학사편입은 유웨이어플라이(www.uwayapply.com)에 서류를 온라인 업로드한다. 편입학 원서, 공통서류, 추가서류 순으로 PDF 1개 파일(20MB 이하)로 병합해 문서확인번호가 보이게 스캔해야 한다. 외국대학 출신자 서류, 무인발급기 출력본, 편입학 2학년 수료예정확인서 서식을 쓰는 경우는 우편이나 방문으로 낸다. 우편·방문 제출은 2027년 1월 20일(수) 17:00까지(사범대학 지원자는 1월 15일(금) 17:00까지) 도착분만 인정하며, 유웨이어플라이에서 발송용 봉투를 출력해 (16979) 경기도 용인시 기흥구 강남로 40 강남대학교 본관 110호 입학전형관리팀으로 보낸다. 원본 제출이 원칙이며 성적증명서에 평점평균이나 백분율 환산 성적이 없으면 본교가 환산한다. 필리핀 대학은 외무성(DFA) 공증(레드리본)을 받는다. 예정증명서를 낸 최종 등록자는 수료증명서 또는 졸업·학위취득증명서를 2027년 2월 24일(수) 17:00까지 우편(마감일 도착)이나 방문으로 내야 하며 내지 않으면 최종 불합격이다."
+    },
+    {
+      "key": "campus-support",
+      "heading": "장애학생 지원·생활관·교통",
+      "pageStart": 31,
+      "pageEnd": 33,
+      "content": "장애학생지원센터(031-899-7175, 7177, 7179)는 우선수강신청, 학습도우미(수화통역·속기), 이동지원차량, 기숙사 우선배정, 전용 휴게실·상담실 등을 지원한다. 생활관은 심전 제1관(4인 1실, 학기당 670,000원)과 심전 제2관(아파트형 6인 1실, 학기당 1,250,000원)이 있고 자치회비·시설보증금은 별도다. 신·편입생 첫 학기는 거리순으로 선발한다. 학기 중 수인분당선 기흥역과 캠퍼스를 오가는 무료 순환버스를 운행한다."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "document-only",
+      "scopeType": "category",
+      "scopeValue": "인문사회계열(복지융합대학, 경영관리대학, 글로벌문화콘텐츠대학), 자연계열(공과대학), 디자인학과, 체육학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입",
+        "특성화고교졸업자",
+        "기초생활수급자 및 차상위계층",
+        "장애인 등 대상자"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기·면접·실기 없이 전적대학 성적 100%로 일괄합산 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        13,
+        21,
+        22,
+        24,
+        25
+      ],
+      "notes": "전적대학 성적은 최종대학 성적표의 100점 기준 백분율 환산성적을 그대로 반영(없으면 본교 환산). 동점자는 전적대학 취득학점, 전공과목 이수학점, 최종학기 취득학점(계절학기 제외), 최종학기 성적 백분율 순. 디자인학과·체육학과는 동일계열 출신자만 지원 가능.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문",
+          "자연",
+          "예체능"
+        ],
+        "finalPriorUniversityWeight": 100
+      }
+    },
+    {
+      "key": "teacher-interview",
+      "scopeType": "college",
+      "scopeValue": "사범대학(교육학과, 유아교육과, 초등특수교육과, 중등특수교육과)",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기 없이 전적대학 성적 70%와 면접고사 30%로 일괄합산 선발(제출서류 기반 블라인드 면접, 7분 이내)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 30,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        13,
+        4
+      ],
+      "notes": "면접 2027. 1. 22.(금), 서류 미제출자를 뺀 지원자 전원 면접. 평가요소는 교직적성 및 지원동기, 학업의지 및 발전가능성, 인성 및 의사소통. 동점자는 전적대학 취득학점, 전공과목 이수학점, 최종학기 취득학점, 최종학기 성적 백분율, 면접점수 순. 전형료 100,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "finalPriorUniversityWeight": 70
+      }
+    },
+    {
+      "key": "music-practical",
+      "scopeType": "major",
+      "scopeValue": "음악학과(피아노, 성악, 관현악)",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기 없이 전적대학 성적 20%와 실기고사 80%로 일괄합산 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 80,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        13,
+        28
+      ],
+      "notes": "실기 2027. 1. 26.(화). 피아노 자유곡 2곡, 성악 독일가곡과 이태리 가곡·아리아 각 1곡, 관현악 자유곡 1곡(바이올린, 첼로, 플루트, 클라리넷). 실기 800점 중 480점 미만 불합격. 동점자는 실기고사 점수, 전적대학 취득학점, 전공과목 이수학점 순. 전형료 100,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "예체능"
+        ],
+        "finalPriorUniversityWeight": 20
+      }
+    },
+    {
+      "key": "commission",
+      "scopeType": "major",
+      "scopeValue": "사회복지학부(야), 상경학부(야), 법행정세무학부(야)",
+      "transferTypes": [
+        "공무원위탁",
+        "군위탁"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "서류심사 100%로 지원자격만 심사해 합격 여부 결정",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 100,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        26,
+        27
+      ],
+      "notes": "공무원위탁은 교육부장관 추천 공무원(재직증명서 제출), 군위탁은 국방부장관 추천·교육부장관 승인자(군복무확인서 제출). 인원은 약간 명.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ]
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application",
+      "audience": "전체 지원자",
+      "label": "원서접수",
+      "startsAt": null,
+      "endsAt": "2026-12-09T18:00:00+09:00",
+      "startsOn": "2026-12-02",
+      "endsOn": "2026-12-09",
+      "displayText": "2026. 12. 2.(수) ~ 12. 9.(수) 18:00",
+      "details": "입학학생처 홈페이지(admission.kangnam.ac.kr) 연결 유웨이어플라이 인터넷 접수. 결제 후 취소·변경 불가.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "fee-waiver-documents",
+      "audience": "전형료 감면 대상자(기초생활수급자·차상위·한부모·국가보훈)",
+      "label": "전형료 감면 서류 우편 마감",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2026-12-11",
+      "endsOn": null,
+      "displayText": "2026. 12. 11.(금)까지(우체국 소인 인정)",
+      "details": "원서와 자격 증빙서류(2026. 12. 2. 이후 발급) 우편 제출 시 결제 전형료에서 5,000원 뺀 금액 환불.",
+      "sourcePage": 8,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "low-income-documents",
+      "audience": "기초생활수급자 및 차상위계층 전형",
+      "label": "기초생활·차상위 전형 서류제출",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2026-12-02",
+      "endsOn": "2026-12-18",
+      "displayText": "2026. 12. 2.(수) ~ 12. 18.(금)",
+      "details": "지원자격 서류는 이 기간 안에 우편 제출. 성적이 1월에 나오면 성적증명서는 2027. 1. 20.까지.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "documents-teacher",
+      "audience": "사범대학 지원자, 장애인등대상자전형",
+      "label": "사범대학·장애인등 서류제출",
+      "startsAt": null,
+      "endsAt": "2027-01-15T17:00:00+09:00",
+      "startsOn": "2027-01-11",
+      "endsOn": "2027-01-15",
+      "displayText": "2027. 1. 11.(월) ~ 1. 15.(금) 17:00",
+      "details": "사범대학은 성적이 1. 15. 이후 발급되면 현 성적표를 먼저 내고 최종 성적표를 1. 20.까지 제출.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "documents",
+      "audience": "일반편입, 학사편입, 특성화고교졸업자전형",
+      "label": "서류제출",
+      "startsAt": null,
+      "endsAt": "2027-01-20T17:00:00+09:00",
+      "startsOn": "2027-01-11",
+      "endsOn": "2027-01-20",
+      "displayText": "2027. 1. 11.(월) ~ 1. 20.(수) 17:00",
+      "details": "일반·학사편입은 유웨이어플라이 온라인 업로드(PDF 1개, 20MB 이하), 우편·방문은 마감일 17:00 도착분.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "venue",
+      "audience": "사범대학, 음악학과",
+      "label": "사범대학·음악학과 고사장 확인",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-20",
+      "endsOn": null,
+      "displayText": "2027. 1. 20.(수)",
+      "details": "고사시간과 고사장은 입학학생처 홈페이지 공지.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "interview",
+      "audience": "사범대학 지원자(서류 미제출자 제외 전원)",
+      "label": "사범대학 면접고사",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-22",
+      "endsOn": null,
+      "displayText": "2027. 1. 22.(금)",
+      "details": "제출서류 기반 블라인드 면접, 7분 이내.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "practical-exam",
+      "audience": "음악학과 지원자",
+      "label": "음악학과 실기고사",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-26",
+      "endsOn": null,
+      "displayText": "2027. 1. 26.(화)",
+      "details": "세부 시간 추후 공지. 암보 연주, 성악·관현악 반주자 동반 필수. 800점 중 480점 미만 불합격.",
+      "sourcePage": 28,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "result",
+      "audience": "전체 지원자",
+      "label": "합격자 발표",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-02-05",
+      "endsOn": null,
+      "displayText": "2027. 2. 5.(금)",
+      "details": "입학학생처 홈페이지 공지, 개별 통보 없음.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "registration",
+      "audience": "최초합격자",
+      "label": "최초합격자 등록",
+      "startsAt": null,
+      "endsAt": "2027-02-11T16:00:00+09:00",
+      "startsOn": "2027-02-10",
+      "endsOn": "2027-02-11",
+      "displayText": "2027. 2. 10.(수) ~ 2. 11.(목) 16:00",
+      "details": "입학학생처 홈페이지에서 합격자 조회 후 안내에 따라 등록(합격통지서·등록금 고지서 인터넷 출력).",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-1",
+      "audience": "추가합격자",
+      "label": "1차 추가합격자 발표",
+      "startsAt": "2027-02-12T14:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-12",
+      "endsOn": null,
+      "displayText": "2027. 2. 12.(금) 14:00 예정",
+      "details": "입학학생처 홈페이지 공지, 개별 통보 없음.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-1-registration",
+      "audience": "1차 추가합격자",
+      "label": "1차 추가합격자 등록마감",
+      "startsAt": null,
+      "endsAt": "2027-02-15T16:00:00+09:00",
+      "startsOn": "2027-02-15",
+      "endsOn": null,
+      "displayText": "2027. 2. 15.(월) 16:00까지",
+      "details": "입학학생처 홈페이지 안내에 따라 등록.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-2",
+      "audience": "추가합격자",
+      "label": "2차 추가합격자 발표",
+      "startsAt": "2027-02-15T21:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-15",
+      "endsOn": null,
+      "displayText": "2027. 2. 15.(월) 21:00 예정",
+      "details": "입학학생처 홈페이지 공지, 개별 통보 없음.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-2-registration",
+      "audience": "2차 추가합격자",
+      "label": "2차 추가합격자 등록마감",
+      "startsAt": null,
+      "endsAt": "2027-02-16T16:00:00+09:00",
+      "startsOn": "2027-02-16",
+      "endsOn": null,
+      "displayText": "2027. 2. 16.(화) 16:00까지",
+      "details": "입학학생처 홈페이지 안내에 따라 등록.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-3",
+      "audience": "3차 이후 추가합격자",
+      "label": "3차 이후 추가합격 개별 통보",
+      "startsAt": "2027-02-16T21:00:00+09:00",
+      "endsAt": "2027-02-18T18:00:00+09:00",
+      "startsOn": "2027-02-16",
+      "endsOn": "2027-02-18",
+      "displayText": "2027. 2. 16.(화) 21:00 ~ 2. 18.(목) 18:00",
+      "details": "전화 개별 통보. 3차 발표 2. 16.(화) 21:00·등록 2. 17.(수) 16:00, 4차 발표 2. 17.(수) 21:00·등록 2. 18.(목) 12:00, 5차 발표 2. 18.(목) 18:00까지·등록 2. 19.(금) 14:00. 5분 간격 3번 통화 불발 시 다음 순위로 넘어감.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "withdrawal",
+      "audience": "등록 후 포기자",
+      "label": "등록포기·환불 신청 마감",
+      "startsAt": "2027-02-11T16:00:00+09:00",
+      "endsAt": "2027-02-18T12:00:00+09:00",
+      "startsOn": "2027-02-11",
+      "endsOn": "2027-02-18",
+      "displayText": "2027. 2. 11.(목) 16:00 이후 ~ 2. 18.(목) 12:00",
+      "details": "입학학생처 홈페이지 '등록금 환불 신청'에서 인터넷으로만 신청. 이후는 교육부 반환기준 적용.",
+      "sourcePage": 11,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "final-registration",
+      "audience": "3차 이후 추가합격자",
+      "label": "추가합격자 등록마감",
+      "startsAt": null,
+      "endsAt": "2027-02-19T14:00:00+09:00",
+      "startsOn": "2027-02-19",
+      "endsOn": null,
+      "displayText": "2027. 2. 19.(금) 14:00까지",
+      "details": "5차 추가합격자 등록마감. 이후 결원은 추가모집으로 이월.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "final-documents",
+      "audience": "졸업(수료)예정 증명서를 낸 최종 등록자",
+      "label": "최종등록자 서류 제출 마감",
+      "startsAt": null,
+      "endsAt": "2027-02-24T17:00:00+09:00",
+      "startsOn": "2027-02-24",
+      "endsOn": null,
+      "displayText": "2027. 2. 24.(수) 17:00까지",
+      "details": "수료증명서 또는 졸업·학위취득증명서를 우편(마감일 도착)이나 방문 제출. 미제출 시 최종 불합격.",
+      "sourcePage": 30,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "college": "복지융합대학",
+      "category": "인문",
+      "major": "사회복지학전공·사회서비스학전공·시니어비지니스학과(단과대학 단위 모집)",
+      "general": 24,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "detailMajors": [
+          "사회복지학전공",
+          "사회서비스학전공",
+          "시니어비지니스학과"
+        ],
+        "recruitmentUnit": "단과대학",
+        "specialQuotas": {
+          "기초생활수급자 및 차상위계층": 1
+        }
+      }
+    },
+    {
+      "college": "복지융합대학",
+      "category": "인문",
+      "major": "사회복지학부(야) 사회복지학전공",
+      "general": 6,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "recruitmentUnit": "학부",
+        "dayNight": "야간",
+        "militaryCommission": "약간명",
+        "civilServantCommission": "약간명"
+      }
+    },
+    {
+      "college": "예체능대학",
+      "category": "예체능",
+      "major": "디자인학과",
+      "general": 13,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "specialQuotas": {
+          "특성화고교졸업자": 1
+        },
+        "sameFieldOnly": true
+      }
+    },
+    {
+      "college": "예체능대학",
+      "category": "예체능",
+      "major": "체육학과",
+      "general": 16,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "sameFieldOnly": true
+      }
+    },
+    {
+      "college": "예체능대학",
+      "category": "예체능",
+      "major": "음악학과(피아노·성악·관현악)",
+      "general": 12,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "music",
+        "detailMajors": [
+          "피아노",
+          "성악",
+          "관현악"
+        ]
+      }
+    },
+    {
+      "college": "경영관리대학",
+      "category": "인문",
+      "major": "상경학부(경영학전공·경제금융학전공·국제무역학전공)",
+      "general": 40,
+      "bachelor": 5,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "detailMajors": [
+          "경영학전공",
+          "경제금융학전공",
+          "국제무역학전공"
+        ],
+        "recruitmentUnit": "학부",
+        "specialQuotas": {
+          "기초생활수급자 및 차상위계층": 1
+        }
+      }
+    },
+    {
+      "college": "경영관리대학",
+      "category": "인문",
+      "major": "상경학부(야)(경영학전공·경제금융학전공)",
+      "general": 11,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "detailMajors": [
+          "경영학전공",
+          "경제금융학전공"
+        ],
+        "recruitmentUnit": "학부",
+        "dayNight": "야간",
+        "militaryCommission": "약간명",
+        "civilServantCommission": "약간명"
+      }
+    },
+    {
+      "college": "경영관리대학",
+      "category": "인문",
+      "major": "법행정세무학부(세무학전공·법행정학전공)",
+      "general": 32,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "detailMajors": [
+          "세무학전공",
+          "법행정학전공"
+        ],
+        "recruitmentUnit": "학부",
+        "specialQuotas": {
+          "특성화고교졸업자": 2,
+          "기초생활수급자 및 차상위계층": 1
+        }
+      }
+    },
+    {
+      "college": "경영관리대학",
+      "category": "인문",
+      "major": "법행정세무학부(야)(세무학전공·법행정학전공)",
+      "general": 11,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "detailMajors": [
+          "세무학전공",
+          "법행정학전공"
+        ],
+        "recruitmentUnit": "학부",
+        "specialQuotas": {
+          "특성화고교졸업자": 1
+        },
+        "dayNight": "야간",
+        "militaryCommission": "약간명",
+        "civilServantCommission": "약간명"
+      }
+    },
+    {
+      "college": "글로벌문화콘텐츠대학",
+      "category": "인문",
+      "major": "문화콘텐츠학과·국제지역학과·중국콘텐츠비지니스학과·기독교커뮤니케이션학과(단과대학 단위 모집)",
+      "general": 57,
+      "bachelor": 5,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "detailMajors": [
+          "문화콘텐츠학과",
+          "국제지역학과",
+          "중국콘텐츠비지니스학과",
+          "기독교커뮤니케이션학과"
+        ],
+        "recruitmentUnit": "단과대학",
+        "specialQuotas": {
+          "기초생활수급자 및 차상위계층": 2,
+          "장애인 등 대상자": 1
+        }
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "컴퓨터공학부(소프트웨어전공·메타버스게임전공)",
+      "general": 39,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "detailMajors": [
+          "소프트웨어전공",
+          "메타버스게임전공"
+        ],
+        "recruitmentUnit": "학부",
+        "specialQuotas": {
+          "특성화고교졸업자": 4
+        }
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "인공지능융합공학부(인공지능전공·데이터사이언스전공)",
+      "general": 30,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "detailMajors": [
+          "인공지능전공",
+          "데이터사이언스전공"
+        ],
+        "recruitmentUnit": "학부"
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "전자반도체공학부(전자공학전공·반도체공학전공·스마트모빌리티전공)",
+      "general": 10,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "detailMajors": [
+          "전자공학전공",
+          "반도체공학전공",
+          "스마트모빌리티전공"
+        ],
+        "recruitmentUnit": "학부"
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "부동산건설학부(부동산학전공·스마트도시공학전공·건축공학전공)",
+      "general": 25,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "document",
+        "detailMajors": [
+          "부동산학전공",
+          "스마트도시공학전공",
+          "건축공학전공"
+        ],
+        "recruitmentUnit": "학부",
+        "specialQuotas": {
+          "기초생활수급자 및 차상위계층": 1
+        }
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "교육학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "teacher"
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "유아교육과",
+      "general": 6,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "teacher"
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "초등특수교육과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "teacher"
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "중등특수교육과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "teacher"
+      }
+    }
+  ],
+  "validation": {
+    "expectedProgramRows": 18,
+    "expectedGeneralTotal": 338,
+    "expectedBachelorTotal": 29,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 4,
+    "expectedScheduleRows": 18,
+    "tablesChecked": [
+      "PDF 3페이지 모집단위 및 모집인원 표(렌더링 육안 대조, 합계 행 일반 338·학사 29·특성화고교졸업자 8·기초생활수급자 및 차상위계층 6·장애인 등 대상자 1, 공무원위탁·군위탁 약간 명)",
+      "PDF 4페이지 전형일정 표, 10페이지 합격자 발표·등록 표(렌더링 육안 대조, 요일 검산)",
+      "PDF 13페이지 전형요소 및 반영비율·동점자 처리기준(렌더링 육안 대조), 26·27페이지 위탁 서류심사 100%, 28페이지 음악학과 실기 배점",
+      "PDF 8·9페이지 전형료·환불처리기준"
+    ],
+    "notes": [
+      "PDF 텍스트 레이어 35/35페이지, 인쇄 쪽번호와 PDF 물리 페이지가 같다",
+      "공무원위탁·군위탁 '약간 명'은 야간 3개 학부 행에 두 칸을 합쳐 표시돼 있어 두 전형 모두 약간 명으로 처리",
+      "15~20쪽 디자인학과(378개)·체육학과(220개) 동일계열 학과명 목록은 지식 문장에 개수만 적고 목록 자체는 옮기지 않았다"
+    ]
+  }
+}

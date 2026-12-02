@@ -1,0 +1,1092 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "건국대학교",
+    "campus": "서울",
+    "admissionYear": 2027,
+    "documentType": "최종 모집요강",
+    "title": "2027학년도 건국대학교 편입학 모집요강",
+    "sourceFile": "2027학년도_건국대학교_편입학모집요강.pdf",
+    "sourceUrl": null,
+    "sha256": "069d02b12418f89876d8d334b87b518496e6a3ec4a5a044ca1ff3561d6a9fa12",
+    "fileSizeBytes": 1179307,
+    "pageCount": 24,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-11-25T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "final",
+      "campuses": [
+        "서울캠퍼스"
+      ],
+      "pdfCreatedOn": "2026-11-24",
+      "tableExtraction": "PyMuPDF get_text + 3·4·7·9·11·18·22쪽 렌더링 육안 대조 + 모집인원 합계(332·60·10) 행 단위 대조",
+      "replacesScheduleNotice": "2027-konkuk-transfer-written-exam.schedule.json(필기고사 2026. 12. 24. 예정 → 확정, 인문계 10:00·자연계 14:00)",
+      "sourceErrata": [
+        "21쪽 지원자 유의사항 5)는 '2026학년도 편제 및 정원조정'으로 적었으나 5쪽 안내사항은 '2027학년도 편제'다.",
+        "7쪽 우선선발 표의 대상시험은 모집단위별(공과대학 5급 기술·변리사 등)로 나뉘지만 대상조건 칸은 모든 시험(5급 행정·기술, 외교관 후보자, 법원행정고시, 입법고시, 공인회계사, 변리사, 관세사)을 한 칸에 묶어 적었다.",
+        "8쪽 2학년 수료기준 학점표에 사범대학(70학점)이 있으나 2027학년도 모집단위에는 사범대학이 없다."
+      ],
+      "notice": "모집요강에 명시하지 않은 사항은 관계법령, 관련지침, 본교 편입학 사정원칙과 대학입학전형관리위원회 결정에 따른다. 전형 일정은 상황에 따라 일부 바뀔 수 있다."
+    }
+  },
+  "sections": [
+    {
+      "key": "quota",
+      "heading": "모집인원",
+      "pageStart": 3,
+      "pageEnd": 5,
+      "content": "2027학년도 건국대학교(서울캠퍼스) 편입학 모집인원은 일반편입 332명, 학사편입 60명이고, 별도로 특성화고졸재직자 10명(공과대학 산업경영융합학부)을 뽑는다. 표에 없는 모집단위는 2027학년도 편입학에서 선발하지 않는다. 학사편입은 모집단위별 입학정원의 4% 이내, 서울캠퍼스 전체 입학정원(3,020명)의 2%(60명) 이내다. 우선선발 모집인원은 일반편입 모집단위별 모집인원의 20% 이내, 학사편입 40% 이내(소수점 절사)다. 일반편입 우선선발 모집단위는 공과대학 사회환경공학부·기계·로봇·자동차공학부·전기전자공학부·화공·생명·에너지공학부·재료공학과·항공우주·모빌리티공학과·생물공학과·산업공학과, 사회과학대학 정치외교학과·경제학과·행정학과·국제무역학과·응용통계학과, 경영대학 경영학과다. 학사편입 우선선발 모집단위는 사회환경공학부·전기전자공학부·경영학과다. 일반편입 인원이 많은 모집단위는 경영학과 27명, 기계·로봇·자동차공학부 25명, 사회환경공학부 22명, 전기전자공학부 21명, 경제학과 20명이다. 인공지능컴퓨터공학부 컴퓨터공학과는 일반편입 없이 학사편입 2명만 뽑는다. 산업경영융합학부 지원자는 특성화고졸재직자 전형으로만 지원할 수 있고 그 지원자격을 충족해야 한다. 모집단위·학과 명칭·모집인원은 2027학년도 편제와 정원조정에 따라 바뀔 수 있다. 공과대학 사회환경공학부·기계·로봇·자동차공학부·전기전자공학부·화공·생명·에너지공학부·항공우주·모빌리티공학과·산업공학과·재료공학과·생물공학과는 공학인증(ABEEK)을 운영해 졸업하려면 공학인증 이수 요건을 충족해야 한다. 수의학과 편입 합격자는 전적대학에서 2학년 이상을 수료했더라도 학점인정 결과 수의예과 수료학점(86학점)에 못 미치면 부족학점을 추가로 이수해야 한다."
+    },
+    {
+      "key": "general-eligibility",
+      "heading": "일반편입 지원자격",
+      "pageStart": 6,
+      "pageEnd": 7,
+      "content": "일반편입 지원자격은 국내·외 4년제 대학(원격대·산업대 포함)에서 2학년 또는 4학기(계절학기 제외) 이상 수료(예정)하고 출신 대학 수료 기준 이상의 학점을 이수한 자(계절학기 학점 인정, 영국학제 3년제 대학은 2년 이상 재학하고 졸업학점의 2/3 이상 취득), 국내·외 전문대학 졸업(예정)자로 전문학사학위 취득(예정)자 또는 동등 학력 인정자, 학점인정법·평생교육법에 의한 전문학사학위 취득(예정)자나 학사학위 과정 중 취득 학점이 본교 모집단위별 2학년 수료기준 이상인 자, 교육부 지정 83개 전문대학 간호학과 4년제 과정에서 2학년 또는 4학기 이상 수료(예정)한 자다. 수료는 출신 대학 수료(예정)증명서 발행이 가능한 경우를 뜻하며, 최종합격 후 학력조회에서 미수료가 확인되면 합격·입학을 취소하고 전형료도 돌려주지 않는다. 국외대학 출신자는 수료기준 이수학점 등을 확인할 증빙서류(학칙 등)를 추가로 내야 한다. 학점인정·평생교육 경로 지원자의 본교 2학년 수료기준 학점은 문과대학·공과대학 산업경영융합학부·사회과학대학·경영대학·부동산과학원 62학점, 이과대학·건축대학·공과대학(산업경영융합학부 제외)·융합생명과학대학·예술디자인대학 66학점, 사범대학 70학점, 수의과대학 86학점 이상이다."
+    },
+    {
+      "key": "bachelor-eligibility",
+      "heading": "학사편입 지원자격",
+      "pageStart": 6,
+      "pageEnd": 6,
+      "content": "학사편입 지원자격은 국내·외 4년제 대학 졸업자(2027년 2월 졸업예정자 포함)로 학사학위 취득(예정)자 또는 그 이상 학력자, 학점인정제·독학학위제에 의한 학사학위 취득자 또는 2027년 2월 취득 예정자(전문학사학위 취득자는 지원 불가), 기타 법령에 의한 학사학위 취득자 또는 2027년 2월 취득 예정자다. 학점인정법 경로로 학력인정(예정) 증명서를 낸 경우 입학개시일 전까지 학사학위수여증명서를 반드시 내야 한다. 학사편입 자격을 갖춘 지원자는 일반편입에도 지원할 수 있다."
+    },
+    {
+      "key": "specialized-worker",
+      "heading": "특성화고졸재직자 지원자격",
+      "pageStart": 6,
+      "pageEnd": 7,
+      "content": "특성화고졸재직자 전형은 공과대학 산업경영융합학부에서 10명을 뽑는다. 일반편입 지원자격을 충족하고, 직업교육훈련위탁 과정을 1년 이상 이수한 일반고 졸업자, 산업수요 맞춤형 고등학교 졸업자, 특성화고등학교(체험위주 교육 전문 고교 제외) 졸업자, 특성화고 동등 과정 평생교육시설 이수자 중 하나여야 한다. 4대 보험 중 1개 이상 가입 산업체(상시근로자 5인 이상 사업체, 창업·자영업 포함, 국가·지자체·공공단체 포함, 4대 보험 비대상 농·수산업 종사자는 공적증명서로 인정)에서 근무경력 합계가 2027년 2월 28일 기준 3년(365일×3년) 이상이어야 하고, 원서접수 시작일에 재직 중이며 입학(개강일) 때도 재직 상태여야 한다. 군 의무복무 경력은 재직기간에 포함한다(입학 시 전역 상태여야 함). 일용근로 고용·산재보험 기간은 빼고 상용근로 가입 기간만 인정한다. 재직 관련 서류는 2026. 12. 1.(화) 이후 발급분만 인정한다."
+    },
+    {
+      "key": "priority",
+      "heading": "우선선발 지원자격",
+      "pageStart": 7,
+      "pageEnd": 7,
+      "content": "우선선발은 일반편입·학사편입 공통 지원자격을 갖추고 아래 조건을 하나 이상 충족한 자가 지원한다. 공과대학 우선선발 모집단위의 대상시험은 국가공무원5급(기술)과 변리사, 사회과학대학은 국가공무원5급(행정)·외교관 후보자·법원행정고시·입법고시·관세사, 경영대학 경영학과는 국내 공인회계사다. 대상조건은 2026년 1월 이후 국가공무원5급(행정·기술) 공개경쟁채용시험, 외교관 후보자, 법원행정고시, 입법고시, 공인회계사, 변리사, 관세사 1차 합격자 및 2025년 1월 이후 같은 고시·자격 1차 합격 경험자이며, 최종합격자는 지원할 수 없다. 우선선발 지원자는 일반선발에 지원할 수 없다."
+    },
+    {
+      "key": "applicant-rules",
+      "heading": "지원 유의사항",
+      "pageStart": 8,
+      "pageEnd": 8,
+      "content": "지원자는 일반편입·학사편입·특성화고졸재직자 중 1개 전형과 그 안의 1개 모집단위에만 지원할 수 있다. 우선선발 지원자는 일반선발에 지원할 수 없다. 전적대학 계열과 관계없이 지원할 수 있다. 출신 대학 학칙에 따라 징계 제적된 자는 지원할 수 없다. 건국대학교 학생의 서울캠퍼스 편입학 지원은 서울캠퍼스 소속이면 제적생·휴학생·재학생은 불가하고 졸업생만 가능하며(재학생 중 2027년 2월 졸업예정자는 가능), 글로컬캠퍼스 소속이면 제적생·휴학생·재학생·졸업생 모두 가능하다."
+    },
+    {
+      "key": "selection-method",
+      "heading": "전형방법",
+      "pageStart": 9,
+      "pageEnd": 9,
+      "content": "우선선발(우선선발 모집단위)은 일괄합산으로 자격실적심사 70%(700점)와 서류평가 30%(300점), 합계 1,000점이다. 일반선발(공통)은 1단계 필기고사 100%(1,000점)로 모집인원의 7배수를 선발하고, 2단계에서 1단계 성적 70%(700점)와 서류평가 30%(300점)를 합산한다. 모집단위별 총점 석차순으로 최종 선발하며, 서류를 내지 않거나 고사에 결시하면 선발대상에서 제외한다."
+    },
+    {
+      "key": "written-exam",
+      "heading": "필기고사 안내",
+      "pageStart": 9,
+      "pageEnd": 10,
+      "content": "필기고사는 5지선다형이며 고사시간은 60분이다. 인문계 모집단위는 영어 40문항(100점)만 보고, 자연계 모집단위는 영어 20문항(40점)과 수학 20문항(60점)을 본다. 수학은 미적분학의 일변수 미적분, 곡선, 무한수열 및 급수, 벡터, 편도함수와 적분 등을 낸다. 영어는 편입 후 전공서적을 영어로 읽을 수 있는 능력을 측정하기 위해 독해력 중심으로 평가하며 수능·토익 독해 문제 형식으로 어휘력·독해력·추론·문법 등을 낸다. 필기고사는 2026. 12. 24.(목)에 인문계 10:00~11:00, 자연계 14:00~15:00이며 우선선발은 필기고사가 없다."
+    },
+    {
+      "key": "document-evaluation",
+      "heading": "서류평가 및 학업계획서",
+      "pageStart": 10,
+      "pageEnd": 16,
+      "content": "서류평가는 인문계·자연계 1단계 합격자와 우선선발 지원자를 대상으로 제출서류를 바탕으로 학업역량(학업성취도·학업태도·탐구력) 200점과 진로역량(전공 관련 교과 이수 노력·성취도, 진로 탐색 활동과 경험) 100점, 총 300점으로 평가한다. 학업계획서는 원서접수 사이트에서 온라인으로 입력하며 문항 1은 지원 동기와 노력한 과정(띄어쓰기 포함 1,500자 이내), 문항 2는 학업계획 및 진로계획(800자 이내)이다. 한글로 작성해야 하고, 2027. 1. 5.(화) 1단계 합격자 발표 이후부터 1. 7.(목) 17:00까지 수정·작성할 수 있으며 마감 시각에 최종 저장본이 자동 제출된다. 세부 전공은 건축학부, 융합생명과학대학 생명공학부·식품융합학부·환경생태과학부 지원자만 적는다. 지원자 성명이나 부모·친인척의 실명, 사회적·경제적 지위를 암시하는 내용을 적으면 불이익을 받을 수 있다."
+    },
+    {
+      "key": "tiebreak",
+      "heading": "동점자 처리기준",
+      "pageStart": 11,
+      "pageEnd": 11,
+      "content": "일반선발 동점자는 1단계에서 인문계는 필기고사 영어 3점 문항 다득점수, 자연계는 필기고사 수학 다득점수 순이다. 2단계에서는 서류평가 총점, 서류평가 학업역량 점수, 그다음 인문계는 필기고사 영어 3점 문항 다득점수, 자연계는 필기고사 수학 다득점수 순이다. 우선선발 동점자는 서류평가 학업역량 점수 순이다."
+    },
+    {
+      "key": "documents",
+      "heading": "제출서류",
+      "pageStart": 12,
+      "pageEnd": 15,
+      "content": "서류는 일반선발 1단계 합격자 전원과 우선선발 지원자 전원이 2027. 1. 5.(화) 1단계 합격자 발표 이후부터 1. 7.(목) 17:00까지 원서접수 사이트에 PDF로 업로드한다(우편·방문·이미지 파일 불가). 서류 제출 마감일 기준 3개월 이내 발급분이어야 하고, 모든 서류 오른쪽 위에 모집단위명·수험번호·성명을 적는다. 일반편입(국내 4년제·교육부 지정 간호 전문대학 수료자)은 전 학년 성적증명서(전체 성적 백분위 기재)와 수료(예정)증명서(2학년 또는 4학기 이상 수료 사실 기재), 전문대학 졸업자는 성적증명서와 졸업(예정)증명서, 시간제·학점은행제는 출신 대학과 평생교육진흥원 성적증명서와 학위수여(예정)증명서, 국외대학 출신자는 성적증명서·졸업 또는 재학사실 증명서·졸업요구학점 등 증빙·학력조회동의서를 낸다. 학사편입은 성적증명서와 졸업(예정)증명서 또는 학사학위수여(예정)증명서를 낸다. 특성화고졸재직자는 일반편입 서류에 더해 고등학교 학교생활기록부·졸업증명서, 국민건강보험 자격득실확인서(2026. 12. 1. 이후 발급분, 없으면 국민연금가입증명서나 고용·산재보험 자격이력내역서), 필요 시 주민등록표 초본을 낸다. 우선선발 지원자는 자격 서류에 더해 자격시험 1차 합격증명서와 성적표(5급 공채는 1차 성적표, 2차 응시자는 2차 성적표)를 낸다. 국외 서류는 한국어 번역공증과 아포스티유 또는 영사확인이 필요하다. 최종등록자 중 PDF로 서류를 낸 사람은 원본 전체를 2027. 2. 19.(금)까지(우편 소인 인정) 등기우편으로만 입학팀에 내야 하며, 내지 않으면 입학 후라도 입학이 취소될 수 있다."
+    },
+    {
+      "key": "application",
+      "heading": "원서접수",
+      "pageStart": 17,
+      "pageEnd": 18,
+      "content": "원서접수는 2026. 12. 1.(화) 10:00부터 12. 3.(목) 17:00까지 입학처 홈페이지를 거쳐 진학어플라이(www.jinhakapply.com)에서 한다. 지원자 본인 명의로 회원가입해야 하고, 최근 6개월 이내 증명사진(JPEG)을 올린다. 전형료 납부 후에는 전형유형·모집단위 등 기재사항 수정과 원서접수 취소가 불가하다. 필기고사 응시자는 수험표를 지참한다."
+    },
+    {
+      "key": "schedule-overview",
+      "heading": "전형일정",
+      "pageStart": 18,
+      "pageEnd": 18,
+      "content": "원서접수 2026. 12. 1.(화) 10:00~12. 3.(목) 17:00, 필기고사(우선선발 제외) 2026. 12. 24.(목) 인문계 10:00~11:00·자연계 14:00~15:00(입실 완료시간과 고사장은 고사 3~4일 전 입학처 홈페이지 공고), 1단계 합격자 발표 2027. 1. 5.(화) 14:00 예정, 서류제출·2단계 전형료 납부·학업계획서 입력 2027. 1. 5.(화) 발표 이후~1. 7.(목) 17:00, 최초합격자 발표 2027. 2. 5.(금) 14:00 예정, 최초합격자 등록 2. 10.(수) 10:00~2. 12.(금) 16:00, 추가합격자 발표 2. 16.(화) 10:00~2. 18.(목) 18:00, 추가합격자 등록 2. 16.(화) 10:00~2. 19.(금) 14:00이다. 합격자 발표 등 전형 일정은 상황에 따라 일부 바뀔 수 있다."
+    },
+    {
+      "key": "results-registration",
+      "heading": "합격자 발표 및 등록",
+      "pageStart": 18,
+      "pageEnd": 20,
+      "content": "최초합격자는 개별 통보하지 않으므로 입학처 홈페이지(admission.konkuk.ac.kr)에서 직접 확인해야 한다. 편입학에 복수 합격한 사람은 1개 대학 1개 전형에만 등록해야 한다. 편입생은 3학년이 아니라 전체 학년 수강신청 기간에 수강신청을 해야 한다. 결원이 생기면 성적순으로 추가합격자를 뽑으며, 추가합격자 발표는 입학처 홈페이지 공고와 개별 전화 통보로 하고 2027. 2. 18.(목) 18:00 이후에는 추가합격 통보를 할 수 없다. 3회 통화까지 연락이 안 되거나 기간 내 등록하지 않으면 등록 의사가 없는 것으로 보고 차순위자에게 통보한다. 등록포기(등록금 환불) 신청은 2027. 2. 18.(목) 17:50까지 입학처 홈페이지에서 인터넷으로 한다. 입학처 전화 02-450-0007."
+    },
+    {
+      "key": "applicant-notes",
+      "heading": "지원자 유의사항",
+      "pageStart": 21,
+      "pageEnd": 21,
+      "content": "입학전형 성적과 평가내용은 공개하지 않는다. 필수서류 미제출자와 지원자격 미충족자는 성적과 관계없이 선발대상에서 제외한다. 접수 후에는 지원사항 변경·취소·서류 반환이 불가하고 고사에 결시하면 선발대상에서 제외한다. 모집인원 내 석차라도 학력수준이 현저히 부적합하거나 대학수학에 지장이 있다고 판단되면 대학입학전형관리위원회 결의로 선발하지 않을 수 있다. 부정한 방법으로 지원하면 입학 전후를 막론하고 입학을 무효로 하며, 서류 위조 등으로 입학이 취소된 자는 취소일로부터 3년간 입학할 수 없다."
+    },
+    {
+      "key": "fee-refund",
+      "heading": "전형료 및 환불",
+      "pageStart": 22,
+      "pageEnd": 23,
+      "content": "일반선발 전형료는 1단계(필기고사) 70,000원과 2단계(서류평가) 20,000원이고 우선선발은 90,000원이다(인터넷 원서접수 수수료 포함). 일반선발 1단계 합격자가 2단계 전형료를 기한 내에 내지 않으면 지원자격이 박탈된다. 우선선발도 2단계 원서접수 사이트에서 접수한 뒤 서류제출과 학업계획서 작성을 해야 한다(2단계 전형료 없음). 국가보훈대상자와 국민기초생활수급자는 2026. 12. 1.(화) 10:00~12. 3.(목) 17:00에 증빙서류(2026. 12. 1. 이후 발급분)를 PDF로 올리면 검토 후 전형료(원서접수 수수료 제외)를 환불받는다. 접수 후에는 원칙적으로 전형료를 돌려주지 않지만 과납·학교 귀책·천재지변·입원·사망 등은 반환한다. 기타 사유가 인정되면 1단계 전형료는 원서접수 마감 전 전액, 필기고사 이틀 전까지 50%, 하루 전까지 25%, 필기고사일 이후 없음이고, 2단계 전형료는 납부 마감 전 전액, 서류평가 이틀 전까지 50%, 하루 전까지 25%, 서류평가 시작 이후 없음이다."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "priority-engineering",
+      "scopeType": "major",
+      "scopeValue": "사회환경공학부, 기계·로봇·자동차공학부, 전기전자공학부, 화공·생명·에너지공학부, 재료공학과, 항공우주·모빌리티공학과, 생물공학과, 산업공학과",
+      "transferTypes": [
+        "우선선발(일반편입)",
+        "우선선발(학사편입)"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "자격실적심사 70%(700점)와 서류평가 30%(300점)를 일괄합산한 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": 30,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3,
+        4,
+        7,
+        9,
+        11,
+        22
+      ],
+      "notes": "대상시험은 국가공무원5급(기술), 변리사다. 대상조건은 2026년 1월 이후 국가공무원5급(행정·기술) 공개경쟁채용시험, 외교관 후보자, 법원행정고시, 입법고시, 공인회계사, 변리사, 관세사 1차 합격자 및 2025년 1월 이후 동일 고시·자격 1차 합격 경험자이며 최종합격자는 지원할 수 없다. 학사편입 우선선발은 사회환경공학부·전기전자공학부만 한다(모집인원 표 ○ 표시). 우선선발은 필기고사가 없다. 우선선발 지원자는 일반선발에 지원할 수 없다. 우선선발 모집인원은 일반편입 모집단위별 모집인원의 20% 이내, 학사편입 40% 이내(소수점 절사)다. 동점자는 서류평가 학업역량 점수 순. 전형료 90,000원. 서류는 2027. 1. 5.(화)~1. 7.(목) 17:00에 자격시험 1차 합격증명서·성적표와 함께 PDF로 업로드하고 학업계획서를 온라인 입력한다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "finalQualificationWeight": 70,
+        "qualifyingExams": "국가공무원5급(기술), 변리사"
+      }
+    },
+    {
+      "key": "priority-social-science",
+      "scopeType": "major",
+      "scopeValue": "정치외교학과, 경제학과, 행정학과, 국제무역학과, 응용통계학과",
+      "transferTypes": [
+        "우선선발(일반편입)"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "자격실적심사 70%(700점)와 서류평가 30%(300점)를 일괄합산한 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": 30,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3,
+        4,
+        7,
+        9,
+        11,
+        22
+      ],
+      "notes": "대상시험은 국가공무원5급(행정), 외교관 후보자, 법원행정고시, 입법고시, 관세사다. 대상조건은 2026년 1월 이후 국가공무원5급(행정·기술) 공개경쟁채용시험, 외교관 후보자, 법원행정고시, 입법고시, 공인회계사, 변리사, 관세사 1차 합격자 및 2025년 1월 이후 동일 고시·자격 1차 합격 경험자이며 최종합격자는 지원할 수 없다. 사회과학대학은 일반편입 우선선발만 한다. 우선선발은 필기고사가 없다. 우선선발 지원자는 일반선발에 지원할 수 없다. 우선선발 모집인원은 일반편입 모집단위별 모집인원의 20% 이내, 학사편입 40% 이내(소수점 절사)다. 동점자는 서류평가 학업역량 점수 순. 전형료 90,000원. 서류는 2027. 1. 5.(화)~1. 7.(목) 17:00에 자격시험 1차 합격증명서·성적표와 함께 PDF로 업로드하고 학업계획서를 온라인 입력한다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "finalQualificationWeight": 70,
+        "qualifyingExams": "국가공무원5급(행정), 외교관 후보자, 법원행정고시, 입법고시, 관세사"
+      }
+    },
+    {
+      "key": "priority-business",
+      "scopeType": "major",
+      "scopeValue": "경영학과",
+      "transferTypes": [
+        "우선선발(일반편입)",
+        "우선선발(학사편입)"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "자격실적심사 70%(700점)와 서류평가 30%(300점)를 일괄합산한 총점순 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": 30,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3,
+        4,
+        7,
+        9,
+        11,
+        22
+      ],
+      "notes": "대상시험은 국내 공인회계사다. 대상조건은 2026년 1월 이후 국가공무원5급(행정·기술) 공개경쟁채용시험, 외교관 후보자, 법원행정고시, 입법고시, 공인회계사, 변리사, 관세사 1차 합격자 및 2025년 1월 이후 동일 고시·자격 1차 합격 경험자이며 최종합격자는 지원할 수 없다. 우선선발은 필기고사가 없다. 우선선발 지원자는 일반선발에 지원할 수 없다. 우선선발 모집인원은 일반편입 모집단위별 모집인원의 20% 이내, 학사편입 40% 이내(소수점 절사)다. 동점자는 서류평가 학업역량 점수 순. 전형료 90,000원. 서류는 2027. 1. 5.(화)~1. 7.(목) 17:00에 자격시험 1차 합격증명서·성적표와 함께 PDF로 업로드하고 학업계획서를 온라인 입력한다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "finalQualificationWeight": 70,
+        "qualifyingExams": "국내 공인회계사"
+      }
+    },
+    {
+      "key": "general-humanities",
+      "scopeType": "major",
+      "scopeValue": "국어국문학과, 영어영문학과, 중어중문학과, 철학과, 사학과, 지리학과, 미디어커뮤니케이션학과, 문화콘텐츠학과, 정치외교학과, 경제학과, 행정학과, 국제무역학과, 응용통계학과, 경영학과, 기술경영학과, 부동산학과, 의상디자인학과-인문계",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 60,
+      "questionCount": 40,
+      "examFormat": "5지선다형 객관식 영어 40문항(100점)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 70,
+      "finalDocumentWeight": 30,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "sourcePages": [
+        9,
+        10,
+        11,
+        18
+      ],
+      "notes": "일반선발은 1단계 필기고사 100%(1,000점)로 모집인원의 7배수를 뽑고, 2단계에서 1단계 성적 70%(700점)와 서류평가 30%(300점)를 합산한다. 서류평가는 학업역량 200점(학업성취도·학업태도·탐구력)과 진로역량 100점으로 평가하며 1단계 합격자는 2027. 1. 5.(화) 발표 이후 1. 7.(목) 17:00까지 서류를 PDF로 업로드하고 학업계획서를 입력하며 2단계 전형료 20,000원을 내야 한다(미납 시 2단계 응시자격 상실). 필기고사는 2026. 12. 24.(목)이다. 고사시간은 인문계 10:00~11:00. 동점자는 1단계에서 필기고사 영어 3점 문항 다득점수, 2단계에서 서류평가 총점 → 서류평가 학업역량 점수 → 필기고사 영어 3점 문항 다득점수 순이다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ]
+      }
+    },
+    {
+      "key": "general-natural",
+      "scopeType": "major",
+      "scopeValue": "수학과, 물리학과, 화학과, 건축학부 건축학전공, 건축학부 건축공학전공, 사회환경공학부, 기계·로봇·자동차공학부, 전기전자공학부, 화공·생명·에너지공학부, 인공지능컴퓨터공학부 컴퓨터공학과, 재료공학과, 항공우주·모빌리티공학과, 생물공학과, 산업공학과, 첨단바이오공학부, 생명공학부 시스템생명공학전공, 생명공학부 융합생명공학전공, 식품융합학부 식품공학전공, 식품융합학부 식품유통경제전공, 환경생태과학부 환경보건전공, 환경생태과학부 산림조경전공, 동물자원과학과, 생명과학과, 식량자원과학과, 수의학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "영어",
+        "수학"
+      ],
+      "examMinutes": 60,
+      "questionCount": 40,
+      "examFormat": "5지선다형 객관식으로 영어 20문항(40점)과 수학 20문항(60점)을 함께 보는 시험",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 70,
+      "finalDocumentWeight": 30,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "sourcePages": [
+        9,
+        10,
+        11,
+        18
+      ],
+      "notes": "수학 출제범위는 미적분학의 일변수 미적분, 곡선, 무한수열 및 급수, 벡터, 편도함수와 적분 등이다. 일반선발은 1단계 필기고사 100%(1,000점)로 모집인원의 7배수를 뽑고, 2단계에서 1단계 성적 70%(700점)와 서류평가 30%(300점)를 합산한다. 서류평가는 학업역량 200점(학업성취도·학업태도·탐구력)과 진로역량 100점으로 평가하며 1단계 합격자는 2027. 1. 5.(화) 발표 이후 1. 7.(목) 17:00까지 서류를 PDF로 업로드하고 학업계획서를 입력하며 2단계 전형료 20,000원을 내야 한다(미납 시 2단계 응시자격 상실). 필기고사는 2026. 12. 24.(목)이다. 고사시간은 자연계 14:00~15:00. 동점자는 1단계에서 필기고사 수학 다득점수, 2단계에서 서류평가 총점 → 서류평가 학업역량 점수 → 필기고사 수학 다득점수 순이다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ]
+      }
+    },
+    {
+      "key": "specialized-worker",
+      "scopeType": "major",
+      "scopeValue": "산업경영융합학부",
+      "transferTypes": [
+        "특성화고졸재직자"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 60,
+      "questionCount": 40,
+      "examFormat": "5지선다형 객관식 영어 40문항(100점)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 70,
+      "finalDocumentWeight": 30,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "sourcePages": [
+        9,
+        10,
+        11,
+        18
+      ],
+      "notes": "산업경영융합학부(인문)의 일반편입 인원 10명은 특성화고졸재직자로만 선발하며 우선선발이 아니므로 인문계 필기고사를 치른다. 일반선발은 1단계 필기고사 100%(1,000점)로 모집인원의 7배수를 뽑고, 2단계에서 1단계 성적 70%(700점)와 서류평가 30%(300점)를 합산한다. 서류평가는 학업역량 200점(학업성취도·학업태도·탐구력)과 진로역량 100점으로 평가하며 1단계 합격자는 2027. 1. 5.(화) 발표 이후 1. 7.(목) 17:00까지 서류를 PDF로 업로드하고 학업계획서를 입력하며 2단계 전형료 20,000원을 내야 한다(미납 시 2단계 응시자격 상실). 필기고사는 2026. 12. 24.(목)이다. 고사시간은 인문계 10:00~11:00. 동점자는 1단계에서 필기고사 영어 3점 문항 다득점수, 2단계에서 서류평가 총점 → 서류평가 학업역량 점수 → 필기고사 영어 3점 문항 다득점수 순이다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ]
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application",
+      "audience": "전체 지원자",
+      "label": "원서접수",
+      "startsAt": "2026-12-01T10:00:00+09:00",
+      "endsAt": "2026-12-03T17:00:00+09:00",
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-03",
+      "displayText": "2026. 12. 1.(화) 10:00 ~ 12. 3.(목) 17:00",
+      "details": "진학어플라이 원서접수 사이트에서 접수. 전형료 납부 후 취소·수정 불가. 전형료 면제 대상자 증빙서류도 이 기간에 PDF로 업로드.",
+      "sourcePage": 18,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "written-exam",
+      "audience": "일반선발 지원자(우선선발 제외)",
+      "label": "필기고사",
+      "startsAt": "2026-12-24T10:00:00+09:00",
+      "endsAt": "2026-12-24T15:00:00+09:00",
+      "startsOn": "2026-12-24",
+      "endsOn": null,
+      "displayText": "2026. 12. 24.(목) 인문계 10:00~11:00, 자연계 14:00~15:00",
+      "details": "우선선발은 필기고사가 없다. 입실 완료시간과 고사장소는 고사 3~4일 전 입학처 홈페이지에 공고한다. 수험표를 지참한다.",
+      "sourcePage": 18,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "stage1-result",
+      "audience": "일반선발 지원자",
+      "label": "1단계 합격자 발표",
+      "startsAt": "2027-01-05T14:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-01-05",
+      "endsOn": null,
+      "displayText": "2027. 1. 5.(화) 14:00 예정",
+      "details": "입학처 홈페이지 공고.",
+      "sourcePage": 18,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "documents",
+      "audience": "우선선발 지원자·일반선발 1단계 합격자",
+      "label": "서류제출 및 2단계 전형료 납부",
+      "startsAt": null,
+      "endsAt": "2027-01-07T17:00:00+09:00",
+      "startsOn": "2027-01-05",
+      "endsOn": "2027-01-07",
+      "displayText": "2027. 1. 5.(화) 1단계 합격자 발표 이후 ~ 1. 7.(목) 17:00",
+      "details": "원서접수 사이트에 PDF 업로드(우편·방문 불가)와 학업계획서 온라인 입력. 일반선발 1단계 합격자는 기한 내 2단계 전형료 20,000원을 내지 않으면 2단계 응시자격을 잃는다.",
+      "sourcePage": 18,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "result",
+      "audience": "전체 지원자",
+      "label": "최초합격자 발표",
+      "startsAt": "2027-02-05T14:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-05",
+      "endsOn": null,
+      "displayText": "2027. 2. 5.(금) 14:00 예정",
+      "details": "입학처 홈페이지 공고. 개별 통보하지 않는다.",
+      "sourcePage": 18,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "registration",
+      "audience": "최초합격자",
+      "label": "최초합격자 등록",
+      "startsAt": "2027-02-10T10:00:00+09:00",
+      "endsAt": "2027-02-12T16:00:00+09:00",
+      "startsOn": "2027-02-10",
+      "endsOn": "2027-02-12",
+      "displayText": "2027. 2. 10.(수) 10:00 ~ 2. 12.(금) 16:00",
+      "details": "",
+      "sourcePage": 18,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-result",
+      "audience": "추가합격 대상자",
+      "label": "추가합격자 발표",
+      "startsAt": "2027-02-16T10:00:00+09:00",
+      "endsAt": "2027-02-18T18:00:00+09:00",
+      "startsOn": "2027-02-16",
+      "endsOn": "2027-02-18",
+      "displayText": "2027. 2. 16.(화) 10:00 ~ 2. 18.(목) 18:00",
+      "details": "입학처 홈페이지 공고와 개별 전화 통보. 2. 18.(목) 18:00 이후에는 추가합격 통보를 할 수 없다. 세부사항은 입학처 홈페이지 추후 공고.",
+      "sourcePage": 18,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-registration",
+      "audience": "추가합격자",
+      "label": "추가합격자 등록",
+      "startsAt": "2027-02-16T10:00:00+09:00",
+      "endsAt": "2027-02-19T14:00:00+09:00",
+      "startsOn": "2027-02-16",
+      "endsOn": "2027-02-19",
+      "displayText": "2027. 2. 16.(화) 10:00 ~ 2. 19.(금) 14:00",
+      "details": "",
+      "sourcePage": 18,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "withdrawal-deadline",
+      "audience": "등록자",
+      "label": "등록포기·환불 신청 마감",
+      "startsAt": null,
+      "endsAt": "2027-02-18T17:50:00+09:00",
+      "startsOn": "2027-02-18",
+      "endsOn": null,
+      "displayText": "~ 2027. 2. 18.(목) 17:50",
+      "details": "입학처 홈페이지에서 인터넷 신청.",
+      "sourcePage": 20,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "final-documents",
+      "audience": "PDF로 서류를 낸 최종등록자",
+      "label": "최종등록자 서류 제출 마감",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-02-19",
+      "endsOn": null,
+      "displayText": "2027. 2. 19.(금)까지(마감일 우편 소인 인정)",
+      "details": "원서접수 때 PDF로 올린 서류 전체의 원본을 등기우편으로만 제출(방문 불가). 미제출 시 입학 후라도 입학이 취소될 수 있다.",
+      "sourcePage": 15,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "국어국문학과",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "영어영문학과",
+      "general": 8,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "중어중문학과",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "철학과",
+      "general": 3,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "사학과",
+      "general": 1,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "지리학과",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "미디어커뮤니케이션학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "문화콘텐츠학과",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "수학과",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "물리학과",
+      "general": 9,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "화학과",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "건축대학",
+      "category": "자연",
+      "major": "건축학부 건축학전공",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "건축대학",
+      "category": "자연",
+      "major": "건축학부 건축공학전공",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "사회환경공학부",
+      "general": 22,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학",
+        "priorityGeneral": true,
+        "priorityBachelor": true
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "기계·로봇·자동차공학부",
+      "general": 25,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "전기전자공학부",
+      "general": 21,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학",
+        "priorityGeneral": true,
+        "priorityBachelor": true
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "화공·생명·에너지공학부",
+      "general": 14,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "인공지능컴퓨터공학부 컴퓨터공학과",
+      "general": 0,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학",
+        "note": "일반편입 모집 없음(학사편입만)"
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "재료공학과",
+      "general": 12,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "항공우주·모빌리티공학과",
+      "general": 12,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "생물공학과",
+      "general": 14,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "산업공학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어·수학",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "인문",
+      "major": "산업경영융합학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어",
+        "specialQuotas": {
+          "특성화고졸재직자": 10
+        },
+        "note": "일반편입 인원은 특성화고졸재직자로만 선발"
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "정치외교학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "경제학과",
+      "general": 20,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "행정학과",
+      "general": 9,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "국제무역학과",
+      "general": 15,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "응용통계학과",
+      "general": 7,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어",
+        "priorityGeneral": true
+      }
+    },
+    {
+      "college": "경영대학",
+      "category": "인문",
+      "major": "경영학과",
+      "general": 27,
+      "bachelor": 5,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어",
+        "priorityGeneral": true,
+        "priorityBachelor": true
+      }
+    },
+    {
+      "college": "경영대학",
+      "category": "인문",
+      "major": "기술경영학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    },
+    {
+      "college": "부동산과학원",
+      "category": "인문",
+      "major": "부동산학과",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    },
+    {
+      "college": "융합생명과학대학",
+      "category": "자연",
+      "major": "첨단바이오공학부",
+      "general": 7,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "융합생명과학대학",
+      "category": "자연",
+      "major": "생명공학부 시스템생명공학전공",
+      "general": 7,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "융합생명과학대학",
+      "category": "자연",
+      "major": "생명공학부 융합생명공학전공",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "융합생명과학대학",
+      "category": "자연",
+      "major": "식품융합학부 식품공학전공",
+      "general": 9,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "융합생명과학대학",
+      "category": "자연",
+      "major": "식품융합학부 식품유통경제전공",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "융합생명과학대학",
+      "category": "자연",
+      "major": "환경생태과학부 환경보건전공",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "융합생명과학대학",
+      "category": "자연",
+      "major": "환경생태과학부 산림조경전공",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "융합생명과학대학",
+      "category": "자연",
+      "major": "동물자원과학과",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "융합생명과학대학",
+      "category": "자연",
+      "major": "생명과학과",
+      "general": 8,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "융합생명과학대학",
+      "category": "자연",
+      "major": "식량자원과학과",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "수의과대학",
+      "category": "자연",
+      "major": "수의학과",
+      "general": 2,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어·수학"
+      }
+    },
+    {
+      "college": "예술디자인대학",
+      "category": "인문",
+      "major": "의상디자인학과-인문계",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubject": "영어"
+      }
+    }
+  ],
+  "validation": {
+    "expectedProgramRows": 43,
+    "expectedGeneralTotal": 332,
+    "expectedBachelorTotal": 60,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 6,
+    "expectedScheduleRows": 10,
+    "tablesChecked": [
+      "PDF 3·4페이지 모집인원 표(렌더링 육안 대조, 합계 일반 332·학사 60, 우선선발 ○ 표시)",
+      "PDF 4페이지 특성화고졸재직자 표(산업경영융합학부 10명)",
+      "PDF 7페이지 우선선발 대상시험·대상조건 표",
+      "PDF 9페이지 전형방법·필기고사 표(60분은 병합 셀, 자연계 영어 20문항 40점 + 수학 20문항 60점)",
+      "PDF 11페이지 동점자 처리기준",
+      "PDF 18·19·20페이지 전형일정·추가합격·등록포기 일정(요일 검산)",
+      "PDF 22·23페이지 전형료·환불"
+    ],
+    "notes": [
+      "페이지 번호는 PDF 물리 페이지 기준이며 인쇄 쪽번호보다 2 크다(인쇄 '- 1 -'이 PDF 3페이지).",
+      "산업경영융합학부는 일반·학사 0명, 특성화고졸재직자 10명을 programs[].metadata.specialQuotas에 두었다.",
+      "모집단위명은 학부·전공을 이어 적었다(예: 건축학부 건축학전공).",
+      "우선선발 규칙의 finalDocumentWeight 30은 서류평가이고 자격실적심사 70%는 metadata.finalQualificationWeight에 두었다."
+    ]
+  }
+}

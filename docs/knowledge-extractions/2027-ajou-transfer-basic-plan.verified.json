@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "아주대학교",
+    "campus": "전체",
+    "admissionYear": 2027,
+    "documentType": "기본계획",
+    "title": "2027학년도 아주대학교 편입학 시행계획",
+    "sourceFile": "2027학년도_아주대학교_기본계획.pdf",
+    "sourceUrl": null,
+    "sha256": "908a80de5ef7513aba2fa705771b3ffdc932602b5f093fe46b3cf1e989e5ffe5",
+    "fileSizeBytes": 237567,
+    "pageCount": 11,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-11-09T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "basic_plan",
+      "publisher": "아주대학교 입학처",
+      "factAvailability": {
+        "recruitmentQuota": "deferred",
+        "exactSchedule": "partial",
+        "detailedEligibility": "available",
+        "detailedSelection": "available",
+        "writtenSubjects": "available",
+        "examTime": "available"
+      },
+      "finalGuideExpected": "미공개",
+      "notice": "아주대학교 2027학년도 편입학 시행계획이며 교육부 편입학 기본계획 등에 따라 변경될 수 있다. 모집인원은 이 문서에 없으며 2027학년도 편입학 모집요강을 확인해야 한다.",
+      "extractionScope": "주요 변경사항, 전형방법, 전형요소, 지원자격, 환산표. 모집인원은 원문에 없음.",
+      "sourceLocalPath": "/Users/anseung-won/Desktop/편입학pdf모음/2027기본계획모음/완료/2027학년도_아주대학교_기본계획.pdf"
+    }
+  },
+  "sections": [
+    {
+      "key": "document-status",
+      "heading": "시행계획 문서 상태",
+      "pageStart": 1,
+      "pageEnd": 1,
+      "content": "이 문서는 아주대학교 입학처의 2027학년도 편입학 시행계획이다. 교육부 편입학 기본계획 등에 따라 변경될 수 있으며 2027학년도 편입학 모집요강을 반드시 확인해야 한다. 모집인원은 이 문서에 없고, 모집인원 결정에 따라 선발하지 않는 모집단위가 있을 수 있으며 선발 여부는 모집요강에서 확인해야 한다. 원서접수 시작일 2026년 12월 9일 외의 전형 일정은 이 문서에 공개되지 않았다."
+    },
+    {
+      "key": "major-changes",
+      "heading": "2027학년도 주요 변경사항",
+      "pageStart": 2,
+      "pageEnd": 2,
+      "content": "의학과 일반편입학 1단계 합격자 선발 배수가 10배수에서 7배수로 조정되었다. 약학과 일반편입학 1단계가 수강능력시험 40%+서류평가 30%+전적대학성적 20%+공인어학성적 10%에서 수강능력시험 60%+서류평가 40%로 변경되었고, 2단계는 1단계 성적의 60%+면접평가 40%로 같다. 약학과 일반편입학에 공인어학성적 지원자격이 설정되어 New TEPS 329점 이상 또는 TOEFL(IBT) 72점 이상 또는 TOEIC 730점 이상이어야 하며, 서류제출 마감일 기준 2년 이내에 취득한 성적만 인정한다."
+    },
+    {
+      "key": "selection-method",
+      "heading": "전형방법 및 반영비율",
+      "pageStart": 2,
+      "pageEnd": 2,
+      "content": "일반편입학(정원외 특별전형 포함) 전체 모집단위(의학과, 간호학과, 약학과 제외)는 일괄합산 수강능력시험 100%다. 의학과는 1단계 수강능력시험 30%, 서류평가 30%, 전적대학성적 20%, 공인어학성적 20%로 7배수를 뽑고 2단계는 1단계 성적 60%, 면접평가 40%다. 간호학과는 1단계 수강능력시험 100%로 5배수를 뽑고 2단계는 1단계 성적 50%, 면접평가 50%다. 약학과는 1단계 수강능력시험 60%, 서류평가 40%로 5배수를 뽑고 2단계는 1단계 성적 60%, 면접평가 40%다. 일반편입학(자동차특성화전형) 기계공학과는 1단계 서류평가 40%, 전적대학성적 60%로 5배수를 뽑고 2단계는 1단계 성적 70%, 면접평가 30%다. 학사편입학 전체 모집단위는 일괄합산 수강능력시험 100%다. 군위탁편입은 서류자격심사 100%다."
+    },
+    {
+      "key": "written-exam",
+      "heading": "수강능력시험",
+      "pageStart": 3,
+      "pageEnd": 3,
+      "content": "시험시간은 90분이다. 인문계열은 영어 50문항, 자연계열은 영어 25문항과 수학 25문항이다. 출제내용은 영어(어휘, 구문, 독해, 언어논리) 대학 1, 2학년 수준, 수학(공업수학 제외) 대학 1, 2학년 수준이다. 금융공학과는 자연계열 시험으로 진행하고, 간호학과와 융합시스템공학과는 인문계열 시험으로 진행한다."
+    },
+    {
+      "key": "documents-and-interview",
+      "heading": "서류평가, 전적대학 성적, 공인어학성적, 면접평가",
+      "pageStart": 3,
+      "pageEnd": 3,
+      "content": "서류평가 대상은 의학과, 약학과, 일반편입학(자동차특성화전형) 기계공학과다. 전적대학 성적증명서, 추가제출서류목록표 및 활동내용 증빙서류 등을 바탕으로 인성 및 개인발전역량(품성 및 봉사정신, 성실성, 활동의 지속성 및 탁월성, 도전정신)과 기초수학 능력 및 전공적합성(수학능력 및 전공 관련 활동, 잠재력, 자기주도능력 및 리더십)을 평가한다. 전적대학 성적은 서류제출 마감일까지 제출한 성적증명서의 성적으로 반영한다. 공인어학성적은 서류제출 마감일 기준 2년 이내에 취득한 성적만 인정한다. 의학과 면접은 주제별 고사실(인성+서류, 지성 총 2개)에서 개인면접으로 진행하며 지성(생명과학)과 인성에서 제시문이 주어지고 5~10분 정도 사전 준비시간을 제공할 예정이다. 약학과 면접은 제시문(화학, 생물학)과 서류를 통한 개인면접이며 5~10분 정도 사전 준비시간을 제공할 예정이다. 간호학과와 일반편입학(자동차특성화전형) 면접은 전공 기초지식과 이해력, 인성, 사고력을 평가하고, 전공분야 기초지식·이해력·탐구력, 전공 적합성 및 관심도, 입학 후 학업계획 및 졸업 후 진로계획, 가치관 및 인성을 중점 평가한다. 면접시간 등 세부일정은 1단계 합격자 발표 시 확인할 수 있다."
+    },
+    {
+      "key": "eligibility-general",
+      "heading": "일반편입학(일반전형) 지원자격",
+      "pageStart": 4,
+      "pageEnd": 4,
+      "content": "공통 지원자격은 다음 중 하나다. 국내·외 4년제 대학(원격대, 산업대 등 포함)에서 2학년 또는 4학기(1년에 2개 학기, 계절학기 제외) 이상 수료(예정)한 자, 국내·외 전문대학 졸업(예정)자(2년제, 3년제) 및 법령에 의하여 이와 동등한 학력이 있다고 인정되는 자, 학점인정 등에 관한 법률 및 평생교육법에 의한 (전문)학사학위 취득(예정)자나 동법에 의한 학사학위과정의 경우 취득한 학점이 70학점 이상인 자, 교육부가 지정한 국내 전문대학 간호학과에서 수업연한 4년 과정을 이수 중인 자 중 2학년 또는 4학기 이상 수료하고 소정의 학점을 이수한 자. 의학과와 약학과는 공통 지원자격 외에 화학, 생물학 계열 과목 각각 3학점씩 선수과목 6학점 이상(과목명에 화학, chemistry, 생물, biology, physiology가 있는 경우 인정)과 전적대학 평균 평점 3.5(4.5 만점 기준) 이상(4.3 만점 3.34점, 4.0 만점 3.11점, 평점기준이 없는 경우만 100점 만점 77.78점 이상)을 충족해야 한다. 의학과는 New TEPS 320점 이상 또는 TOEFL(IBT) 94점 이상이어야 한다(청각장애 정도가 심한 장애의 경우 New TEPS 80점 이상 또는 TOEFL(IBT) 34점 이상). 약학과는 New TEPS 329점 이상 또는 TOEFL(IBT) 72점 이상 또는 TOEIC 730점 이상이어야 한다."
+    },
+    {
+      "key": "eligibility-rural",
+      "heading": "일반편입학(농어촌학생전형) 지원자격",
+      "pageStart": 5,
+      "pageEnd": 5,
+      "content": "일반편입학(일반전형) 공통 지원자격을 충족하고, 국내 고교 졸업자로서 다음 중 하나에 해당해야 한다. 6년과정 이수자(부·모·지원자)는 읍·면 또는 도서·벽지 소재 학교에서 중학교 입학일부터 고등학교 졸업일까지 6년 전 교육과정을 이수하는 기간 동안 본인, 부, 모 모두 농어촌 지역에 거주하고 출신 고등학교장의 확인을 받은 자다. 12년과정 이수자(지원자)는 읍·면 또는 도서·벽지 소재 학교에서 초·중·고등학교 12년 전 교육과정을 이수한 자 중 해당 기간 동안 본인이 읍·면 또는 도서·벽지 지역에 거주하고 출신 고등학교장의 확인을 받은 자다. 국내 일반고, 자율고, 특성화고 졸업자만 지원할 수 있고, 특수목적고, 대안학교(인가, 비인가), 국외고, 검정고시, 학력인정 평생교육시설 출신자는 지원할 수 없다. 2개 이상의 학교에 재학한 경우 해당 학교 모두가 읍·면 또는 도서·벽지에 소재해야 한다. 지원자격은 연속된 연수만 인정하고 거주는 주민등록상 거주기록과 일치해야 한다."
+    },
+    {
+      "key": "eligibility-specialized",
+      "heading": "일반편입학(특성화고졸업자전형) 지원자격",
+      "pageStart": 6,
+      "pageEnd": 6,
+      "content": "일반편입학(일반전형) 공통 지원자격을 충족하고, 초·중등교육법시행령 제91조 제1항에 따른 특성화고교 졸업자로서 모집단위별로 지정한 동일계열의 고교 기준학과 출신자 또는 동일계열의 전문교과 30단위 이상 이수자여야 한다. 종합고의 일반고 교육과정 졸업자, 마이스터고등학교, 학력인정평생교육시설 졸업자는 제외된다. 고교별·졸업년도별 기준학과가 다를 수 있으므로 지원 전에 출신고교에 확인해야 한다. 적용 대상은 공과대학, 첨단ICT융합대학, 소프트웨어융합대학과 경영대학(경영학과)이며 계열별 기준학과와 전문교과는 시행계획 표를 따른다. 원칙적으로 2009 개정 교육과정은 2020년 2월 이전 졸업자, 2015 개정 교육과정은 2021년 1월 이후 졸업자에 적용한다."
+    },
+    {
+      "key": "eligibility-opportunity-worker",
+      "heading": "일반편입학(기회균형전형, 특성화고등을졸업한재직자전형) 지원자격",
+      "pageStart": 7,
+      "pageEnd": 7,
+      "content": "기회균형전형은 일반편입학(일반전형) 공통 지원자격을 충족하고 국민기초생활보장법의 수급권자, 수급자, 차상위계층 대상자 또는 한부모가족지원법 제5조 및 제5조의2 대상자여야 한다. 특성화고등을졸업한재직자전형은 공통 지원자격을 충족하고, 일반고 재학 중 직업교육훈련위탁기관에서 1년 이상 직업교육훈련과정을 이수하고 졸업한 자, 마이스터고 졸업자, 특성화고등학교 등을 졸업한 자, 동등 교육과정을 운영하는 학력인정 평생교육시설 이수자 중 하나로서 2027년 3월 1일 기준 산업체 근무경력이 3년(1,095일) 이상인 재직자여야 한다. 원서접수 시작일(2026년 12월 9일)과 학기 개시일(2027년 3월 1일) 기준으로 재직 상태를 유지해야 하고, 원서접수 시작일 현재 휴직(휴업)자는 지원할 수 없다. 재직기간은 4대 보험 가입 확인서상의 가입기간으로 산정하고 2개 이상 산업체 재직기간은 중복 없이 합산한다. 병역특례 기간의 산업체 경력과 의무복무 경력은 재직기간으로 인정한다."
+    },
+    {
+      "key": "eligibility-others",
+      "heading": "자동차특성화전형, 학사편입학, 군위탁편입학 지원자격과 지원 제한",
+      "pageStart": 8,
+      "pageEnd": 8,
+      "content": "일반편입학(자동차특성화전형) 기계공학과는 공통 지원자격을 충족하고 학과명 혹은 전공명에 '자동차'가 명기된 자동차관련 학과 전공자이며(영문, 한문, 유의어 등은 자격심사로 별도 결정) 전적대학 평균 평점 3.5(4.5 만점 기준) 이상이어야 한다. 학사편입학은 국내·외 4년제 이상 대학 졸업(예정)자 또는 학점인정 등에 관한 법률 및 평생교육법에 의하여 정규 4년제 대학 졸업(예정)자와 동등 이상의 학력이 있다고 인정된 자로서 학사학위 취득(예정)자다. 군위탁편입학은 공통 지원자격을 충족하고 국방부 장관의 추천을 받은 자이며 주간 일반수업 수강이 가능해야 한다. 전적대학의 학칙에 의해 징계 제적된 자와 전형 및 모집단위별 복수 지원자는 지원할 수 없다."
+    },
+    {
+      "key": "gpa-conversion",
+      "heading": "전적대학 성적 환산표",
+      "pageStart": 9,
+      "pageEnd": 9,
+      "content": "의학과 전적대학 성적 환산점수(20점 만점)는 4.5 만점 기준 4.50이 20.0, 4.40 이상 4.50 미만이 19.5, 4.30 이상 4.40 미만이 19.0, 4.20 이상 4.30 미만이 18.5, 4.10 이상 4.20 미만이 18.0, 4.00 이상 4.10 미만이 17.5, 3.90 이상 4.00 미만이 17.0, 3.80 이상 3.90 미만이 16.5, 3.70 이상 3.80 미만이 16.0, 3.60 이상 3.70 미만이 15.5, 3.50 이상 3.60 미만이 15.0이다. 일반편입학(자동차특성화전형) 환산점수(60점 만점)는 같은 구간 순서대로 60.0, 59.8, 59.6, 59.4, 59.2, 59.0, 58.8, 58.6, 58.4, 58.2, 58.0이다. 4.3 만점, 4.0 만점, 100점 만점 구간은 시행계획 별첨 1을 따른다."
+    },
+    {
+      "key": "language-conversion",
+      "heading": "의학과 공인어학성적 환산표",
+      "pageStart": 10,
+      "pageEnd": 11,
+      "content": "의학과 공인어학성적 환산점수는 20점 만점이다. New TEPS 558-600 또는 TOEFL(IBT) 119-120이 20.00점이고, New TEPS 320-321 또는 TOEFL(IBT) 94가 9.80점이며, New TEPS 320 미만 또는 TOEFL(IBT) 94 미만은 0점이다. 청각장애 정도가 심한 장애(중증) 기준은 New TEPS 318-360 또는 TOEFL(IBT) 59-60이 20.00점이고, New TEPS 80-81 또는 TOEFL(IBT) 34가 9.80점이며, New TEPS 80 미만 또는 TOEFL(IBT) 34 미만은 0점이다. 구간별 점수는 시행계획 별첨 2를 따른다."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "general-humanities",
+      "scopeType": "category",
+      "scopeValue": "인문계열 모집단위(의학과·간호학과·약학과 제외, 융합시스템공학과 포함)",
+      "transferTypes": [
+        "일반편입",
+        "정원외 특별전형"
+      ],
+      "examMinutes": 90,
+      "questionCount": 50,
+      "examFormat": "수강능력시험 영어 50문항",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "writtenSubjects": [
+        "영어"
+      ],
+      "sourcePages": [
+        2,
+        3
+      ],
+      "notes": "일괄합산, 수강능력시험 100%. 영어(어휘·구문·독해·언어논리) 대학 1, 2학년 수준. 융합시스템공학과는 인문계열 시험으로 진행.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "인문"
+        ]
+      }
+    },
+    {
+      "key": "general-natural",
+      "scopeType": "category",
+      "scopeValue": "자연계열 모집단위(의학과·약학과 제외, 금융공학과 포함)",
+      "transferTypes": [
+        "일반편입",
+        "정원외 특별전형"
+      ],
+      "examMinutes": 90,
+      "questionCount": 50,
+      "examFormat": "수강능력시험 영어 25문항 + 수학 25문항",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "writtenSubjects": [
+        "영어",
+        "수학"
+      ],
+      "sourcePages": [
+        2,
+        3
+      ],
+      "notes": "일괄합산, 수강능력시험 100%. 수학(공업수학 제외) 대학 1, 2학년 수준. 금융공학과는 자연계열 시험으로 진행.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "자연"
+        ]
+      }
+    },
+    {
+      "key": "medicine",
+      "scopeType": "major",
+      "scopeValue": "의학과",
+      "transferTypes": [
+        "일반편입",
+        "정원외 특별전형"
+      ],
+      "examMinutes": 90,
+      "questionCount": null,
+      "examFormat": "수강능력시험",
+      "stage1WrittenWeight": 30,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "writtenSubjects": [],
+      "englishTepsMin": 320,
+      "englishToeflIbtMin": 94,
+      "sourcePages": [
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "notes": "1단계 수강능력시험 30%+서류평가 30%+전적대학성적 20%+공인어학성적 20%로 7배수 선발(2026학년도 10배수에서 변경). 2단계 1단계 성적 60%+면접평가 40%. 지원자격: 화학·생물학 선수과목 각 3학점씩 6학점 이상, 평균 평점 3.5(4.5 만점) 이상, New TEPS 320점 이상 또는 TOEFL(IBT) 94점 이상. 수강능력시험 유형(인문·자연)은 원문에 학과별로 명시되지 않음.",
+      "metadata": {
+        "factStatus": "provisional",
+        "hasWrittenExam": true,
+        "writtenSubjectsDisclosed": false,
+        "tracks": [
+          "자연"
+        ],
+        "tracksBasis": "inferred",
+        "englishTest": {
+          "role": "weighted_and_eligibility",
+          "stage": "stage1",
+          "weight": 20,
+          "toeicMin": null,
+          "tests": [
+            "TEPS",
+            "TOEFL iBT"
+          ],
+          "sourcePages": [
+            2,
+            4,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "key": "nursing",
+      "scopeType": "major",
+      "scopeValue": "간호학과",
+      "transferTypes": [
+        "일반편입",
+        "정원외 특별전형"
+      ],
+      "examMinutes": 90,
+      "questionCount": 50,
+      "examFormat": "수강능력시험 영어 50문항",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": 50,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 5,
+      "stage1SelectionMaxMultiple": 5,
+      "writtenSubjects": [
+        "영어"
+      ],
+      "sourcePages": [
+        2,
+        3
+      ],
+      "notes": "1단계 수강능력시험 100%로 5배수 선발. 2단계 1단계 성적 50%+면접평가 50%. 인문계열 시험(영어 50문항)으로 진행.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "인문"
+        ]
+      }
+    },
+    {
+      "key": "pharmacy",
+      "scopeType": "major",
+      "scopeValue": "약학과",
+      "transferTypes": [
+        "일반편입",
+        "정원외 특별전형"
+      ],
+      "examMinutes": 90,
+      "questionCount": null,
+      "examFormat": "수강능력시험",
+      "stage1WrittenWeight": 60,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 5,
+      "stage1SelectionMaxMultiple": 5,
+      "writtenSubjects": [],
+      "englishToeicMin": 730,
+      "englishTepsMin": 329,
+      "englishToeflIbtMin": 72,
+      "sourcePages": [
+        2,
+        3,
+        4
+      ],
+      "notes": "1단계 수강능력시험 60%+서류평가 40%로 5배수 선발(2026학년도 수강능력시험 40%+서류평가 30%+전적대학성적 20%+공인어학성적 10%에서 변경). 2단계 1단계 성적 60%+면접평가 40%. 지원자격: 화학·생물학 선수과목 각 3학점씩 6학점 이상, 평균 평점 3.5(4.5 만점) 이상, New TEPS 329점 이상 또는 TOEFL(IBT) 72점 이상 또는 TOEIC 730점 이상(서류제출 마감일 기준 2년 이내). 수강능력시험 유형(인문·자연)은 원문에 학과별로 명시되지 않음.",
+      "metadata": {
+        "factStatus": "provisional",
+        "hasWrittenExam": true,
+        "writtenSubjectsDisclosed": false,
+        "tracks": [
+          "자연"
+        ],
+        "tracksBasis": "inferred",
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 730,
+          "tests": [
+            "TOEIC",
+            "TEPS",
+            "TOEFL iBT"
+          ],
+          "sourcePages": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "key": "automotive-mechanical",
+      "scopeType": "major",
+      "scopeValue": "기계공학과(자동차특성화전형)",
+      "transferTypes": [
+        "일반편입(자동차특성화전형)"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기 없음, 서류평가·전적대학성적·면접평가",
+      "stage1WrittenWeight": 0,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": 30,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 5,
+      "stage1SelectionMaxMultiple": 5,
+      "writtenSubjects": [],
+      "sourcePages": [
+        2,
+        3,
+        8,
+        9
+      ],
+      "notes": "1단계 서류평가 40%+전적대학성적 60%로 5배수 선발. 2단계 1단계 성적 70%+면접평가 30%. 지원자격: 학과명 또는 전공명에 '자동차'가 명기된 자동차 관련 전공자, 평균 평점 3.5(4.5 만점) 이상.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "자연"
+        ]
+      }
+    },
+    {
+      "key": "bachelor-humanities",
+      "scopeType": "category",
+      "scopeValue": "인문계열 모집단위(간호학과·융합시스템공학과 포함)",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "examMinutes": 90,
+      "questionCount": 50,
+      "examFormat": "수강능력시험 영어 50문항",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "writtenSubjects": [
+        "영어"
+      ],
+      "sourcePages": [
+        2,
+        3
+      ],
+      "notes": "일괄합산, 수강능력시험 100%. 간호학과·융합시스템공학과는 인문계열 시험으로 진행.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "인문"
+        ]
+      }
+    },
+    {
+      "key": "bachelor-natural",
+      "scopeType": "category",
+      "scopeValue": "자연계열 모집단위(금융공학과 포함)",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "examMinutes": 90,
+      "questionCount": 50,
+      "examFormat": "수강능력시험 영어 25문항 + 수학 25문항",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "writtenSubjects": [
+        "영어",
+        "수학"
+      ],
+      "sourcePages": [
+        2,
+        3
+      ],
+      "notes": "일괄합산, 수강능력시험 100%. 금융공학과는 자연계열 시험으로 진행.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "자연"
+        ]
+      }
+    },
+    {
+      "key": "military",
+      "scopeType": "all",
+      "scopeValue": "군위탁편입",
+      "transferTypes": [
+        "군위탁"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "서류자격심사 100%",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 100,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "writtenSubjects": [],
+      "sourcePages": [
+        2,
+        8
+      ],
+      "notes": "서류자격심사 100%. 국방부 장관의 추천을 받은 자로 주간 일반수업 수강이 가능한 자.",
+      "metadata": {
+        "factStatus": "provisional"
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application-start",
+      "audience": "전체 지원자",
+      "label": "원서접수 시작",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2026-12-09",
+      "endsOn": null,
+      "displayText": "2026년 12월 9일 (원서접수 시작일)",
+      "details": "특성화고등을졸업한재직자전형 재직 요건 설명에 나온 날짜다. 접수 마감일과 다른 전형 일정은 이 문서에 없다.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "provisional"
+      }
+    }
+  ],
+  "programs": [],
+  "validation": {
+    "expectedProgramRows": 0,
+    "expectedGeneralTotal": 0,
+    "expectedBachelorTotal": 0,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 9,
+    "expectedScheduleRows": 1,
+    "tablesChecked": [
+      "PDF 2페이지 주요 변경사항",
+      "PDF 2페이지 전형방법 및 반영비율 표",
+      "PDF 3페이지 수강능력시험 표",
+      "PDF 4~8페이지 지원자격",
+      "PDF 9페이지 전적대학 성적 환산표",
+      "PDF 10~11페이지 공인어학성적 환산표"
+    ],
+    "notes": [
+      "sourcePage는 PDF 쪽 번호로 인쇄 쪽 번호보다 1 크다.",
+      "의학과·약학과의 수강능력시험 인문·자연 유형은 원문에 없어 writtenSubjectsDisclosed=false로 저장했다.",
+      "2단계가 '1단계 성적 N%'라서 최종 필기·서류 비중은 비워 두고 notes에 적었다.",
+      "원서접수 시작일은 재직자전형 설명의 날짜이며 다른 일정은 원문에 없다."
+    ]
+  }
+}

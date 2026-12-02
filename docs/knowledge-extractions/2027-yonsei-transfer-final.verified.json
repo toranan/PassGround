@@ -1,0 +1,3712 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "연세대학교",
+    "campus": "서울",
+    "admissionYear": 2027,
+    "documentType": "최종 모집요강",
+    "title": "2027학년도 연세대학교 편입학전형 요강(서울캠퍼스)",
+    "sourceFile": "253962_2026112710_01.pdf",
+    "sourceUrl": null,
+    "sha256": "7bc0d466e0d58d394ac5fbcde2cc77ad4231df790c7492e3f54ca8975a527ffa",
+    "fileSizeBytes": 1955019,
+    "pageCount": 66,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-11-27T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "final",
+      "pdfCreatedOn": "2026-11-27",
+      "admissionsHomepage": "https://admission.yonsei.ac.kr",
+      "tableExtraction": "PyMuPDF get_text(1·2·4쪽은 텍스트 없음) + 7·10·11·14·15·27쪽 렌더링 육안 대조, 일반편입 행 합계 338·학사 단과대학별 합계 70 대조, 일정 요일 검산",
+      "supersedes": "2027-yonsei-transfer-basic-plan.verified.json",
+      "pageNumbering": "PDF 물리 페이지 기준(인쇄 쪽번호 = 물리 페이지 - 6)",
+      "sourceErrata": [],
+      "notice": "전형 요강에 명시되지 않은 편입학 관련 사항은 연세대학교 입학전형관리위원회가 정하는 바에 따른다."
+    }
+  },
+  "sections": [
+    {
+      "key": "quota",
+      "heading": "전형별 모집단위 및 모집인원",
+      "pageStart": 10,
+      "pageEnd": 11,
+      "content": "2027학년도 연세대학교 서울캠퍼스 편입학 모집인원은 일반편입학 338명, 학사편입학 70명 이내이고 군위탁편입학과 외국인편입학은 모집단위별 약간명이다. 일반편입학은 모집단위별 인원을 뽑고, 학사편입학은 단과대학별 모집인원(예: 문과대학 8명 내외) 안에서 모집단위별 최대 모집인원 이내로 뽑는다. 일반편입 인원이 많은 모집단위는 전기전자공학부 34명, 경영학과 22명, 융합인문사회과학부(HASS) 19명, 융합과학공학부(ISE) 16명, 사회환경시스템공학부·생명공학과 각 15명, 기계공학부 14명, 화공생명공학부·간호학과 각 13명이다. 2027학년도 일반편입학을 뽑지 않는 모집단위('-')는 건축학전공(5년제), 컴퓨터과학과, 인공지능시스템학과, 체육교육학과, 의학과이다. 학사편입학을 뽑지 않는 모집단위는 IT융합공학전공, 문화인류학과, 교회음악과, 성악과, 피아노과, 작곡과, 교육학부, 체육교육학과, 글로벌인재학부, 의학과이고 글로벌인재대학과 의과대학은 학사편입이 없다. 음악대학 관현악과 일반편입 4명은 현악 4명이다. 교육과학대학 체육교육학과는 2027학년도에 일반·학사·군위탁·외국인 모두 뽑지 않는다. 의과대학 의학과는 일반·학사편입을 뽑지 않고 군위탁편입학으로만 모집단위별 약간명을 뽑는다. 치과대학은 모집단위에 없다. 컴퓨터과학과, 인공지능시스템학과, 건축학전공(5년제)은 일반편입 없이 학사편입만 뽑는다."
+    },
+    {
+      "key": "bachelor-quota",
+      "heading": "학사편입학 단과대학별 모집인원과 모집단위별 최대인원",
+      "pageStart": 10,
+      "pageEnd": 11,
+      "content": "연세대학교 학사편입학 모집정원은 서울캠퍼스 입학정원의 2%(70명) 이내이고, 모집단위별 최대 모집인원은 해당 모집단위 입학정원의 4%(간호학과는 30%)다. 단과대학별 모집인원과 모집단위별 최대인원은 문과대학 8명 내외(국어국문학과 최대 1명, 중어중문학과 최대 1명, 영어영문학과 최대 2명, 독어독문학과 최대 1명, 불어불문학과 최대 1명, 노어노문학과 최대 1명, 사학과 최대 1명, 철학과 최대 1명, 문헌정보학과 최대 1명, 심리학과 최대 1명); 상경대학 5명 내외(경제학부 최대 7명, 응용통계학과 최대 2명); 경영대학 6명 내외(경영학과 최대 10명); 이과대학 5명 내외(수학과 최대 1명, 물리학과 최대 1명, 화학과 최대 1명, 지구시스템과학과 최대 1명, 천문우주학과 최대 1명, 대기과학과 최대 1명); 공과대학 15명 내외(화공생명공학부 최대 3명, 전기전자공학부 최대 7명, 건축학전공(5년제) 최대 1명, 건축공학전공(4년제) 최대 1명, 도시공학과 최대 1명, 사회환경시스템공학부 최대 3명, 기계공학부 최대 4명, 신소재공학부 최대 4명, 산업공학과 최대 1명); 생명시스템대학 3명 내외(시스템생물학과 최대 1명, 생화학과 최대 1명, 생명공학과 최대 2명); 인공지능융합대학 4명 내외(컴퓨터과학과 최대 2명, 인공지능학과 최대 1명, 인공지능시스템학과 최대 1명, 지능형반도체전공 최대 1명); 신과대학 1명 이내(신학과 최대 1명); 사회과학대학 6명 내외(정치외교학과 최대 3명, 행정학과 최대 3명, 사회복지학과 최대 1명, 사회학과 최대 1명, 언론홍보영상학부 최대 1명); 음악대학 1명 이내(관현악과 최대 1명); 생활과학대학 3명 내외(의류환경학과 최대 1명, 식품영양학과 최대 1명, 실내건축학과 최대 1명, 아동·가족학과 최대 1명, 통합디자인학과 최대 1명); 교육과학대학 1명 이내(스포츠응용산업학과 최대 1명); 언더우드국제대학 9명 내외(언더우드학부(인문·사회) 최대 6명, 언더우드학부(생명과학공학) 최대 6명, 융합인문사회과학부(HASS) 최대 6명, 융합과학공학부(ISE) 최대 3명); 간호대학 2명 내외(간호학과 최대 21명); 약학대학 1명 이내(약학과 최대 1명)이다. 언더우드학부(인문·사회)와 언더우드학부(생명과학공학)는 합쳐서 최대 6명이다. 간호학과 학사편입은 고등교육법 시행령 제29조제2항제3호에 따라 2028학년도 편입학전형까지 입학정원의 30%까지 뽑을 수 있다. 지원자의 학력이 적절한 수준에 미치지 못하면 단과대학별 인원과 관계없이 뽑지 않을 수 있고, 그 미선발 인원은 다른 단과대학(모집단위)에서 학과별 최대모집인원 이내로 뽑을 수 있다."
+    },
+    {
+      "key": "special-quota",
+      "heading": "군위탁·외국인편입학 모집 단위",
+      "pageStart": 10,
+      "pageEnd": 11,
+      "content": "군위탁편입학은 문과대학부터 사회과학대학까지, 생활과학대학, 교육과학대학 스포츠응용산업학과, 언더우드국제대학, 의과대학, 간호대학, 약학대학에서 모집단위별 약간명을 뽑고 합계도 약간명이다. 음악대학, 교육과학대학 교육학부·체육교육학과, 글로벌인재대학은 군위탁을 뽑지 않는다. 외국인편입학(부모가 모두 외국인인 외국인)은 문과대학부터 사회과학대학까지와 생활과학대학에서 모집단위별 약간명, 스포츠응용산업학과·글로벌인재학부·간호학과·약학과에서 약간명을 뽑는다. 음악대학, 교육학부·체육교육학과, 의학과는 외국인편입을 뽑지 않고, 언더우드국제대학 외국인편입은 언더우드국제대학 행정팀이 별도로 선발한다(uicadm@yonsei.ac.kr, 02-2123-3924)."
+    },
+    {
+      "key": "international-campus",
+      "heading": "언더우드국제대학·글로벌인재대학 세부전공과 국제캠퍼스 이수",
+      "pageStart": 12,
+      "pageEnd": 12,
+      "content": "언더우드국제대학은 입학 때 세부전공을 정하지 않고 1개 학기 이수 후 소속 학부 안에서 세부전공을 고른다. 언더우드학부(인문·사회)는 비교문학과문화, 경제학, 국제학, 정치외교학 전공, 언더우드학부(생명과학공학)는 생명과학공학전공(자동 배정)이다. 융합인문사회과학부(HASS)는 아시아학, 문화·디자인경영, 정보·인터랙션디자인, 창의기술경영, 사회정의리더십, 계량위험관리, 과학기술정책, 지속개발협력 전공, 융합과학공학부(ISE)는 나노과학공학, 에너지환경융합, 바이오융합 전공이다. HASS와 ISE 입학생은 전 교육과정을 국제캠퍼스에서 이수한다. 인공지능융합대학 IT융합공학전공·지능형반도체전공과 약학대학 약학과 입학생도 전 교육과정을 국제캠퍼스에서 이수한다. 글로벌인재학부는 국제통상, 한국언어문화교육, 문화미디어, 바이오생활공학, 응용정보공학 전공이 있는 외국인 인바운드 국제화 플랫폼이다."
+    },
+    {
+      "key": "schedule-overview",
+      "heading": "전형 일정",
+      "pageStart": 7,
+      "pageEnd": 7,
+      "content": "인터넷 원서접수는 2026년 12월 1일(화) 10:00부터 12월 3일(목) 17:00까지 연세대학교 입학처 홈페이지(진학어플라이)에서 하며 전형료 결제 후에는 모집단위 변경과 접수 취소가 불가하다. 학사·일반편입학(음악대학 제외) 필기시험은 2026년 12월 19일(토) 10:00~13:00 이내에 서울캠퍼스 지정 장소에서 치르고 모집단위에 따라 2시간 또는 3시간이다. 고사장은 12월 16일(수) 17:00 이후 입학처 홈페이지에 공지되며 시험 시작 1시간 전까지 입실해야 하고 입실 마감 후에는 들어갈 수 없다. 2단계 평가대상자 발표는 2027년 1월 6일(수) 17:00이고 2단계 평가대상자는 1월 6일(수)부터 1월 8일(금) 17:00까지 서류를 원서접수 사이트에 업로드한다. 음악대학 지원자와 군위탁·외국인편입학 지원자는 2026년 12월 1일(화) 10:00부터 12월 4일(금) 17:00까지 서류를 업로드한다. 군위탁편입학 면접시험은 2027년 1월 16일(토), 음악대학 실기시험은 1월 26일(화)이며 장소는 1월 14일(목) 17시 이후 공지된다. 합격자 발표는 2027년 2월 5일(금) 17:00, 등록금 납부는 2월 10일(수)부터 2월 12일(금) 16:00까지다. 충원합격은 학사·일반편입학에만 있으며 1차 발표 2월 15일(월) 9:30(등록 12:00~16:00), 2차 발표 2월 16일(화) 9:30(등록 12:00~16:00), 3차 이후는 2월 18일(목) 9:00~14:30 전화로 개별 통보한다. 합격자 오리엔테이션은 2027년 2월 초 예정이고, 최종합격자 원본서류는 합격자 발표일부터 2월 12일(금)까지 백주년기념관 3층 입학전형실로 낸다."
+    },
+    {
+      "key": "application-fee",
+      "heading": "원서접수·서류제출 방법과 전형료",
+      "pageStart": 8,
+      "pageEnd": 9,
+      "content": "원서는 진학어플라이(apply.jinhakapply.com)에서 '연세대학교(서울)'을 골라 접수하고 접수 장애 문의는 1544-7715다. 원서접수 완료 후에는 취소, 전형·모집단위 변경, 전형료 환불이 안 되고, 일반편입 대상자가 학사편입에 지원하는 등 잘못 지원해도 바꿀 수 없다. 모든 서류는 원본을 스캔한 PDF로 원서접수 사이트에 업로드하고(우측 상단에 수험번호 기재) 우편·방문 제출은 인정하지 않는다. 학업계획서, 기타서류 목록표, 선수과목 이수(예정) 확인서, 해외학교 관련사항 기록표는 사이트에 직접 입력한다. 전형료는 학사·일반편입학(음악대학 제외) 135,000원이며 1단계 불합격자(필기 결시자 포함)에게 25,000원을 돌려준다. 학사·일반편입학 음악대학은 150,000원, 군위탁편입학 100,000원, 외국인편입학 150,000원이고 일괄합산 전형 전형료는 돌려주지 않는다. 원서접수 수수료는 학교가 부담한다."
+    },
+    {
+      "key": "eligibility-bachelor",
+      "heading": "학사편입학 지원자격",
+      "pageStart": 14,
+      "pageEnd": 14,
+      "content": "학사편입학(3학년)은 국내외에서 정규 학사학위를 취득했거나 2027년 2월 취득 예정인 자, 또는 이와 동등 이상의 학력이 있다고 인정되는 자가 지원할 수 있다. 학점은행제는 학사학위를 취득한 경우만 해당하고 학력인정(예정)증명서를 내면 2027년 2월 28일까지 학사학위 취득증명서를 내야 한다. 외국대학 출신자는 한국의 4년제 대학에 준하는 정규대학 출신자만 지원할 수 있다. 모집단위별 추가지원자격(공인영어 등)을 함께 충족해야 한다."
+    },
+    {
+      "key": "eligibility-general",
+      "heading": "일반편입학 지원자격과 단과대학별 필수 이수학점",
+      "pageStart": 25,
+      "pageEnd": 25,
+      "content": "일반편입학(3학년)은 국내외 4년제 이상 정규대학(방송통신대·산업대 포함)에서 2학년 및 4학기 이상(계절학기 제외) 재학·수료하고 단과대학별 필수 이수학점 이상(계절학기 포함)을 취득한 자, 정규 전문대학 졸업자, 학점은행제 등으로 전문대학 졸업자격에 준하는 자격을 얻었거나 학사과정 70학점 이상과 필수 이수학점을 취득한 자, 교육부 지정 전문대학 4년제 간호학과에서 2학년·4학기 이상 수료하고 필수 이수학점을 취득한 자가 지원할 수 있다. 필수 이수학점은 문과대학 68, 상경대학 63, 경영대학 63, 이과대학 68, 공과대학 65, 생명시스템대학 68(생명공학과 70), 인공지능융합대학 65(IT융합공학전공·지능형반도체전공 63), 신과대학 68, 사회과학대학 63, 음악대학 70, 생활과학대학 63, 교육과학대학 63, 언더우드국제대학 63(언더우드학부(생명과학공학)·ISE 68), 글로벌인재대학 63, 의과대학 82, 간호대학 63, 약학대학 75학점이다. 계절학기는 학기 수에 넣지 않고 이수학점만 인정하며 원서접수 후 겨울계절학기 이수예정 학점도 포함한다. 음악대학 일반편입 지원자는 전적대학 전공과 지원 전공이 같아야 하고, 교회음악과는 전적대학 음악 전공자, 관현악과는 결원 세부전공(2027은 현악)과 전적대학 세부전공이 같아야 한다. 수료예정자는 2027년 2월 28일까지 수료가 가능해야 한다."
+    },
+    {
+      "key": "english-requirements",
+      "heading": "모집단위별 추가지원자격(공인영어 등)",
+      "pageStart": 14,
+      "pageEnd": 15,
+      "content": "학사·일반편입학 모집단위별 추가지원자격은 토플 iBT·토익·텝스 중 하나 이상으로 충족한다. 토플 iBT 79·토익 700·텝스 264점 이상: 독어독문학과, 노어노문학과, 문헌정보학과, 물리학과, 화학과, 지구시스템과학과, 대기과학과, 도시공학과, 사회환경시스템공학부, 컴퓨터과학과, 인공지능학과, 인공지능시스템학과, IT융합공학전공, 지능형반도체전공, 의류환경학과, 식품영양학과, 실내건축학과, 아동·가족학과, 통합디자인학과, 교육학부, 간호학과. 토플 iBT 91·토익 800·텝스 309점 이상: 영어영문학과, 경제학부, 응용통계학과, 경영학과, 화공생명공학부, 전기전자공학부, 건축학전공(5년제), 건축공학전공(4년제), 기계공학부, 신소재공학부, 산업공학과, 시스템생물학과, 생화학과, 생명공학과, 정치외교학과, 행정학과, 사회복지학과, 사회학과, 체육교육학과, 스포츠응용산업학과, 언더우드학부(인문·사회), 언더우드학부(생명과학공학), 융합인문사회과학부(HASS), 융합과학공학부(ISE), 글로벌인재학부. 토플 iBT 105·토익 900·텝스 370점 이상: 언론홍보영상학부, 의학과, 약학과. 공인영어 기준이 없는 모집단위: 국어국문학과, 중어중문학과, 불어불문학과, 사학과, 철학과, 심리학과, 수학과, 천문우주학과, 신학과, 문화인류학과. 독어독문학과는 독일어 공인인증시험 A2 이상(Goethe Zertifikat은 4개 영역 모두 합격한 성적표, TestDaF는 전 영역 TDN3 이상), 노어노문학과는 토르플(TORFL) 1단계(1급), 통합디자인학과는 포트폴리오 제출을 공인영어와 함께 충족해야 한다. 의학과는 교수 또는 학장 추천서, 약학과는 선수과목 이수를 공인영어와 함께 충족해야 한다. 교육학부·체육교육학과·글로벌인재학부·IT융합공학전공·의학과 기준은 일반편입에만 해당한다. 2028학년도부터 경영학과와 언더우드학부(생명과학공학)는 토플 iBT 105·토익 900·텝스 370점 이상으로 올라간다."
+    },
+    {
+      "key": "english-validity",
+      "heading": "공인영어성적 인정 기준",
+      "pageStart": 22,
+      "pageEnd": 22,
+      "content": "학사·일반편입학 공인영어성적은 2단계 평가대상자 서류제출 마감일(2027년 1월 8일) 기준 2년 이내, 즉 2025년 1월 9일부터 2027년 1월 8일까지 응시·취득하고 마감일 전에 발표된 성적만 인정한다. 공인영어를 추가지원자격으로 요구하는 모집단위 지원자만 성적표를 낸다. 2026년 1월 21일 이후 토플 iBT 응시자는 개편 척도(1~6)가 아니라 성적표에 병기된 120점 만점 점수를 적용한다. 기관 토플·기관 토익·토익 브릿지·토익 스피킹 앤 라이팅은 인정하지 않고, 토플은 동일 회차 점수(Test Date Scores)만 인정하며 MyBest Scores는 인정하지 않는다. 군위탁·외국인편입학은 원서접수 마감일(2026년 12월 3일) 기준 2년 이내(2024년 12월 4일~2026년 12월 3일) 성적만 인정한다."
+    },
+    {
+      "key": "pharmacy-prerequisites",
+      "heading": "약학과 선수과목",
+      "pageStart": 16,
+      "pageEnd": 16,
+      "content": "약학과 지원자(학사·일반·군위탁·외국인)는 약품생화학1, 약품생화학2, 유기약화학1, 유기약화학2, 생리학에 해당하는 과목(각 3학점 이상)을 한 과목 이상씩, 총 15학점 이상 이수해야 한다. 생화학·일반생화학, 유기화학·약품유기화학·공업유기화학 등 관련 과목과 생리학 관련 과목을 넓게 인정하고, 계절학기·학점은행제·시간제 등록 이수(예정) 과목도 인정하며 교과구분과 관계없이 동일(유사) 과목으로 본다. 원서접수 사이트에 약학대학 선수과목 이수(예정) 확인서를 입력하고 과목별 강의계획서를 PDF 1개로 합쳐 업로드해야 하며 최종 인정 여부는 입학전형관리위원회가 정한다. 군위탁 의학과 지원자는 화학 계열과 생물학 계열 과목을 각 3학점 이상, 총 6학점 이상 이수해야 한다."
+    },
+    {
+      "key": "selection-method",
+      "heading": "학사·일반편입학 전형방법(음악대학 제외)",
+      "pageStart": 16,
+      "pageEnd": 16,
+      "content": "학사·일반편입학 전 모집단위(음악대학 제외)는 단계별 전형이다. 1단계는 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 2단계 대상자로 뽑고, 2단계는 필기시험 60%와 서류평가 40%로 최종 선발한다. 서류는 2단계 대상자만 낸다. 서류평가는 전적대학성적, 학업계획서, 기타자료를 종합평가한다. 1단계 동점자는 모두 합격하고, 최종 동점자는 서류평가점수, 필기시험 성적 순으로 뽑는다. 수학능력이 부족하다고 판단하면 모집인원과 관계없이 선발하지 않는다."
+    },
+    {
+      "key": "written-subjects",
+      "heading": "모집단위별 필기시험 과목",
+      "pageStart": 17,
+      "pageEnd": 17,
+      "content": "인문논술: 국어국문학과, 중어중문학과, 영어영문학과, 독어독문학과, 불어불문학과, 노어노문학과, 사학과, 철학과, 문헌정보학과, 신학과. 사회논술: 심리학과, 경영학과, 정치외교학과, 행정학과, 사회복지학과, 사회학과, 문화인류학과, 언론홍보영상학부, 의류환경학과, 실내건축학과, 아동·가족학과, 통합디자인학과, 교육학부, 체육교육학과, 스포츠응용산업학과, 글로벌인재학부, 간호학과. 영어논술: 언더우드학부(인문·사회), 언더우드학부(생명과학공학), 융합인문사회과학부(HASS), 융합과학공학부(ISE). 상경계열은 경제학부 경제수학 50%·통계학 50%, 응용통계학과 경제수학 40%·통계학 60%다. 자연계열은 수학과 수학 100%; 물리학과 수학 50%, 물리 50%; 화학과 수학 50%, 화학 50%; 지구시스템과학과 수학 40%, 지구과학 60%; 천문우주학과 수학 40%, 물리 60%; 대기과학과 수학 40%, 지구과학 60%; 화공생명공학부 수학 40%, 물리 30%, 화학 30%; 전기전자공학부 수학 50%, 물리 40%, 화학 10%; 건축학전공(5년제) 수학 60%, 물리 40%; 건축공학전공(4년제) 수학 60%, 물리 40%; 도시공학과 수학 50%, 물리 50%; 사회환경시스템공학부 수학 40%, 물리 30%, 화학 30%; 기계공학부 수학 40%, 물리 40%, 화학 20%; 신소재공학부 수학 40%, 물리 30%, 화학 30%; 산업공학과 수학 80%, 물리 20%; 시스템생물학과 화학 40%, 생물 60%; 생화학과 화학 50%, 생물 50%; 생명공학과 화학 40%, 생물 60%; 컴퓨터과학과 수학 80%, 물리 20%; 인공지능학과 수학 80%, 물리 20%; 인공지능시스템학과 수학 80%, 물리 20%; IT융합공학전공 수학 80%, 물리 20%; 지능형반도체전공 수학 40%, 물리 40%, 화학 20%; 식품영양학과 화학 50%, 생물 50%; 의학과 화학 50%, 생물 50%; 약학과 수학 40%, 화학 30%, 생물 30%다. 음악대학은 필기시험 없이 전적대학성적과 실기시험을 일괄합산한다. 교육학부·체육교육학과·글로벌인재학부·IT융합공학전공·문화인류학과·의학과 과목은 일반편입에만 해당한다."
+    },
+    {
+      "key": "exam-content",
+      "heading": "필기시험 과목별 출제 내용",
+      "pageStart": 18,
+      "pageEnd": 18,
+      "content": "인문논술은 인문학 전공 영역 제시문, 사회논술은 사회과학 전공 영역 제시문(수리·통계자료나 과학 관련 제시문 포함 가능)에 근거한 1~2문항을 논술형으로 답한다. 영어논술은 인문학·사회과학 전반의 영문 제시문에 근거한 1~2문항에 영어로 논술한다. 경제수학은 선형대수(행렬 기초), 미적분학(극한, 연속성, 초월함수 (편)미분, (중)적분, (무한)급수 등), 최적화이론(정적·동적 최적화와 경제학 응용)이며 참고도서는 Chiang 외 Fundamental Methods of Mathematical Economics 4판이다. 통계학은 통계학 전반의 기초 개념과 방법론이다. 수학은 미적분학과 벡터해석 전 범위, 선형대수학 전 범위(참고: Stewart Calculus: Early Transcendentals 9판, Lang Linear Algebra 3판)다. 물리는 일반물리학(참고: Halliday·Resnick·Walker Principles of Physics 11판, Young·Freedman University Physics 12판), 화학은 일반화학 전 범위, 생물은 일반생물학 전 범위(참고: Campbell Biology 12판)다. 지구과학은 지구시스템과학과(지질과학개론, 지질과학 전 범위, 참고 Marshak Essentials of Geology 6판)와 대기과학과(대기과학개론, 참고 Ahrens Essentials of Meteorology 8판) 문항을 따로 출제하며 객관식·주관식이다."
+    },
+    {
+      "key": "music",
+      "heading": "음악대학 전형방법과 실기시험",
+      "pageStart": 28,
+      "pageEnd": 33,
+      "content": "음악대학(학사편입은 관현악과만, 일반편입은 교회음악과·성악과·피아노과·관현악과·작곡과)은 전적대학성적 60%와 실기시험 40%를 일괄합산한다. 전적대학성적은 4.0·4.3·4.5 만점 평점을 변환점수(최고 10점)로 바꿔 6을 곱하고, 동점자는 실기시험 성적, 전적대학성적 순으로 뽑는다. 실기수준이 기준에 미달하면 모집인원과 관계없이 선발하지 않는다. 실기시험은 2027년 1월 26일(화)이며 모든 연주는 암보로 하고, 반주가 지정된 관현악 곡은 반주자를 대동해야 한다. 2027학년도 관현악과 일반편입 결원은 현악 4명이며 현악은 Violin(Bruch Scottish Fantasy 전 악장), Viola(Hindemith Der Schwanendreher 전 악장), Cello(Bach Cello Suite No.5 전 악장), D. Bass(Bottesini Concerto No.2), Harp(Dizi Grande Sonate 전 악장)다. 교회음악과는 오르간·하프시코드·합창지휘, 성악과는 아리아 1곡과 서로 다른 언어의 가곡 3곡, 피아노과는 Bach/Busoni·Haydn 또는 Mozart 소나타 느린 악장·Schubert/Liszt·Chopin Impromptu No.2, 작곡과는 주어진 동기에 의한 30마디 내외 피아노곡 작곡(4시간)·청음·피아노 실기를 본다. 음악대학 지원자는 원서접수 기간(2026. 12. 1.~12. 4.)에 서류를 낸다."
+    },
+    {
+      "key": "documents",
+      "heading": "학사·일반편입학 제출서류",
+      "pageStart": 21,
+      "pageEnd": 23,
+      "content": "2단계 평가대상자(음악대학은 지원자 전원)는 학업계획서(사이트 입력, 언더우드국제대학 지원자는 영어로 작성), 학력증명서(학사편입은 졸업(예정)·학위수여(예정)증명서, 일반편입은 수료(예정)·졸업(예정)·학위(예정)증명서 중 1부, 수료증명서가 안 나오면 수료예정확인서), 전 학년 성적증명서(전적대학이 2개 이상이면 모두), 해당자는 공인영어 성적표를 낸다. 독어독문학과는 독일어 공인인증시험, 노어노문학과는 토르플, 통합디자인학과는 포트폴리오, 의학과는 교수 또는 학장 추천서, 약학과는 선수과목 강의계획서를 추가로 낸다. 기타서류(선택)는 대학 입학 이후의 수상경력, 어학성적, 자격증, 봉사활동실적 등으로 기타서류 목록표에 최대 3개 항목을 입력하고 증빙을 PDF 1개(6페이지 이내)로 내며, 본인이 작성한 포트폴리오·보고서·작품·기사 스크랩·동영상 등은 낼 수 없다. 학업계획서 등에 부모·친인척의 실명이나 직업·직장·직위 등 사회적·경제적 지위를 암시하는 내용을 쓰면 불이익을 받을 수 있다. 외국대학 출신자는 졸업이수학점·이수학기·성적산출기준·대학인가 증빙을 낸다."
+    },
+    {
+      "key": "military",
+      "heading": "군위탁편입학",
+      "pageStart": 37,
+      "pageEnd": 41,
+      "content": "군위탁편입학(3학년)은 국방부 장관의 추천을 받은 자로서 일반편입학과 같은 학력 요건(4년제 2학년·4학기 이상 수료와 단과대학별 필수 이수학점, 전문대학 졸업 등)을 충족한 자가 지원하며, 의학과는 학사학위 소지자만 지원할 수 있다. 자비위탁 추천자는 지원할 수 없고 추천이 취소되면 합격·입학이 취소될 수 있다. 전형은 일괄합산으로 공인영어성적 20%, 전적대학성적 40%, 서류평가 20%, 면접평가 20%다. 공인영어는 변환점수(TOEFL iBT 109·TEPS 446·TOEIC 960 이상 100점부터 TOEFL 82·TEPS 289·TOEIC 759 이하 50점까지)에 0.2를 곱하고, 전적대학성적은 변환점수에 4를 곱한다. 면접은 제출 서류 확인면접과 인성면접이며 2027년 1월 16일(토)에 치른다. 동점자는 서류평가점수, 전적대학성적, 공인영어성적, 면접평가점수 순으로 뽑는다. 서류는 2026년 12월 1일(화) 10:00부터 12월 4일(금) 17:00까지 내며 공인영어 성적표는 필수다(2024. 12. 4.~2026. 12. 3. 응시). 전형료는 100,000원이다."
+    },
+    {
+      "key": "foreign",
+      "heading": "외국인편입학",
+      "pageStart": 43,
+      "pageEnd": 47,
+      "content": "외국인편입학(3학년)은 부모가 모두 외국인인 외국인으로서 일반편입학과 같은 학력 요건을 충족하고, 원서접수 마감일 기준 유효한 한국어능력시험(TOPIK) 5급 이상 또는 연세대학교 한국어학당 5급 이상 수료증명이 있어야 한다. 지원자나 부모 중 한 명이라도 한국 국적을 가진 복수국적자는 지원할 수 없다. 전형은 일괄합산으로 한국어능력성적 30%(6급 30점, 5급 25점), 공인영어성적 30%(변환점수 × 0.3), 서류평가 40%다. 동점자는 서류평가점수, 공인영어성적, 한국어능력성적 순으로 뽑는다. 언더우드국제대학 외국인편입학은 언더우드국제대학 행정팀이 별도로 선발한다. 전형료는 150,000원이다. 외국 국적 합격자는 학력 입증서류와 재정능력 입증서류(학위과정 2,200만 원 이상 잔고증명서)를 내야 표준입학허가서를 받을 수 있다."
+    },
+    {
+      "key": "common-notes",
+      "heading": "지원자 공통 유의사항",
+      "pageStart": 48,
+      "pageEnd": 50,
+      "content": "서울캠퍼스 편입학전형에서는 하나의 전형, 하나의 모집단위에만 지원할 수 있다(외국인편입학으로 언더우드국제대학 모집단위에 지원하는 경우만 중복 지원 가능). 수료·졸업예정자는 2027년 2월 28일(일)까지 수료·졸업증명서와 최종 성적증명서를 내야 하고 내지 않으면 합격이 취소된다. 연세대학교 서울캠퍼스에 학적이 있는 자는 서울캠퍼스 편입학에 지원할 수 없고, 연세대학교 졸업(예정)자는 캠퍼스와 관계없이 지원할 수 있다. 일반편입학 합격 등록자는 2027년 3월 2일 전에 전적대학 학적을 정리해야 한다. 시험 때는 수험표와 신분증(주민등록증, 운전면허증, 유효한 여권만 인정, 모바일 운전면허증 불가)을 가져가야 하고, 시작 후 휴대전화·스마트워치·스마트안경·블루투스 이어폰·전자계산기 등을 소지하면 부정행위다. 필기시험은 입학처가 주는 필기구만 쓰며, 답안지에 본인을 알릴 수 있는 내용을 쓰면 결격 처리한다. 최초합격자 등록기간은 2027년 2월 10일(수) 09:30부터 2월 12일(금) 16:00까지다. 1~2차 충원 합격은 입학처 홈페이지로만 발표하고, 전화 충원 때 최대 3회 통화가 안 되면 등록 의사가 없는 것으로 본다. 간호학과 일반편입은 3년, 학사편입은 2년 교육과정이며, 건축학전공(5년제) 3학년 편입은 졸업까지 3년을 넘을 수 있다."
+    },
+    {
+      "key": "teaching",
+      "heading": "교직 이수 안내",
+      "pageStart": 49,
+      "pageEnd": 49,
+      "content": "교육학부·체육교육학과(사범계)는 일반편입이면 사범대학 입학자와 같은 기준으로 교원자격증을 받을 수 있고 학사편입은 받을 수 없다. 국어국문학과 등 교직과정 설치학과는 전적대학 교직과정 이수예정자로 선발됐고 같은 표시과목 학과로 편입하며 그 학과에 교직선발 결원이 있을 때만 교직 이수를 이어갈 수 있다. 결원 여부는 1월 말경 확정되며 교직부(02-2123-3163)에 문의한다."
+    },
+    {
+      "key": "final-documents",
+      "heading": "최종합격자 원본서류 제출",
+      "pageStart": 50,
+      "pageEnd": 50,
+      "content": "최종합격자는 업로드한 모든 서류의 원본과 보완서류 원본을 합격자 발표일부터 2027년 2월 12일(금)까지 등기우편 또는 방문으로 (03722) 서울특별시 서대문구 연세로 50 연세대학교 백주년기념관 3층 입학전형실 편입학 전형 담당자 앞으로 낸다. 원본을 낼 수 없으면 발급기관이나 입학처에서 원본대조한 사본을 낸다. 수료예정증명서를 낸 자는 수료증명서, 졸업예정증명서를 낸 자는 졸업증명서, 최종 학기 성적이 없는 성적표를 낸 자는 최종 성적증명서를 낸다. 원본을 내지 않거나 업로드 내용과 다르면 합격·입학이 취소될 수 있다."
+    },
+    {
+      "key": "changes-2028",
+      "heading": "2028학년도 변경 예고사항",
+      "pageStart": 54,
+      "pageEnd": 54,
+      "content": "2028학년도 학사·일반편입학부터 경영학과와 언더우드학부(생명과학공학) 추가지원자격이 토플 iBT 91·토익 800·텝스 309점에서 토플 iBT 105·토익 900·텝스 370점 이상으로 올라간다. 시험과목도 바뀌어 경제학부는 미시경제학 50%·거시경제학 50%(참고: Varian·Melitz Intermediate Microeconomics 10판, 김영산·왕규호 미시경제학 3판, Mankiw Macroeconomics 11판, Blanchard Macroeconomics 9판), 응용통계학과는 통계학 100%, 화학과는 수학 40%·화학 60%, 언더우드학부(생명과학공학)는 영어논술에서 화학 40%·생물 60%, 융합과학공학부(ISE)는 영어논술에서 물리 30%·화학 40%·생물 30%가 된다. 의과대학 의학과는 2028학년도부터 학사·일반·외국인편입학을 모두 시행하지 않는다(2027학년도에는 학사·외국인편입학 미시행)."
+    },
+    {
+      "key": "contact",
+      "heading": "문의처",
+      "pageStart": 53,
+      "pageEnd": 53,
+      "content": "입학안내 전반은 입학처 02-2123-4131, 학점인정·수강신청은 교무처 학사지원팀 02-2123-2090, 등록은 총무처 재무회계팀 02-2123-4500, 장학금은 학생지원팀 02-2123-8191~2, 기숙사는 신촌 생활관 02-2123-3601~2·국제캠퍼스 기숙사운영팀 032-749-2991~2, 비자·표준입학허가서는 글로벌원스톱서비스센터 02-2123-6492다. 언더우드국제대학 외국인편입학은 uicadm@yonsei.ac.kr, 02-2123-3924로 문의한다."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "humanities-essay",
+      "scopeType": "major",
+      "scopeValue": "국어국문학과, 중어중문학과, 영어영문학과, 독어독문학과, 불어불문학과, 노어노문학과, 사학과, 철학과, 문헌정보학과, 신학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "인문논술"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "인문논술(인문학 전공 영역 제시문, 1~2문항 논술형)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 모집단위별 추가지원자격: 국어국문학과 공인영어 기준 없음; 중어중문학과 공인영어 기준 없음; 영어영문학과 토익 800·텝스 309·토플 iBT 91점 이상; 독어독문학과 토익 700·텝스 264·토플 iBT 79점 이상 + 독일어 공인인증시험(Goethe Zertifikat 또는 TestDaF) A2 이상; 불어불문학과 공인영어 기준 없음; 노어노문학과 토익 700·텝스 264·토플 iBT 79점 이상 + 토르플(TORFL) 1단계(1급); 사학과 공인영어 기준 없음; 철학과 공인영어 기준 없음; 문헌정보학과 토익 700·텝스 264·토플 iBT 79점 이상; 신학과 공인영어 기준 없음.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ],
+          "minimumVariesByMajor": true,
+          "toeicMinByMajor": {
+            "국어국문학과": null,
+            "중어중문학과": null,
+            "영어영문학과": 800,
+            "독어독문학과": 700,
+            "불어불문학과": null,
+            "노어노문학과": 700,
+            "사학과": null,
+            "철학과": null,
+            "문헌정보학과": 700,
+            "신학과": null
+          }
+        }
+      }
+    },
+    {
+      "key": "social-essay",
+      "scopeType": "major",
+      "scopeValue": "심리학과, 경영학과, 정치외교학과, 행정학과, 사회복지학과, 사회학과, 문화인류학과, 언론홍보영상학부, 의류환경학과, 실내건축학과, 아동·가족학과, 통합디자인학과, 교육학부, 체육교육학과, 스포츠응용산업학과, 글로벌인재학부, 간호학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "사회논술"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "사회논술(사회과학 전공 영역 제시문, 수리·통계자료나 과학 관련 제시문 포함 가능, 1~2문항 논술형)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 모집단위별 추가지원자격: 심리학과 공인영어 기준 없음; 경영학과 토익 800·텝스 309·토플 iBT 91점 이상; 정치외교학과 토익 800·텝스 309·토플 iBT 91점 이상; 행정학과 토익 800·텝스 309·토플 iBT 91점 이상; 사회복지학과 토익 800·텝스 309·토플 iBT 91점 이상; 사회학과 토익 800·텝스 309·토플 iBT 91점 이상; 문화인류학과 공인영어 기준 없음; 언론홍보영상학부 토익 900·텝스 370·토플 iBT 105점 이상; 의류환경학과 토익 700·텝스 264·토플 iBT 79점 이상; 실내건축학과 토익 700·텝스 264·토플 iBT 79점 이상; 아동·가족학과 토익 700·텝스 264·토플 iBT 79점 이상; 통합디자인학과 토익 700·텝스 264·토플 iBT 79점 이상 + 포트폴리오 제출; 교육학부 토익 700·텝스 264·토플 iBT 79점 이상; 체육교육학과 토익 800·텝스 309·토플 iBT 91점 이상; 스포츠응용산업학과 토익 800·텝스 309·토플 iBT 91점 이상; 글로벌인재학부 토익 800·텝스 309·토플 iBT 91점 이상; 간호학과 토익 700·텝스 264·토플 iBT 79점 이상. 문화인류학과·교육학부·글로벌인재학부는 일반편입만, 체육교육학과는 2027학년도에 뽑지 않는다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ],
+          "minimumVariesByMajor": true,
+          "toeicMinByMajor": {
+            "심리학과": null,
+            "경영학과": 800,
+            "정치외교학과": 800,
+            "행정학과": 800,
+            "사회복지학과": 800,
+            "사회학과": 800,
+            "문화인류학과": null,
+            "언론홍보영상학부": 900,
+            "의류환경학과": 700,
+            "실내건축학과": 700,
+            "아동·가족학과": 700,
+            "통합디자인학과": 700,
+            "교육학부": 700,
+            "체육교육학과": 800,
+            "스포츠응용산업학과": 800,
+            "글로벌인재학부": 800,
+            "간호학과": 700
+          }
+        }
+      }
+    },
+    {
+      "key": "english-essay",
+      "scopeType": "major",
+      "scopeValue": "언더우드학부(인문·사회), 언더우드학부(생명과학공학), 융합인문사회과학부(HASS), 융합과학공학부(ISE)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "영어논술"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "영어논술(인문학·사회과학 전반 영문 제시문, 1~2문항 영어 논술)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": 800,
+      "englishTepsMin": 309,
+      "englishToeflIbtMin": 91,
+      "englishScoreValidFrom": "2025-01-09",
+      "englishScoreValidThrough": "2027-01-08",
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 학업계획서는 영어로 작성. 2028학년도부터 언더우드학부(생명과학공학)는 화학 40%·생물 60%, ISE는 물리 30%·화학 40%·생물 30%로 바뀐다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "subjectWeights": {
+          "영어논술": 100
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 800,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "key": "economics",
+      "scopeType": "major",
+      "scopeValue": "경제학부",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "경제수학",
+        "통계학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "경제수학 50%, 통계학 50%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": 800,
+      "englishTepsMin": 309,
+      "englishToeflIbtMin": 91,
+      "englishScoreValidFrom": "2025-01-09",
+      "englishScoreValidThrough": "2027-01-08",
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 2028학년도부터 미시경제학 50%·거시경제학 50%로 바뀐다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "subjectWeights": {
+          "경제수학": 50,
+          "통계학": 50
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 800,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "key": "applied-statistics",
+      "scopeType": "major",
+      "scopeValue": "응용통계학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "경제수학",
+        "통계학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "경제수학 40%, 통계학 60%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": 800,
+      "englishTepsMin": 309,
+      "englishToeflIbtMin": 91,
+      "englishScoreValidFrom": "2025-01-09",
+      "englishScoreValidThrough": "2027-01-08",
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 2028학년도부터 통계학 100%로 바뀐다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "subjectWeights": {
+          "경제수학": 40,
+          "통계학": 60
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 800,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "key": "math",
+      "scopeType": "major",
+      "scopeValue": "수학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 100%(미적분학·벡터해석·선형대수학 전 범위)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 100
+        },
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            14,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "key": "math-physics",
+      "scopeType": "major",
+      "scopeValue": "물리학과, 도시공학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "물리"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 50%, 물리 50%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": 700,
+      "englishTepsMin": 264,
+      "englishToeflIbtMin": 79,
+      "englishScoreValidFrom": "2025-01-09",
+      "englishScoreValidThrough": "2027-01-08",
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 50,
+          "물리": 50
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 700,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "key": "math-chemistry",
+      "scopeType": "major",
+      "scopeValue": "화학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "화학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 50%, 화학 50%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": 700,
+      "englishTepsMin": 264,
+      "englishToeflIbtMin": 79,
+      "englishScoreValidFrom": "2025-01-09",
+      "englishScoreValidThrough": "2027-01-08",
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 2028학년도부터 수학 40%·화학 60%로 바뀐다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 50,
+          "화학": 50
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 700,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "key": "earth-science",
+      "scopeType": "major",
+      "scopeValue": "지구시스템과학과, 대기과학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "지구과학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 40%, 지구과학 60%(지구과학 문항은 학과별 별도 출제, 객관식·주관식)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": 700,
+      "englishTepsMin": 264,
+      "englishToeflIbtMin": 79,
+      "englishScoreValidFrom": "2025-01-09",
+      "englishScoreValidThrough": "2027-01-08",
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "지구과학": 60
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 700,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "key": "astronomy",
+      "scopeType": "major",
+      "scopeValue": "천문우주학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "물리"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 40%, 물리 60%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "물리": 60
+        },
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            14,
+            26
+          ]
+        }
+      }
+    },
+    {
+      "key": "math-physics-chemistry",
+      "scopeType": "major",
+      "scopeValue": "화공생명공학부, 사회환경시스템공학부, 신소재공학부",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "물리",
+        "화학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 40%, 물리 30%, 화학 30%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 모집단위별 추가지원자격: 화공생명공학부 토익 800·텝스 309·토플 iBT 91점 이상; 사회환경시스템공학부 토익 700·텝스 264·토플 iBT 79점 이상; 신소재공학부 토익 800·텝스 309·토플 iBT 91점 이상.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "물리": 30,
+          "화학": 30
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ],
+          "minimumVariesByMajor": true,
+          "toeicMinByMajor": {
+            "화공생명공학부": 800,
+            "사회환경시스템공학부": 700,
+            "신소재공학부": 800
+          }
+        }
+      }
+    },
+    {
+      "key": "electrical",
+      "scopeType": "major",
+      "scopeValue": "전기전자공학부",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "물리",
+        "화학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 50%, 물리 40%, 화학 10%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": 800,
+      "englishTepsMin": 309,
+      "englishToeflIbtMin": 91,
+      "englishScoreValidFrom": "2025-01-09",
+      "englishScoreValidThrough": "2027-01-08",
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 50,
+          "물리": 40,
+          "화학": 10
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 800,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "key": "architecture",
+      "scopeType": "major",
+      "scopeValue": "건축학전공(5년제), 건축공학전공(4년제)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "물리"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 60%, 물리 40%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": 800,
+      "englishTepsMin": 309,
+      "englishToeflIbtMin": 91,
+      "englishScoreValidFrom": "2025-01-09",
+      "englishScoreValidThrough": "2027-01-08",
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 건축학전공(5년제)은 2027학년도에 학사편입만 뽑는다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 60,
+          "물리": 40
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 800,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "key": "mechanical",
+      "scopeType": "major",
+      "scopeValue": "기계공학부, 지능형반도체전공",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "물리",
+        "화학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 40%, 물리 40%, 화학 20%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 모집단위별 추가지원자격: 기계공학부 토익 800·텝스 309·토플 iBT 91점 이상; 지능형반도체전공 토익 700·텝스 264·토플 iBT 79점 이상.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "물리": 40,
+          "화학": 20
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ],
+          "minimumVariesByMajor": true,
+          "toeicMinByMajor": {
+            "기계공학부": 800,
+            "지능형반도체전공": 700
+          }
+        }
+      }
+    },
+    {
+      "key": "computing",
+      "scopeType": "major",
+      "scopeValue": "산업공학과, 컴퓨터과학과, 인공지능학과, 인공지능시스템학과, IT융합공학전공",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "물리"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 80%, 물리 20%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 모집단위별 추가지원자격: 산업공학과 토익 800·텝스 309·토플 iBT 91점 이상; 컴퓨터과학과 토익 700·텝스 264·토플 iBT 79점 이상; 인공지능학과 토익 700·텝스 264·토플 iBT 79점 이상; 인공지능시스템학과 토익 700·텝스 264·토플 iBT 79점 이상; IT융합공학전공 토익 700·텝스 264·토플 iBT 79점 이상. 컴퓨터과학과·인공지능시스템학과는 2027학년도에 학사편입만, IT융합공학전공은 일반편입만 뽑는다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 80,
+          "물리": 20
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ],
+          "minimumVariesByMajor": true,
+          "toeicMinByMajor": {
+            "산업공학과": 800,
+            "컴퓨터과학과": 700,
+            "인공지능학과": 700,
+            "인공지능시스템학과": 700,
+            "IT융합공학전공": 700
+          }
+        }
+      }
+    },
+    {
+      "key": "life-science",
+      "scopeType": "major",
+      "scopeValue": "시스템생물학과, 생명공학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "화학",
+        "생물"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "화학 40%, 생물 60%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": 800,
+      "englishTepsMin": 309,
+      "englishToeflIbtMin": 91,
+      "englishScoreValidFrom": "2025-01-09",
+      "englishScoreValidThrough": "2027-01-08",
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "화학": 40,
+          "생물": 60
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 800,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "key": "biochemistry",
+      "scopeType": "major",
+      "scopeValue": "생화학과, 식품영양학과, 의학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "화학",
+        "생물"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "화학 50%, 생물 50%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 모집단위별 추가지원자격: 생화학과 토익 800·텝스 309·토플 iBT 91점 이상; 식품영양학과 토익 700·텝스 264·토플 iBT 79점 이상; 의학과 토익 900·텝스 370·토플 iBT 105점 이상 + 교수 또는 학장 추천서. 의학과는 2027학년도 일반·학사편입을 뽑지 않는다(군위탁만).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "화학": 50,
+          "생물": 50
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ],
+          "minimumVariesByMajor": true,
+          "toeicMinByMajor": {
+            "생화학과": 800,
+            "식품영양학과": 700,
+            "의학과": 900
+          }
+        }
+      }
+    },
+    {
+      "key": "pharmacy",
+      "scopeType": "major",
+      "scopeValue": "약학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "화학",
+        "생물"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학 40%, 화학 30%, 생물 30%",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "englishToeicMin": 900,
+      "englishTepsMin": 370,
+      "englishToeflIbtMin": 105,
+      "englishScoreValidFrom": "2025-01-09",
+      "englishScoreValidThrough": "2027-01-08",
+      "sourcePages": [
+        16,
+        17,
+        28,
+        29
+      ],
+      "notes": "단계별 전형. 1단계 필기시험 100%로 모집인원의 3배수(지원자 수의 70% 이내)를 뽑고 2단계는 필기시험 60%와 서류평가 40%(전적대학성적·학업계획서·기타자료 종합)로 최종 선발한다. 필기시험은 2026. 12. 19.(토) 10:00~13:00 이내. 모집단위별 추가지원자격: 약학과 토익 900·텝스 370·토플 iBT 105점 이상 + 약학 선수과목 5과목(각 3학점 이상, 총 15학점 이상) 이수. 약학 선수과목(약품생화학1·2, 유기약화학1·2, 생리학 각 3학점 이상, 총 15학점 이상) 이수 필요. 입학 후 국제캠퍼스에서 이수.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "화학": 30,
+          "생물": 30
+        },
+        "englishTest": {
+          "role": "eligibility",
+          "stage": null,
+          "weight": null,
+          "toeicMin": 900,
+          "tests": [
+            "TOEFL iBT",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            14,
+            15,
+            26,
+            27
+          ]
+        }
+      }
+    },
+    {
+      "key": "music",
+      "scopeType": "college",
+      "scopeValue": "음악대학(교회음악과, 성악과, 피아노과, 관현악과, 작곡과)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기시험 없이 전적대학성적과 실기시험(2027. 1. 26.(화))을 일괄합산",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 40,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        28,
+        31
+      ],
+      "notes": "학사편입은 관현악과만 뽑는다. 전적대학성적은 평점 변환점수 × 6. 동점자는 실기시험, 전적대학성적 순. 일반편입은 전적대학 전공과 지원 전공이 같아야 하며 관현악과는 결원 세부전공(2027은 현악 4명)과 일치해야 한다. 모든 연주는 암보. 전형료 150,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "예체능"
+        ],
+        "finalPriorUniversityWeight": 60,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            16
+          ]
+        }
+      }
+    },
+    {
+      "key": "military",
+      "scopeType": "all",
+      "scopeValue": "군위탁편입학 전 모집단위",
+      "transferTypes": [
+        "군위탁편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기시험 없이 일괄합산, 면접 2027. 1. 16.(토)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 20,
+      "finalInterviewWeight": 20,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": "2024-12-04",
+      "englishScoreValidThrough": "2026-12-03",
+      "sourcePages": [
+        37,
+        38,
+        39
+      ],
+      "notes": "국방부 장관 추천자만 지원(자비위탁 불가). 공인영어는 변환점수 × 0.2, 전적대학성적은 변환점수 × 4. 면접은 서류 확인면접과 인성면접. 동점자는 서류평가, 전적대학성적, 공인영어성적, 면접평가 순. 의학과는 학사학위 소지자만. 전형료 100,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문",
+          "자연"
+        ],
+        "finalPriorUniversityWeight": 40,
+        "finalLanguageWeight": 20,
+        "englishTest": {
+          "role": "weighted",
+          "stage": "single",
+          "weight": 20,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL iBT",
+            "TEPS",
+            "TOEIC"
+          ],
+          "sourcePages": [
+            38
+          ]
+        }
+      }
+    },
+    {
+      "key": "foreign",
+      "scopeType": "all",
+      "scopeValue": "외국인편입학(부모가 모두 외국인인 외국인) 전 모집단위",
+      "transferTypes": [
+        "외국인편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기시험 없이 일괄합산",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": "2024-12-04",
+      "englishScoreValidThrough": "2026-12-03",
+      "sourcePages": [
+        43,
+        44
+      ],
+      "notes": "TOPIK 또는 연세대학교 한국어학당 5급 이상 필수(6급 30점, 5급 25점). 공인영어는 변환점수 × 0.3. 동점자는 서류평가, 공인영어성적, 한국어능력성적 순. 언더우드국제대학은 별도 선발. 전형료 150,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문",
+          "자연"
+        ],
+        "qualification": "한국어능력",
+        "finalQualificationWeight": 30,
+        "finalLanguageWeight": 30,
+        "englishTest": {
+          "role": "weighted",
+          "stage": "single",
+          "weight": 30,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL iBT",
+            "TEPS",
+            "TOEIC"
+          ],
+          "sourcePages": [
+            44
+          ]
+        }
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application",
+      "audience": "전체 지원자",
+      "label": "원서접수",
+      "startsAt": "2026-12-01T10:00:00+09:00",
+      "endsAt": "2026-12-03T17:00:00+09:00",
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-03",
+      "displayText": "2026. 12. 1.(화) 10:00 ~ 12. 3.(목) 17:00",
+      "details": "연세대학교 입학처 홈페이지(진학어플라이)에서 인터넷으로만 접수. 전형료 결제 후 모집단위 변경·접수 취소 불가.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "documents-batch",
+      "audience": "학사·일반편입학(음악대학), 군위탁·외국인편입학 지원자 전원",
+      "label": "서류제출(음악대학·군위탁·외국인)",
+      "startsAt": "2026-12-01T10:00:00+09:00",
+      "endsAt": "2026-12-04T17:00:00+09:00",
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-04",
+      "displayText": "2026. 12. 1.(화) 10:00 ~ 12. 4.(금) 17:00",
+      "details": "원서접수 사이트 온라인 업로드. 마감 후 업로드·변경 불가.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "written",
+      "audience": "학사·일반편입학(음악대학 제외) 지원자",
+      "label": "필기시험",
+      "startsAt": "2026-12-19T10:00:00+09:00",
+      "endsAt": "2026-12-19T13:00:00+09:00",
+      "startsOn": "2026-12-19",
+      "endsOn": null,
+      "displayText": "2026. 12. 19.(토) 10:00 ~ 13:00 이내",
+      "details": "서울캠퍼스 지정 장소(12. 16.(수) 17:00 이후 입학처 홈페이지 공지). 시험 시작 1시간 전까지 입실, 입실 마감 후 입실 불가. 모집단위에 따라 2시간 또는 3시간.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "stage1-result",
+      "audience": "학사·일반편입학(음악대학 제외) 지원자",
+      "label": "2단계 평가대상자 발표",
+      "startsAt": "2027-01-06T17:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-01-06",
+      "endsOn": null,
+      "displayText": "2027. 1. 6.(수) 17:00",
+      "details": "연세대학교 입학처 홈페이지. 모집인원의 3배수(지원자 수의 70% 이내).",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "stage2-documents",
+      "audience": "학사·일반편입학 2단계 평가대상자",
+      "label": "2단계 평가대상자 서류제출",
+      "startsAt": null,
+      "endsAt": "2027-01-08T17:00:00+09:00",
+      "startsOn": "2027-01-06",
+      "endsOn": "2027-01-08",
+      "displayText": "2027. 1. 6.(수) ~ 1. 8.(금) 17:00",
+      "details": "원서접수 사이트 온라인 업로드. 마감 후 업로드 불가.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "interview",
+      "audience": "군위탁편입학 지원자",
+      "label": "면접시험",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-16",
+      "endsOn": null,
+      "displayText": "2027. 1. 16.(토)",
+      "details": "군위탁편입학에 한함. 서울캠퍼스 지정 장소(1. 14.(목) 17시 이후 입학처 홈페이지 공지).",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "practical",
+      "audience": "학사·일반편입학(음악대학) 지원자",
+      "label": "음악대학 실기시험",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-26",
+      "endsOn": null,
+      "displayText": "2027. 1. 26.(화)",
+      "details": "음악대학 지원자는 반드시 응시. 서울캠퍼스 지정 장소(1. 14.(목) 17시 이후 입학처 홈페이지 공지).",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "result",
+      "audience": "전체 지원자",
+      "label": "합격자 발표",
+      "startsAt": "2027-02-05T17:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-05",
+      "endsOn": null,
+      "displayText": "2027. 2. 5.(금) 17:00",
+      "details": "연세대학교 입학처 홈페이지.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "registration",
+      "audience": "최초합격자",
+      "label": "등록금 납부",
+      "startsAt": "2027-02-10T09:30:00+09:00",
+      "endsAt": "2027-02-12T16:00:00+09:00",
+      "startsOn": "2027-02-10",
+      "endsOn": "2027-02-12",
+      "displayText": "2027. 2. 10.(수) 09:30 ~ 2. 12.(금) 16:00",
+      "details": "납부 방법은 합격자 발표 때 안내. 기간 내 미등록 시 합격 취소.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "orientation",
+      "audience": "합격자",
+      "label": "합격자 오리엔테이션",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": null,
+      "endsOn": null,
+      "displayText": "2027년 2월 초 예정",
+      "details": "수강신청, 전적대학 학점인정 절차 등 학사일정 안내. 일정은 합격자 발표 때 안내.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "month",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-1",
+      "audience": "학사·일반편입학 충원합격자",
+      "label": "1차 충원합격 발표",
+      "startsAt": "2027-02-15T09:30:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-15",
+      "endsOn": null,
+      "displayText": "2027. 2. 15.(월) 9:30",
+      "details": "입학처 홈페이지 발표(개별 통보 없음). 등록은 2. 15.(월) 12:00~16:00.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-2",
+      "audience": "학사·일반편입학 충원합격자",
+      "label": "2차 충원합격 발표",
+      "startsAt": "2027-02-16T09:30:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-16",
+      "endsOn": null,
+      "displayText": "2027. 2. 16.(화) 9:30",
+      "details": "입학처 홈페이지 발표(개별 통보 없음). 등록은 2. 16.(화) 12:00~16:00.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-3",
+      "audience": "학사·일반편입학 충원합격자",
+      "label": "3차 이후 충원합격 발표(전화)",
+      "startsAt": "2027-02-18T09:00:00+09:00",
+      "endsAt": "2027-02-18T14:30:00+09:00",
+      "startsOn": "2027-02-18",
+      "endsOn": null,
+      "displayText": "2027. 2. 18.(목) 9:00 ~ 14:30",
+      "details": "전화로 개별 통보(최대 3회 통화 시도). 등록은 2. 18.(목) 11:00~17:00 사이 차수별로 다르며 발표 때 개별 안내.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "original-documents",
+      "audience": "최종합격자",
+      "label": "최종합격자 원본서류 제출",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-02-05",
+      "endsOn": "2027-02-12",
+      "displayText": "합격자 발표일 ~ 2027. 2. 12.(금)까지",
+      "details": "등기우편 또는 방문. (03722) 서울특별시 서대문구 연세로 50 연세대학교 백주년기념관 3층 입학전형실 편입학 전형 담당자 앞. 충원합격자는 발표 때 별도 안내.",
+      "sourcePage": 7,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "국어국문학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "인문논술"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "tableTrack": "인문계열",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "문과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "중어중문학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "인문논술"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "tableTrack": "인문계열",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "문과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "영어영문학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "인문논술"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "문과대학 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "독어독문학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "인문논술"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "additionalRequirement": "독일어 공인인증시험(Goethe Zertifikat 또는 TestDaF) A2 이상",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "문과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "불어불문학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "인문논술"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "tableTrack": "인문계열",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "문과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "노어노문학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "인문논술"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "additionalRequirement": "토르플(TORFL) 1단계(1급)",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "문과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "사학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "인문논술"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "tableTrack": "인문계열",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "문과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "철학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "인문논술"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "tableTrack": "인문계열",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "문과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "문헌정보학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "인문논술"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "문과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "심리학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "문과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "상경대학",
+      "category": "인문",
+      "major": "경제학부",
+      "general": 9,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "경제수학",
+          "통계학"
+        ],
+        "subjectWeights": {
+          "경제수학": 50,
+          "통계학": 50
+        },
+        "tableTrack": "상경계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "상경대학 단위",
+        "bachelorMax": 7
+      }
+    },
+    {
+      "college": "상경대학",
+      "category": "인문",
+      "major": "응용통계학과",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "경제수학",
+          "통계학"
+        ],
+        "subjectWeights": {
+          "경제수학": 40,
+          "통계학": 60
+        },
+        "tableTrack": "상경계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "상경대학 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "경영대학",
+      "category": "인문",
+      "major": "경영학과",
+      "general": 22,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "경영대학 단위",
+        "bachelorMax": 10
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "수학과",
+      "general": 8,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "subjectWeights": {
+          "수학": 100
+        },
+        "tableTrack": "자연계열",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "이과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "물리학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "subjectWeights": {
+          "수학": 50,
+          "물리": 50
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "이과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "화학과",
+      "general": 9,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "화학"
+        ],
+        "subjectWeights": {
+          "수학": 50,
+          "화학": 50
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "이과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "지구시스템과학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "지구과학"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "지구과학": 60
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "이과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "천문우주학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "물리": 60
+        },
+        "tableTrack": "자연계열",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "이과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "대기과학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "지구과학"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "지구과학": 60
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "이과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "화공생명공학부",
+      "general": 13,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리",
+          "화학"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "물리": 30,
+          "화학": 30
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "공과대학 단위",
+        "bachelorMax": 3
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "전기전자공학부",
+      "general": 34,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리",
+          "화학"
+        ],
+        "subjectWeights": {
+          "수학": 50,
+          "물리": 40,
+          "화학": 10
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "공과대학 단위",
+        "bachelorMax": 7
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "건축학전공(5년제)",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "subjectWeights": {
+          "수학": 60,
+          "물리": 40
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "공과대학 단위",
+        "bachelorMax": 1,
+        "generalOffered": false,
+        "programYears": 5
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "건축공학전공(4년제)",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "subjectWeights": {
+          "수학": 60,
+          "물리": 40
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "공과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "도시공학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "subjectWeights": {
+          "수학": 50,
+          "물리": 50
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "공과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "사회환경시스템공학부",
+      "general": 15,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리",
+          "화학"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "물리": 30,
+          "화학": 30
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "공과대학 단위",
+        "bachelorMax": 3
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "기계공학부",
+      "general": 14,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리",
+          "화학"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "물리": 40,
+          "화학": 20
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "공과대학 단위",
+        "bachelorMax": 4
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "신소재공학부",
+      "general": 9,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리",
+          "화학"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "물리": 30,
+          "화학": 30
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "공과대학 단위",
+        "bachelorMax": 4
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "산업공학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "subjectWeights": {
+          "수학": 80,
+          "물리": 20
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "공과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "생명시스템대학",
+      "category": "자연",
+      "major": "시스템생물학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "화학",
+          "생물"
+        ],
+        "subjectWeights": {
+          "화학": 40,
+          "생물": 60
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "생명시스템대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "생명시스템대학",
+      "category": "자연",
+      "major": "생화학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "화학",
+          "생물"
+        ],
+        "subjectWeights": {
+          "화학": 50,
+          "생물": 50
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "생명시스템대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "생명시스템대학",
+      "category": "자연",
+      "major": "생명공학과",
+      "general": 15,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "화학",
+          "생물"
+        ],
+        "subjectWeights": {
+          "화학": 40,
+          "생물": 60
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 70,
+        "bachelorAndSpecialUnit": "생명시스템대학 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "인공지능융합대학",
+      "category": "자연",
+      "major": "컴퓨터과학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "subjectWeights": {
+          "수학": 80,
+          "물리": 20
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "인공지능융합대학 단위",
+        "bachelorMax": 2,
+        "generalOffered": false
+      }
+    },
+    {
+      "college": "인공지능융합대학",
+      "category": "자연",
+      "major": "인공지능학과",
+      "general": 7,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "subjectWeights": {
+          "수학": 80,
+          "물리": 20
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "인공지능융합대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "인공지능융합대학",
+      "category": "자연",
+      "major": "인공지능시스템학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "subjectWeights": {
+          "수학": 80,
+          "물리": 20
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 65,
+        "bachelorAndSpecialUnit": "인공지능융합대학 단위",
+        "bachelorMax": 1,
+        "generalOffered": false
+      }
+    },
+    {
+      "college": "인공지능융합대학",
+      "category": "자연",
+      "major": "IT융합공학전공",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "subjectWeights": {
+          "수학": 80,
+          "물리": 20
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorOffered": false,
+        "studyCampus": "국제캠퍼스(전 교육과정)"
+      }
+    },
+    {
+      "college": "인공지능융합대학",
+      "category": "자연",
+      "major": "지능형반도체전공",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "물리",
+          "화학"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "물리": 40,
+          "화학": 20
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "인공지능융합대학 단위",
+        "bachelorMax": 1,
+        "studyCampus": "국제캠퍼스(전 교육과정)"
+      }
+    },
+    {
+      "college": "신과대학",
+      "category": "인문",
+      "major": "신학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "인문논술"
+        ],
+        "subjectWeights": {
+          "인문논술": 100
+        },
+        "tableTrack": "인문계열",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "신과대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "정치외교학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "사회과학대학 단위",
+        "bachelorMax": 3
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "행정학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "사회과학대학 단위",
+        "bachelorMax": 3
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "사회복지학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "사회과학대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "사회학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "사회과학대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "문화인류학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "언론홍보영상학부",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 105점·토익 900점·텝스 370점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "사회과학대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "음악대학",
+      "category": "예체능",
+      "major": "교회음악과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [],
+        "subjectWeights": {},
+        "tableTrack": "일괄합산(전적대학성적 + 실기시험)",
+        "additionalRequirement": "전적대학 음악 전공자",
+        "militaryQuota": "미선발",
+        "foreignQuota": "미선발",
+        "generalMinCredits": 70,
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "음악대학",
+      "category": "예체능",
+      "major": "성악과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [],
+        "subjectWeights": {},
+        "tableTrack": "일괄합산(전적대학성적 + 실기시험)",
+        "additionalRequirement": "전적대학 전공 일치",
+        "militaryQuota": "미선발",
+        "foreignQuota": "미선발",
+        "generalMinCredits": 70,
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "음악대학",
+      "category": "예체능",
+      "major": "피아노과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [],
+        "subjectWeights": {},
+        "tableTrack": "일괄합산(전적대학성적 + 실기시험)",
+        "additionalRequirement": "전적대학 전공 일치",
+        "militaryQuota": "미선발",
+        "foreignQuota": "미선발",
+        "generalMinCredits": 70,
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "음악대학",
+      "category": "예체능",
+      "major": "관현악과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [],
+        "subjectWeights": {},
+        "tableTrack": "일괄합산(전적대학성적 + 실기시험)",
+        "additionalRequirement": "전적대학 세부전공 일치(2027 결원은 현악 4명)",
+        "militaryQuota": "미선발",
+        "foreignQuota": "미선발",
+        "generalMinCredits": 70,
+        "bachelorAndSpecialUnit": "음악대학 단위",
+        "bachelorMax": 1,
+        "generalDetail": "현악 4명"
+      }
+    },
+    {
+      "college": "음악대학",
+      "category": "예체능",
+      "major": "작곡과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [],
+        "subjectWeights": {},
+        "tableTrack": "일괄합산(전적대학성적 + 실기시험)",
+        "additionalRequirement": "전적대학 전공 일치",
+        "militaryQuota": "미선발",
+        "foreignQuota": "미선발",
+        "generalMinCredits": 70,
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "생활과학대학",
+      "category": "인문",
+      "major": "의류환경학과",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "생활과학대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "생활과학대학",
+      "category": "자연",
+      "major": "식품영양학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "화학",
+          "생물"
+        ],
+        "subjectWeights": {
+          "화학": 50,
+          "생물": 50
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "생활과학대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "생활과학대학",
+      "category": "인문",
+      "major": "실내건축학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "생활과학대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "생활과학대학",
+      "category": "인문",
+      "major": "아동·가족학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "생활과학대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "생활과학대학",
+      "category": "인문",
+      "major": "통합디자인학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "additionalRequirement": "포트폴리오 제출",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "모집단위별 약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "생활과학대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "교육과학대학",
+      "category": "인문",
+      "major": "교육학부",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "미선발",
+        "foreignQuota": "미선발",
+        "generalMinCredits": 63,
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "교육과학대학",
+      "category": "예체능",
+      "major": "체육교육학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "미선발",
+        "foreignQuota": "미선발",
+        "generalMinCredits": 63,
+        "bachelorOffered": false,
+        "generalOffered": false,
+        "notRecruited2027": true
+      }
+    },
+    {
+      "college": "교육과학대학",
+      "category": "예체능",
+      "major": "스포츠응용산업학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "교육과학대학 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "언더우드국제대학",
+      "category": "인문",
+      "major": "언더우드학부(인문·사회)",
+      "general": 10,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "영어논술"
+        ],
+        "subjectWeights": {
+          "영어논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "언더우드국제대학 별도 선발",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "언더우드국제대학 단위",
+        "bachelorMax": 6,
+        "bachelorMaxSharedWith": "언더우드학부(생명과학공학)"
+      }
+    },
+    {
+      "college": "언더우드국제대학",
+      "category": "인문",
+      "major": "언더우드학부(생명과학공학)",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "영어논술"
+        ],
+        "subjectWeights": {
+          "영어논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "언더우드국제대학 별도 선발",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "언더우드국제대학 단위",
+        "bachelorMax": 6,
+        "bachelorMaxSharedWith": "언더우드학부(인문·사회)",
+        "majorAssignment": "생명과학공학전공 자동 배정"
+      }
+    },
+    {
+      "college": "언더우드국제대학",
+      "category": "인문",
+      "major": "융합인문사회과학부(HASS)",
+      "general": 19,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "영어논술"
+        ],
+        "subjectWeights": {
+          "영어논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "언더우드국제대학 별도 선발",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "언더우드국제대학 단위",
+        "bachelorMax": 6,
+        "studyCampus": "국제캠퍼스(전 교육과정)"
+      }
+    },
+    {
+      "college": "언더우드국제대학",
+      "category": "인문",
+      "major": "융합과학공학부(ISE)",
+      "general": 16,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "영어논술"
+        ],
+        "subjectWeights": {
+          "영어논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "언더우드국제대학 별도 선발",
+        "generalMinCredits": 68,
+        "bachelorAndSpecialUnit": "언더우드국제대학 단위",
+        "bachelorMax": 3,
+        "studyCampus": "국제캠퍼스(전 교육과정)"
+      }
+    },
+    {
+      "college": "글로벌인재대학",
+      "category": "인문",
+      "major": "글로벌인재학부",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 91점·토익 800점·텝스 309점 이상 중 하나",
+        "militaryQuota": "미선발",
+        "foreignQuota": "약간명",
+        "generalMinCredits": 63,
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "의과대학",
+      "category": "자연",
+      "major": "의학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "화학",
+          "생물"
+        ],
+        "subjectWeights": {
+          "화학": 50,
+          "생물": 50
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 105점·토익 900점·텝스 370점 이상 중 하나",
+        "additionalRequirement": "교수 또는 학장 추천서",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "미선발",
+        "generalMinCredits": 82,
+        "bachelorOffered": false,
+        "generalOffered": false,
+        "militaryNote": "군위탁은 학사학위 소지자만 지원 가능"
+      }
+    },
+    {
+      "college": "간호대학",
+      "category": "인문",
+      "major": "간호학과",
+      "general": 13,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "subjectWeights": {
+          "사회논술": 100
+        },
+        "tableTrack": "인문계열",
+        "englishRequirement": "토플 iBT 79점·토익 700점·텝스 264점 이상 중 하나",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "약간명",
+        "generalMinCredits": 63,
+        "bachelorAndSpecialUnit": "간호대학 단위",
+        "bachelorMax": 21,
+        "bachelorMaxNote": "간호학과 입학정원의 30%까지(고등교육법 시행령 제29조제2항제3호, 2028학년도 편입학전형까지)"
+      }
+    },
+    {
+      "college": "약학대학",
+      "category": "자연",
+      "major": "약학과",
+      "general": 7,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "writtenSubjects": [
+          "수학",
+          "화학",
+          "생물"
+        ],
+        "subjectWeights": {
+          "수학": 40,
+          "화학": 30,
+          "생물": 30
+        },
+        "tableTrack": "자연계열",
+        "englishRequirement": "토플 iBT 105점·토익 900점·텝스 370점 이상 중 하나",
+        "additionalRequirement": "약학 선수과목 5과목(각 3학점 이상, 총 15학점 이상) 이수",
+        "militaryQuota": "모집단위별 약간명",
+        "foreignQuota": "약간명",
+        "generalMinCredits": 75,
+        "bachelorAndSpecialUnit": "약학대학 단위",
+        "bachelorMax": 1,
+        "studyCampus": "국제캠퍼스(전 교육과정)"
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "인문",
+      "major": "문과대학 단위(학사편입 8명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 8,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "국어국문학과",
+          "중어중문학과",
+          "영어영문학과",
+          "독어독문학과",
+          "불어불문학과",
+          "노어노문학과",
+          "사학과",
+          "철학과",
+          "문헌정보학과",
+          "심리학과"
+        ],
+        "bachelorMaxByUnit": {
+          "국어국문학과": 1,
+          "중어중문학과": 1,
+          "영어영문학과": 2,
+          "독어독문학과": 1,
+          "불어불문학과": 1,
+          "노어노문학과": 1,
+          "사학과": 1,
+          "철학과": 1,
+          "문헌정보학과": 1,
+          "심리학과": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "인문",
+      "major": "상경대학 단위(학사편입 5명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 5,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "경제학부",
+          "응용통계학과"
+        ],
+        "bachelorMaxByUnit": {
+          "경제학부": 7,
+          "응용통계학과": 2
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "인문",
+      "major": "경영대학 단위(학사편입 6명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 6,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "경영학과"
+        ],
+        "bachelorMaxByUnit": {
+          "경영학과": 10
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "자연",
+      "major": "이과대학 단위(학사편입 5명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 5,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "수학과",
+          "물리학과",
+          "화학과",
+          "지구시스템과학과",
+          "천문우주학과",
+          "대기과학과"
+        ],
+        "bachelorMaxByUnit": {
+          "수학과": 1,
+          "물리학과": 1,
+          "화학과": 1,
+          "지구시스템과학과": 1,
+          "천문우주학과": 1,
+          "대기과학과": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "자연",
+      "major": "공과대학 단위(학사편입 15명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 15,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "화공생명공학부",
+          "전기전자공학부",
+          "건축학전공(5년제)",
+          "건축공학전공(4년제)",
+          "도시공학과",
+          "사회환경시스템공학부",
+          "기계공학부",
+          "신소재공학부",
+          "산업공학과"
+        ],
+        "bachelorMaxByUnit": {
+          "화공생명공학부": 3,
+          "전기전자공학부": 7,
+          "건축학전공(5년제)": 1,
+          "건축공학전공(4년제)": 1,
+          "도시공학과": 1,
+          "사회환경시스템공학부": 3,
+          "기계공학부": 4,
+          "신소재공학부": 4,
+          "산업공학과": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "자연",
+      "major": "생명시스템대학 단위(학사편입 3명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "시스템생물학과",
+          "생화학과",
+          "생명공학과"
+        ],
+        "bachelorMaxByUnit": {
+          "시스템생물학과": 1,
+          "생화학과": 1,
+          "생명공학과": 2
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "자연",
+      "major": "인공지능융합대학 단위(학사편입 4명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "컴퓨터과학과",
+          "인공지능학과",
+          "인공지능시스템학과",
+          "지능형반도체전공"
+        ],
+        "bachelorMaxByUnit": {
+          "컴퓨터과학과": 2,
+          "인공지능학과": 1,
+          "인공지능시스템학과": 1,
+          "지능형반도체전공": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "인문",
+      "major": "신과대학 단위(학사편입 1명 이내, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "이내",
+        "majors": [
+          "신학과"
+        ],
+        "bachelorMaxByUnit": {
+          "신학과": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "인문",
+      "major": "사회과학대학 단위(학사편입 6명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 6,
+      "nursingNight": null,
+      "sourcePage": 10,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "정치외교학과",
+          "행정학과",
+          "사회복지학과",
+          "사회학과",
+          "언론홍보영상학부"
+        ],
+        "bachelorMaxByUnit": {
+          "정치외교학과": 3,
+          "행정학과": 3,
+          "사회복지학과": 1,
+          "사회학과": 1,
+          "언론홍보영상학부": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "예체능",
+      "major": "음악대학 단위(학사편입 1명 이내, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "이내",
+        "majors": [
+          "관현악과"
+        ],
+        "bachelorMaxByUnit": {
+          "관현악과": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "인문",
+      "major": "생활과학대학 단위(학사편입 3명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "의류환경학과",
+          "식품영양학과",
+          "실내건축학과",
+          "아동·가족학과",
+          "통합디자인학과"
+        ],
+        "bachelorMaxByUnit": {
+          "의류환경학과": 1,
+          "식품영양학과": 1,
+          "실내건축학과": 1,
+          "아동·가족학과": 1,
+          "통합디자인학과": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "예체능",
+      "major": "교육과학대학 단위(학사편입 1명 이내, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "이내",
+        "majors": [
+          "스포츠응용산업학과"
+        ],
+        "bachelorMaxByUnit": {
+          "스포츠응용산업학과": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "인문",
+      "major": "언더우드국제대학 단위(학사편입 9명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 9,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "언더우드학부(인문·사회)",
+          "언더우드학부(생명과학공학)",
+          "융합인문사회과학부(HASS)",
+          "융합과학공학부(ISE)"
+        ],
+        "bachelorMaxByUnit": {
+          "언더우드학부(인문·사회)": 6,
+          "언더우드학부(생명과학공학)": 6,
+          "융합인문사회과학부(HASS)": 6,
+          "융합과학공학부(ISE)": 3
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "인문",
+      "major": "간호대학 단위(학사편입 2명 내외, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "내외",
+        "majors": [
+          "간호학과"
+        ],
+        "bachelorMaxByUnit": {
+          "간호학과": 21
+        }
+      }
+    },
+    {
+      "college": "학사편입 단과대학별 모집",
+      "category": "자연",
+      "major": "약학대학 단위(학사편입 1명 이내, 모집단위별 최대인원 이내 선발)",
+      "general": 0,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 11,
+      "metadata": {
+        "unitLevel": "단과대학",
+        "bachelorQualifier": "이내",
+        "majors": [
+          "약학과"
+        ],
+        "bachelorMaxByUnit": {
+          "약학과": 1
+        }
+      }
+    }
+  ],
+  "validation": {
+    "expectedProgramRows": 79,
+    "expectedGeneralTotal": 338,
+    "expectedBachelorTotal": 70,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 21,
+    "expectedScheduleRows": 14,
+    "tablesChecked": [
+      "PDF 10·11페이지 전형별 모집단위 및 모집인원 표(렌더링 육안 대조, 일반편입 합계 338, 학사편입 단과대학별 합계 70명 이내, 군위탁·외국인 약간명)",
+      "PDF 7페이지 전형 일정 표(렌더링 육안 대조, 요일 검산)",
+      "PDF 14·15·26·27페이지 모집단위별 추가지원자격 표(렌더링 육안 대조)",
+      "PDF 17·29·30페이지 모집단위별 필기시험 과목 표",
+      "PDF 9페이지 전형료, 38·44페이지 군위탁·외국인 반영비율"
+    ],
+    "notes": [
+      "학사편입은 단과대학별 모집인원(대부분 'N명 내외', 신과·음악·교육과학·약학은 '1명 이내') 안에서 모집단위별 최대인원 이내로 뽑으므로 모집단위 행은 bachelor 0과 metadata.bachelorMax·bachelorAndSpecialUnit으로 두고, 단과대학 단위 행 15개에 단과대학 인원을 넣어 합계 70을 맞췄다(이화여대 계열 단위 방식).",
+      "단과대학 인원은 '내외'라 정확한 인원이 아니며, 미선발 인원은 다른 단과대학에서 학과별 최대인원 이내로 옮겨 뽑을 수 있다. 단과대학 행 metadata.bachelorQualifier에 내외/이내를 남겼다.",
+      "언더우드학부(인문·사회)와 언더우드학부(생명과학공학)의 학사 최대인원 6명은 두 행이 함께 쓰는 값이라 두 행 모두 bachelorMax 6과 bachelorMaxSharedWith를 두었다.",
+      "일반편입 '-'(2027 미선발) 모집단위는 general 0과 metadata.generalOffered=false. 군위탁·외국인은 인원이 '약간명'이라 specialQuotas(숫자) 대신 metadata.militaryQuota·foreignQuota와 special-quota 섹션에 적었다.",
+      "외국인편입학의 한국어능력 30%는 rule.metadata.qualification='한국어능력'과 finalQualificationWeight로 표현했다."
+    ]
+  }
+}

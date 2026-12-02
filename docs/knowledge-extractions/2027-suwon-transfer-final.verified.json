@@ -1,0 +1,1546 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "수원대학교",
+    "campus": "전체",
+    "admissionYear": 2027,
+    "documentType": "최종 모집요강",
+    "title": "2027학년도 수원대학교 편입학 모집요강",
+    "sourceFile": "253972_2026112742_01.pdf",
+    "sourceUrl": null,
+    "sha256": "159c2daa85ecf9aeb62be6322368c194cdb0e12c87683b885b20dd2b737d5022",
+    "fileSizeBytes": 496731,
+    "pageCount": 49,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-11-29T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "final",
+      "admissionsHomepage": "https://ipsi.suwon.ac.kr",
+      "tableExtraction": "PyMuPDF get_text + 13·14·15·16쪽 렌더링 육안 대조, 모집인원 합계 행(일반 449·학사 42·농어촌 16·특성화고 7)과 행 합계 대조, 일정 요일 검산",
+      "supersedes": null,
+      "basicPlanNote": "서비스에 적재된 2027 수원대학교 기본계획·일정·공지가 없어 대체할 문서가 없다.",
+      "noStageSelection": true,
+      "sourceErrata": [
+        "15쪽 서류 우편 주소는 '경기도 화성시 효행구 봉담읍 와우안길 17', 45쪽 찾아오시는 길은 '경기도 화성시 봉담읍 와우안길 17'로 표기가 다르다(우편번호 18323 동일).",
+        "42쪽 공무원위탁·군위탁 모집인원이 '00명(경영학과)'으로 적혀 있어 인원이 공개되지 않았다.",
+        "39쪽 특성화고졸업자 기준학과 표에는 경제·경영·호텔관광·건설환경에너지공학·건축도시부동산·컴퓨터·정보통신학부만 있는데, 모집인원 표의 특성화고 인원은 글로벌비즈니스, 바이오공학 및 마케팅, 환경에너지공학, 건축학, 산업공학, 기계공학, 전기공학에 배정돼 있다."
+      ],
+      "notice": "모집요강에 명시되지 않은 사항은 수원대학교 대학입학전형관리위원회가 정한다."
+    }
+  },
+  "sections": [
+    {
+      "key": "quota",
+      "heading": "모집단위 및 모집인원",
+      "pageStart": 13,
+      "pageEnd": 14,
+      "content": "2027학년도 수원대학교 편입학 모집인원 합계는 일반편입 449명, 정원 외 학사편입 42명, 농어촌학생 16명, 특성화고졸업자 7명이다. 공무원위탁·군위탁 편입은 경영학과만 지원할 수 있고 별도정원이며 요강에 인원이 '00명'으로 적혀 있어 인원은 공개되지 않았다. 모집단위별 일반편입 인원(학사편입이 있으면 함께 표기)은 다음과 같다. 인문사회융합대학: 한국언어문화 7명·학사 1명, 영미언어문화 7명·학사 1명, 일본언어문화 4명·학사 1명, 중국언어문화 4명, 러시아언어문화 2명, 법학 7명·학사 1명, 행정학 6명·학사 1명, 미디어커뮤니케이션 13명·학사 2명, 디지털헤리티지 2명. 경영공학대학: 경제학부 경제금융 10명·학사 1명, 경제학부 국제개발협력 6명, 경영학부 경영 11명·학사 2명, 경영학부 회계 6명·학사 1명, 경영학부 글로벌비즈니스 6명·학사 1명, 호텔관광학부 호텔경영 5명·학사 1명, 호텔관광학부 외식경영 4명, 호텔관광학부 관광경영 4명·학사 1명. 혁신공과대학: 바이오화학산업학부 바이오공학 및 마케팅 4명, 건설환경에너지공학부 건설환경공학 10명·학사 1명, 건설환경에너지공학부 환경에너지공학 10명·학사 1명, 건축도시부동산학부 건축학 10명·학사 1명, 건축도시부동산학부 도시부동산학 7명, 산업 및 기계공학부 산업공학 9명, 산업 및 기계공학부 기계공학 15명·학사 1명, 반도체공학과 12명·학사 1명, 전기전자공학부 전기공학 10명·학사 1명, 전기전자공학부 전자공학 7명·학사 1명, 화학공학·신소재공학부 화학공학 9명·학사 1명, 화학공학·신소재공학부 신소재공학 8명·학사 1명. 지능형SW융합대학: 데이터과학부 22명·학사 1명, 컴퓨터학부 컴퓨터SW 23명·학사 1명, 정보통신학부 정보통신 10명, 정보통신학부 정보보호 9명·학사 1명. 라이프케어사이언스대학: 간호학과 5명·학사 7명, 아동가족복지학과 9명·학사 1명, 의류학과 6명·학사 1명, 식품영양학과 7명·학사 1명, 스포츠과학부 체육학 12명·학사 2명, 스포츠과학부 레저스포츠 7명, 스포츠과학부 운동건강관리 8명. 디자인앤아트대학: 조형예술학부 회화(한국화/서양화) 21명, 디자인학부 커뮤니케이션디자인 9명·학사 2명, 디자인학부 패션디자인 6명·학사 1명, 디자인학부 공예디자인 4명·학사 1명. 음악테크놀로지대학: 아트앤테크놀로지작곡과 7명, 성악과 20명, 피아노과 15명, 관현악과 19명, 국악과 7명. 문화예술융합대학: 아트앤엔터테인먼트학부 영화예술 3명, 아트앤엔터테인먼트학부 연기예술 4명, 아트앤엔터테인먼트학부 디지털콘텐츠 1명. 소방행정, 바이오화학산업학부 융합화학산업, 컴퓨터학부 미디어SW, 글로벌인재대학 자유전공학부는 표에 인원이 없어 2027학년도에는 어떤 전형으로도 뽑지 않는다. 학사편입은 인문사회융합대학, 경영공학대학, 혁신공과대학, 지능형SW융합대학, 라이프케어사이언스대학(간호학과 7명 포함), 스포츠과학부 체육학 2명, 디자인학부(커뮤니케이션디자인 2명, 패션디자인 1명, 공예디자인 1명)에서만 뽑고 조형예술학부·음악테크놀로지대학·문화예술융합대학은 학사편입이 없다. 농어촌학생 편입은 영미언어문화 1명, 미디어커뮤니케이션 2명, 경영학부 경영 1명, 호텔관광학부 호텔경영 2명, 바이오화학산업학부 바이오공학 및 마케팅 1명, 건설환경에너지공학부 건설환경공학 1명, 건설환경에너지공학부 환경에너지공학 1명, 건축도시부동산학부 건축학 1명, 산업 및 기계공학부 기계공학 1명, 데이터과학부 1명, 정보통신학부 정보보호 1명, 아동가족복지학과 1명, 식품영양학과 2명이다. 특성화고졸업자 편입은 경영학부 글로벌비즈니스 1명, 바이오화학산업학부 바이오공학 및 마케팅 1명, 건설환경에너지공학부 환경에너지공학 1명, 건축도시부동산학부 건축학 1명, 산업 및 기계공학부 산업공학 1명, 산업 및 기계공학부 기계공학 1명, 전기전자공학부 전기공학 1명이다. 일반편입 간호학과는 전적대학 동일계열(간호학) 출신자만 지원할 수 있고 학사편입 간호학과는 출신계열과 관계없다. 그 밖의 일반·학사·농어촌·특성화고 편입은 전적대학 계열과 관계없이 지원할 수 있다. 지원은 제1지망 하나만 할 수 있고 본교 내 복수지원(지원서 2매 이상)은 할 수 없다. 수학능력이 현저히 부족하다고 판단되면 모집인원과 관계없이 선발하지 않을 수 있다."
+    },
+    {
+      "key": "schedule-overview",
+      "heading": "전형일정",
+      "pageStart": 15,
+      "pageEnd": 15,
+      "content": "원서접수는 2026년 12월 1일(화) 10:00부터 12월 4일(금) 18:00까지 입학처 홈페이지(ipsi.suwon.ac.kr) 또는 진학어플라이(www.jinhakapply.com)에서 한다. 모든 지원자는 입학원서 출력본과 제출서류를 2027년 1월 8일(금)까지(우편물 도착 기준) 입학처에 직접 방문(대학본부 1층)하거나 등기우편((18323) 경기도 화성시 효행구 봉담읍 와우안길 17 수원대학교 입학처)으로 내야 하며, 기한 안에 내지 않으면 서류미제출로 처리된다. 필기(영어)고사와 실기고사는 2027년 1월 3일(일)이며 지원자 수에 따라 일정이 바뀔 수 있고 세부일정은 추후 공고한다. 고사장과 시간은 고사 일주일 전 입학처 홈페이지에 공지하고 시험시간 30분 전까지 입실해야 한다. 최초합격자 발표는 2027년 2월 5일(금) 17:00 이전, 최초합격자 등록은 2월 5일(금)부터 2월 11일(목) 10:00까지다. 추가합격자 발표 및 등록은 2월 11일(목)부터 2월 18일(목)까지이고 추가합격자 통보마감은 2월 18일(목) 18:00, 최종등록 마감은 2월 19일(금)이다. 등록금 납부고지서는 2월 5일 합격자 발표 이후 입학 홈페이지에서 출력한다. 일정은 사정에 따라 일부 바뀔 수 있다."
+    },
+    {
+      "key": "applicant-notes",
+      "heading": "지원자 유의사항",
+      "pageStart": 9,
+      "pageEnd": 11,
+      "content": "수원대학교 편입학은 전형과 모집단위를 통틀어 1개 전형, 1개 모집단위만 지원할 수 있다. 전적대학 학칙에 따라 징계·제적된 자와 수원대에 학적이 있는 자(휴학·제적자 포함, 졸업생 제외)는 지원할 수 없다. 원서는 접수 후 수정·취소할 수 없고 제출서류와 전형료는 돌려주지 않는다. 원서접수 후 입학원서 출력물을 포함한 서류를 마감 기한까지 등기우편이나 직접 방문으로 내야 하며 지원자격 서류를 내지 않으면 결격 처리될 수 있다. 전적대학 성적에 100점 만점 환산점수가 없으면 본교 규정으로 환산한다. 편입생의 전적대학 학점은 원서접수 때 낸 성적으로 교과목 심사를 거쳐 인정하므로 정규 학기 안에 졸업하기 어려울 수 있고, 간호학과는 졸업까지 2년을 넘어 3년을 다닐 수 있다. 다른 대학에 학적이 있으면 수원대 편입 후 전적 대학을 자퇴해야 한다. 합격자 발표와 충원합격 발표는 입학처 홈페이지로만 하고 충원 최종 차수만 전화로 통보하며, 3회 통화 시도에도 연락이 안 되거나 등록 의사를 밝히지 않으면 충원 대상에서 빠진다. 등록포기와 등록금 환불은 입학처 홈페이지에서 본인 인증 후 신청하고 신청 후에는 취소할 수 없다. 입학처 문의는 031-229-8420~2다."
+    },
+    {
+      "key": "selection",
+      "heading": "전형요소 및 반영비율·선발기준",
+      "pageStart": 16,
+      "pageEnd": 17,
+      "content": "수원대학교 편입학은 단계 없이 한 번에 뽑는다. 일반편입과 학사편입은 인문·자연계열(디지털콘텐츠와 음악테크놀로지대학 포함)이 필기(영어)고사 100%, 예체능계열이 실기고사 100%다. 디지털콘텐츠와 음악테크놀로지대학(아트앤테크놀로지작곡과, 성악과, 피아노과, 관현악과, 국악과)은 예체능이지만 실기고사가 아니라 필기(영어)고사로 뽑는다. 농어촌학생과 특성화고졸업자 편입은 인문·자연계열 필기(영어)고사 100%, 공무원위탁·군위탁 편입은 경영학과 서류심사 100%다. 전적대학 성적, 면접, 공인영어 성적은 반영하지 않는다. 모집단위별 전형 성적 총점순으로 100% 선발하고 미등록 충원을 위해 모집인원의 500%를 예비합격자로 발표한다. 필기고사나 실기고사에 결시하면 불합격이다. 동점자는 인문·자연계열(디지털콘텐츠, 음악테크놀로지대학 포함)이 영어 정답 개수, 2.9점 문항 정답 개수, 2.5점 문항 정답 개수, 전적대학 총 취득학점, 전적대학 최종학기 백분위 성적 순이고, 예체능계열(스포츠과학부 제외)이 실기성적 중 최저점 상위, 실기성적 중 최고점 상위, 전적대학 총 취득학점, 전적대학 최종학기 백분위 성적 순, 스포츠과학부가 실기고사 성적(지그재그런), 전적대학 총 취득학점, 전적대학 백분위성적, 전적대학 최종학기 백분위 성적 순이다."
+    },
+    {
+      "key": "english-exam",
+      "heading": "필기(영어)고사",
+      "pageStart": 24,
+      "pageEnd": 24,
+      "content": "필기(영어)고사는 객관식 4지선다형 40문항을 60분 동안 풀며 문항별 배점은 2.9점, 2.5점, 2.1점이고 오답 감점은 없다. 일반편입·학사편입·농어촌학생·특성화고졸업자 편입 모두 같은 형식이고 고사일은 2027년 1월 3일(일)이다. 고사장과 시간은 고사 일주일 전 입학처 홈페이지에 공지하며 시험시간 30분 전까지 입실해야 한다. 신분증(주민등록증, 운전면허증, 유효한 여권, 사진·생년월일이 있는 학생증 등)과 수험표를 지참해야 한다. 컴퓨터용 사인펜은 학교가 지급하고 답안은 고칠 수 없으므로 수정테이프는 가져오지 않는다. 음악테크놀로지대학도 필기(영어)고사로 실시한다."
+    },
+    {
+      "key": "sports-practical",
+      "heading": "스포츠과학부 실기고사",
+      "pageStart": 25,
+      "pageEnd": 26,
+      "content": "스포츠과학부(체육학, 레저스포츠, 운동건강관리) 실기고사는 기초체력 100점으로 제자리멀리뛰기(2회, 센서기) 50점과 지그재그런(1회, 센서기, 가로 7.8m·세로 10.3m) 50점이다. 학사편입은 체육학만 뽑는다. 고사일은 2027년 1월 3일(일)이며 고사장과 시간은 고사 일주일 전 공지한다. 채점기준은 제자리멀리뛰기 남자 300cm 이상·여자 246cm 이상이 50점, 남자 227cm 이하·여자 173cm 이하가 15점이고, 지그재그런은 남자 11.6초 이하·여자 12.6초 이하가 50점, 남자 14.6초 이상·여자 15.6초 이상이 15점이다. 고사 종료 전 개별 퇴실은 할 수 없다. 문의는 스포츠과학부 사무실(031-220-2537~8)이다."
+    },
+    {
+      "key": "art-design-practical",
+      "heading": "조형예술학부·디자인학부 실기고사",
+      "pageStart": 27,
+      "pageEnd": 35,
+      "content": "조형예술학부 회화(한국화/서양화)는 인체수채화(사진모델링)를 3절 켄트지에, 디자인학부(커뮤니케이션디자인, 패션디자인, 공예디자인)는 기초디자인을 4절 켄트지에 3시간 동안 그리며 각 100점이다. 학사편입은 디자인학부만 뽑는다. 고사일은 2027년 1월 3일(일)이다. 시험용지는 학교가 지급하고 채색도구는 본인이 가져온다. 테이프류, 정착액·스프레이류, 호일류, 전동지우개·전동연필깎이, 에어브러시, 라이터·드라이기, 분무기, 손선풍기, 개인화판, 모양자 등은 쓸 수 없고 직선자와 컴퍼스는 디자인학부만 쓸 수 있다. 도안집, 작품사진, 유인물은 가져갈 수 없다. 문의는 디자인앤아트대학 사무실(031-220-2340)이다."
+    },
+    {
+      "key": "film-acting-practical",
+      "heading": "문화예술융합대학 실기고사",
+      "pageStart": 28,
+      "pageEnd": 29,
+      "content": "영화예술은 전공실기(시나리오 분석) 100점으로 시험 당일 제시된 시나리오의 한 부분을 읽고 캐릭터, 촬영기법, 사운드 활용법 등을 분석해 영화영상 분야 이해도를 평가받는다(4분 이내). 연기예술은 자유연기 100점이며 질의응답을 포함해 총 4분 이내다. 연기에 필요한 도구는 본인이 준비하되 1인용 의자는 고사실에 있고 날카로운 물건·인화성 물질 등 위험한 소품은 쓸 수 없다. 뮤지컬(노래)·무용 반주 MR은 USB나 CD 1번 트랙에 담아 오며 전주는 10초 이내여야 하고, 재생 오류가 나면 무반주로 진행한다. 디지털콘텐츠는 실기가 아니라 필기(영어)고사로 뽑는다. 고사일은 2027년 1월 3일(일)이다. 문의는 아트앤엔터테인먼트학부 사무실(031-220-2486)이다."
+    },
+    {
+      "key": "fee",
+      "heading": "전형료",
+      "pageStart": 18,
+      "pageEnd": 18,
+      "content": "전형료는 인터넷 원서접수 수수료 5,000원을 포함해 필기(영어)고사를 보는 인문·자연계열(디지털콘텐츠, 음악테크놀로지대학 포함)과 농어촌학생·특성화고졸업자 편입이 60,000원, 실기고사를 보는 예체능계열이 80,000원, 서류심사인 공무원위탁·군위탁 편입이 30,000원이다. 원서접수 후에는 지원을 취소할 수 없고 전형료를 돌려주지 않는다. 천재지변, 대학 귀책, 본인 입원 질병 등 불가항력으로 응시하지 못하면 고사 종료 후 10일 안에 반환신청서와 증빙을 내 심의를 받아 일부나 전부를 돌려받을 수 있고, 다른 대학과 일정이 겹치는 등 개인 사정은 반환하지 않는다. 입학전형 수입·지출 잔액은 2027년 4월 30일까지 납부액에 비례해 원서접수 때 입력한 환불계좌로 돌려준다."
+    },
+    {
+      "key": "eligibility-general",
+      "heading": "일반편입 지원자격",
+      "pageStart": 20,
+      "pageEnd": 21,
+      "content": "일반편입 지원자격은 다음 중 하나다. 국내·외 정규 4년제 대학(방송통신대학, 산업대학 포함)에서 2학년(4학기) 이상 수료하고 65학점 이상 취득한 자. 국내·외 전문대학 졸업(예정)자(3년제는 졸업 또는 졸업예정자). 해외 대학 출신자는 국내 4년제에 준하는 정규대학에서 2학년(4학기) 이상 수료(예정)하고 학사학위 최저학점 기준(4년제 1/2, 5년제 2/5, 6년제 1/3, 영국학제 3년제 2/3) 이상을 취득(예정)한 자. 학점은행제 전문학사 학위취득(예정)자 또는 학사학위 과정 70학점 이상 취득자. 전문대학 졸업과 동등 이상 학력을 인정받은 각종학교 졸업(예정)자와 관계 법령상 동등 이상 학력 인정자. 수료는 출신대학 학칙의 2학년(정규 4학기) 이상 수료기준을 뜻하며 최종 학력조회에서 미수료로 확인되면 입학 전후와 관계없이 합격이 취소된다. 간호학과는 모집전공과 같은 전문학사학위 소지자나 4년제 과정 2학년 이상 수료자, 또는 교육부 지정 4년제 전문대학 간호학과에서 2학년(4학기, 계절학기 제외) 이상 수료(예정)하고 65학점 이상 취득(예정)한 자만 지원할 수 있다. 계절학기는 학기 수에 넣지 않고 이수학점만 인정한다. 전적대학 출신계열과 관계없이 지원할 수 있지만 간호학과는 예외다. 전적대학의 수료·졸업요건을 채우지 못하면 지원자격을 갖춘 것으로 보지 않는다."
+    },
+    {
+      "key": "documents-general",
+      "heading": "일반편입 제출서류",
+      "pageStart": 22,
+      "pageEnd": 22,
+      "content": "공통으로 입학원서(인터넷 출력본)와 최종대학 전 학년 성적증명서(전체 평점평균과 백분위 성적 기재)를 낸다. 4년제 대학 출신은 졸업(예정) 또는 2학년(4학기) 이상 수료가 적힌 수료(예정)증명서, 전문대학 출신은 졸업(예정)증명서, 학점은행제·독학사는 국가평생교육진흥원에서 발급한 학위수여(예정)증명서(학사학위 과정 70학점 이상 이수자는 성적증명서로 2학년 수료를 확인)를 낸다. 외국 (전문)대학 출신은 졸업(예정) 또는 수료(예정)증명서, 재학사실증명서(예정증명서를 못 받을 때), 졸업요구학점·이수학기·성적산출기준 증빙, 학력조회동의서(별첨4)를 내고 영어 외 언어 서류는 한글 번역 공증본과 원본을, 아포스티유확인서나 영사확인을 함께 낸다(접수 때는 사본 가능, 최종합격 후 원본). 서류는 3개월 이내 발급분(해외 발급은 3년 이내)이어야 하고, 전적대학에 편입했던 지원자는 그 이전 대학 성적증명서도 낸다."
+    },
+    {
+      "key": "eligibility-bachelor",
+      "heading": "학사편입 지원자격",
+      "pageStart": 30,
+      "pageEnd": 31,
+      "content": "학사편입은 국내·외 정규 4년제 대학(방송통신대학, 산업대학 포함) 학사학위 취득(예정)자, 평생교육법·학점인정법에 따른 학사학위 취득(예정)자, 법령상 학사학위와 동등 이상 자격 인정자가 지원할 수 있다. 학점인정법으로 학점을 딴 경우 학사학위를 취득한 경우만 인정하고 학력인정(예정)증명서로 대신할 수 없다. 학사편입은 간호학과를 포함해 전적대학 출신계열과 관계없이 지원할 수 있다. 모집인원은 42명이다. 반영비율은 인문·자연계열 필기(영어)고사 100%, 예체능계열(스포츠과학부 체육학, 디자인학부) 실기고사 100%이고 선발기준과 동점자 기준은 일반편입과 같다. 제출서류는 입학원서, 전 학년 성적증명서, 졸업(예정)증명서(학점은행제·독학사는 학사학위 수여(예정)증명서)이고 외국대학 출신은 일반편입과 같은 추가서류를 낸다."
+    },
+    {
+      "key": "rural",
+      "heading": "농어촌학생 편입",
+      "pageStart": 36,
+      "pageEnd": 38,
+      "content": "농어촌학생 편입은 국내 정규 4년제 대학에서 2학년(4학기) 이상 수료하고 65학점 이상 취득한 자로서 전적대학에 정원 외 농어촌학생전형으로 신입학한 자(유형 1), 또는 일반편입 지원자격이 있으면서 수원대 신입학 농어촌학생전형 지원자격을 갖춘 자(유형 2)가 지원할 수 있다. 유형 2는 읍·면 또는 도서·벽지 지역 중·고교 6년 과정을 이수하고 재학 기간 동안 부모 모두 농어촌에 거주했거나, 초·중·고 12년 과정을 이수하고 본인이 거주한 경우다. 검정고시 출신과 특수목적고(과학고, 외국어고, 국제고, 예술고, 체육고, 마이스터고) 출신은 제외되고 고교 졸업일까지 농어촌에 거주해야 한다. 모집인원은 16명이며 필기(영어)고사 100%로 뽑는다. 유형 1은 농어촌학생전형 입학확인서(별첨1), 유형 2는 지원자격 확인서(별첨2), 학교생활기록부, 가족관계증명서, 주민등록초본 등을 추가로 낸다."
+    },
+    {
+      "key": "specialized",
+      "heading": "특성화고졸업자 편입",
+      "pageStart": 39,
+      "pageEnd": 41,
+      "content": "특성화고졸업자 편입은 국내 정규 4년제 대학에서 2학년(4학기) 이상 수료하고 65학점 이상 취득한 자로서 전적대학에 정원 외 특성화고졸업자전형으로 신입학한 자(유형 1), 또는 일반편입 지원자격이 있으면서 특성화고를 졸업하고 수원대 모집단위와 같은 계열의 기준학과를 이수했거나 같은 계열 전문교과를 30단위 이상 이수한 자(유형 2)가 지원할 수 있다. 산업수요 맞춤형 마이스터고는 제외된다. 모집인원은 7명이며 필기(영어)고사 100%로 뽑는다. 요강의 기준학과 표에는 경제학부, 경영학부, 호텔관광학부(경영·사무과, 관광경영과, 금융과, 재무·회계과 등 경영 계열 학과), 건설환경에너지공학부와 건축도시부동산학부(건축과, 기계과, 전기과, 토목과 등 공학 계열 학과), 컴퓨터학부와 정보통신학부(정보처리과, 전자과, 컴퓨터응용과 등 공학 계열 학과)가 실려 있다. 유형 1은 특성화고졸업자전형 입학확인서(별첨3), 유형 2는 고등학교 학교생활기록부를 추가로 낸다."
+    },
+    {
+      "key": "commission",
+      "heading": "공무원위탁·군위탁 편입",
+      "pageStart": 42,
+      "pageEnd": 42,
+      "content": "공무원위탁·군위탁 편입은 일반편입이나 학사편입 지원자격이 있는 자로서 교육부장관의 추천을 받아 본교로 명단이 통보된 자가 지원할 수 있다. 모집단위는 경영학과뿐이며 별도정원이고 요강에는 인원이 '00명'으로 적혀 있다. 서류심사 100%로 뽑고 전형료는 30,000원이다. 입학원서, 교육부 추천공문, 재직확인서(복무확인서), 졸업(예정) 또는 2학년 수료(예정) 증명서, 전 학년 성적증명서를 낸다."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "english",
+      "scopeType": "category",
+      "scopeValue": "인문·자연계열 모집단위(인문사회융합대학, 경영공학대학, 혁신공과대학, 지능형SW융합대학, 라이프케어사이언스대학 간호학과·아동가족복지학과·의류학과·식품영양학과)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입",
+        "농어촌학생",
+        "특성화고졸업자"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 60,
+      "questionCount": 40,
+      "examFormat": "영어 객관식 4지선다형 40문항(문항별 배점 2.9·2.5·2.1점, 오답 감점 없음)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        16,
+        23,
+        24,
+        31,
+        38,
+        41
+      ],
+      "notes": "단계 없이 필기(영어)고사 총점순으로 모집인원의 100%를 뽑고 모집인원의 500%를 예비합격자로 발표한다. 전적대학 성적, 면접, 공인영어 성적은 반영하지 않는다. 동점자는 영어 정답 개수, 2.9점 문항 정답 개수, 2.5점 문항 정답 개수, 전적대학 총 취득학점, 전적대학 최종학기 백분위 성적 순. 고사일 2027. 1. 3.(일), 결시하면 불합격. 전형료 60,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "englishTest": {
+          "role": "none"
+        },
+        "tracks": [
+          "인문",
+          "자연"
+        ],
+        "subjectWeights": {
+          "영어": 100
+        }
+      }
+    },
+    {
+      "key": "english-arts",
+      "scopeType": "major",
+      "scopeValue": "음악테크놀로지대학(아트앤테크놀로지작곡과, 성악과, 피아노과, 관현악과, 국악과), 아트앤엔터테인먼트학부 디지털콘텐츠",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 60,
+      "questionCount": 40,
+      "examFormat": "영어 객관식 4지선다형 40문항(문항별 배점 2.9·2.5·2.1점, 오답 감점 없음)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        16,
+        23,
+        24
+      ],
+      "notes": "예체능 모집단위지만 실기고사가 아니라 필기(영어)고사 100%로 뽑는다. 학사편입은 모집하지 않는다. 동점자는 영어 정답 개수, 2.9점 문항 정답 개수, 2.5점 문항 정답 개수, 전적대학 총 취득학점, 전적대학 최종학기 백분위 성적 순. 고사일 2027. 1. 3.(일). 전형료 60,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "englishTest": {
+          "role": "none"
+        },
+        "tracks": [
+          "예체능"
+        ],
+        "subjectWeights": {
+          "영어": 100
+        }
+      }
+    },
+    {
+      "key": "sports-practical",
+      "scopeType": "major",
+      "scopeValue": "스포츠과학부(체육학, 레저스포츠, 운동건강관리)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기 없이 실기고사(기초체력 100점: 제자리멀리뛰기 2회 50점, 지그재그런 1회 50점) 100%로 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 100,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        16,
+        25,
+        26,
+        33
+      ],
+      "notes": "학사편입은 체육학만 뽑는다. 동점자는 실기고사 성적(지그재그런), 전적대학 총 취득학점, 전적대학 백분위성적, 전적대학 최종학기 백분위 성적 순. 고사일 2027. 1. 3.(일). 전형료 80,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "englishTest": {
+          "role": "none"
+        },
+        "tracks": [
+          "예체능"
+        ]
+      }
+    },
+    {
+      "key": "painting-practical",
+      "scopeType": "major",
+      "scopeValue": "조형예술학부 회화(한국화/서양화)",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기 없이 실기고사(인체수채화(사진모델링), 3절 켄트지, 3시간, 100점) 100%로 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 100,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        16,
+        27
+      ],
+      "notes": "학사편입은 모집하지 않는다. 동점자는 실기성적 중 최저점 상위, 실기성적 중 최고점 상위, 전적대학 총 취득학점, 전적대학 최종학기 백분위 성적 순. 고사일 2027. 1. 3.(일). 전형료 80,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "englishTest": {
+          "role": "none"
+        },
+        "tracks": [
+          "예체능"
+        ]
+      }
+    },
+    {
+      "key": "design-practical",
+      "scopeType": "major",
+      "scopeValue": "디자인학부(커뮤니케이션디자인, 패션디자인, 공예디자인)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기 없이 실기고사(기초디자인, 4절 켄트지, 3시간, 100점) 100%로 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 100,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        16,
+        27,
+        35
+      ],
+      "notes": "직선자와 컴퍼스를 쓸 수 있다. 동점자는 실기성적 중 최저점 상위, 실기성적 중 최고점 상위, 전적대학 총 취득학점, 전적대학 최종학기 백분위 성적 순. 고사일 2027. 1. 3.(일). 전형료 80,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "englishTest": {
+          "role": "none"
+        },
+        "tracks": [
+          "예체능"
+        ]
+      }
+    },
+    {
+      "key": "film-practical",
+      "scopeType": "major",
+      "scopeValue": "아트앤엔터테인먼트학부 영화예술",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기 없이 전공실기(시나리오 분석, 4분 이내, 100점) 100%로 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 100,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        16,
+        28
+      ],
+      "notes": "시험 당일 제시된 시나리오 일부를 읽고 캐릭터, 촬영기법, 사운드 활용법 등을 분석한다. 동점자는 실기성적 중 최저점 상위, 실기성적 중 최고점 상위, 전적대학 총 취득학점, 전적대학 최종학기 백분위 성적 순. 고사일 2027. 1. 3.(일). 전형료 80,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "englishTest": {
+          "role": "none"
+        },
+        "tracks": [
+          "예체능"
+        ]
+      }
+    },
+    {
+      "key": "acting-practical",
+      "scopeType": "major",
+      "scopeValue": "아트앤엔터테인먼트학부 연기예술",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기 없이 실기고사(자유연기, 질의응답 포함 4분 이내, 100점) 100%로 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 100,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        16,
+        29
+      ],
+      "notes": "뮤지컬·무용 반주 MR은 본인이 USB·CD로 준비한다. 동점자는 실기성적 중 최저점 상위, 실기성적 중 최고점 상위, 전적대학 총 취득학점, 전적대학 최종학기 백분위 성적 순. 고사일 2027. 1. 3.(일). 전형료 80,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "englishTest": {
+          "role": "none"
+        },
+        "tracks": [
+          "예체능"
+        ]
+      }
+    },
+    {
+      "key": "commission",
+      "scopeType": "major",
+      "scopeValue": "경영학과(경영학부 경영)",
+      "transferTypes": [
+        "공무원위탁",
+        "군위탁"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필기·실기 없이 서류심사 100%로 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 100,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        16,
+        42
+      ],
+      "notes": "교육부장관 추천을 받아 명단이 통보된 자만 지원할 수 있다. 별도정원이며 요강에 인원은 '00명'으로 적혀 있다. 전형료 30,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "englishTest": {
+          "role": "none"
+        },
+        "tracks": [
+          "인문"
+        ]
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application",
+      "audience": "전체 지원자",
+      "label": "원서접수",
+      "startsAt": "2026-12-01T10:00:00+09:00",
+      "endsAt": "2026-12-04T18:00:00+09:00",
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-04",
+      "displayText": "2026. 12. 1.(화) 10:00 ~ 12. 4.(금) 18:00",
+      "details": "입학처 홈페이지(ipsi.suwon.ac.kr) 또는 진학어플라이(www.jinhakapply.com) 인터넷 접수. 1개 전형·1개 모집단위만 지원.",
+      "sourcePage": 15,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "documents",
+      "audience": "전체 지원자",
+      "label": "서류제출 마감",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-08",
+      "endsOn": null,
+      "displayText": "2027. 1. 8.(금)까지(우편물 도착 기준)",
+      "details": "입학원서 출력물과 제출서류를 입학처 직접 방문(대학본부 1층) 또는 등기우편으로 제출. 미제출 시 서류미제출 처리.",
+      "sourcePage": 15,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "written-exam",
+      "audience": "인문·자연계열, 디지털콘텐츠, 음악테크놀로지대학, 농어촌학생, 특성화고졸업자",
+      "label": "필기(영어)고사",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-03",
+      "endsOn": null,
+      "displayText": "2027. 1. 3.(일)",
+      "details": "객관식 4지선다형 40문항, 60분. 고사장·시간은 고사 일주일 전 입학처 홈페이지 공지, 30분 전 입실. 지원자 수에 따라 일정이 바뀔 수 있음.",
+      "sourcePage": 24,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "practical-exam",
+      "audience": "예체능계열(스포츠과학부, 조형예술학부, 디자인학부, 영화예술, 연기예술)",
+      "label": "실기고사",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-03",
+      "endsOn": null,
+      "displayText": "2027. 1. 3.(일)",
+      "details": "세부일정 추후 공고. 고사장·시간은 고사 일주일 전 입학처 홈페이지 공지, 30분 전 입실.",
+      "sourcePage": 15,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "result",
+      "audience": "전체 지원자",
+      "label": "최초합격자 발표",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-02-05",
+      "endsOn": null,
+      "displayText": "2027. 2. 5.(금) 17:00 이전",
+      "details": "입학처 홈페이지 발표. 등록금 납부고지서는 발표 이후 입학 홈페이지에서 출력.",
+      "sourcePage": 15,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "registration",
+      "audience": "최초합격자",
+      "label": "최초합격자 등록",
+      "startsAt": null,
+      "endsAt": "2027-02-11T10:00:00+09:00",
+      "startsOn": "2027-02-05",
+      "endsOn": "2027-02-11",
+      "displayText": "2027. 2. 5.(금) ~ 2. 11.(목) 10:00",
+      "details": "기간 안에 등록하지 않으면 불합격 처리.",
+      "sourcePage": 15,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional",
+      "audience": "추가합격자",
+      "label": "추가합격자 발표 및 등록",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-02-11",
+      "endsOn": "2027-02-18",
+      "displayText": "2027. 2. 11.(목) ~ 2. 18.(목)",
+      "details": "모집단위별 예비순위에 따라 입학처 홈페이지 발표, 최종 차수만 전화 통보.",
+      "sourcePage": 15,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-deadline",
+      "audience": "추가합격자",
+      "label": "추가합격자 통보마감",
+      "startsAt": null,
+      "endsAt": "2027-02-18T18:00:00+09:00",
+      "startsOn": "2027-02-18",
+      "endsOn": null,
+      "displayText": "2027. 2. 18.(목) 18:00",
+      "details": "3회 통화 시도에도 연락이 안 되거나 등록 의사를 밝히지 않으면 충원 대상에서 제외.",
+      "sourcePage": 15,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "final-registration",
+      "audience": "추가합격자",
+      "label": "최종등록 마감",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-02-19",
+      "endsOn": null,
+      "displayText": "2027. 2. 19.(금)",
+      "details": "",
+      "sourcePage": 15,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "한국언어문화",
+      "general": 7,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english"
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "영미언어문화",
+      "general": 7,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "일본언어문화",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english"
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "중국언어문화",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english"
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "러시아언어문화",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english"
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "법학",
+      "general": 7,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english"
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "행정학",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english"
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "미디어커뮤니케이션",
+      "general": 13,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "specialQuotas": {
+          "농어촌학생": 2
+        }
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "디지털헤리티지",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english"
+      }
+    },
+    {
+      "college": "인문사회융합대학",
+      "category": "인문",
+      "major": "소방행정",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "none",
+        "recruiting": false,
+        "note": "2027학년도 모집인원 표에 인원이 없다(모든 전형 모집 없음)."
+      }
+    },
+    {
+      "college": "경영공학대학",
+      "category": "인문",
+      "major": "경제학부 경제금융",
+      "general": 10,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "경제학부"
+      }
+    },
+    {
+      "college": "경영공학대학",
+      "category": "인문",
+      "major": "경제학부 국제개발협력",
+      "general": 6,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "경제학부"
+      }
+    },
+    {
+      "college": "경영공학대학",
+      "category": "인문",
+      "major": "경영학부 경영",
+      "general": 11,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "경영학부",
+        "specialQuotas": {
+          "농어촌학생": 1
+        },
+        "commission": "공무원위탁·군위탁 편입은 경영학과만 지원 가능(별도정원, 요강에 인원 '00명'으로 미기재)"
+      }
+    },
+    {
+      "college": "경영공학대학",
+      "category": "인문",
+      "major": "경영학부 회계",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "경영학부"
+      }
+    },
+    {
+      "college": "경영공학대학",
+      "category": "인문",
+      "major": "경영학부 글로벌비즈니스",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "경영학부",
+        "specialQuotas": {
+          "특성화고졸업자": 1
+        }
+      }
+    },
+    {
+      "college": "경영공학대학",
+      "category": "인문",
+      "major": "호텔관광학부 호텔경영",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "호텔관광학부",
+        "specialQuotas": {
+          "농어촌학생": 2
+        }
+      }
+    },
+    {
+      "college": "경영공학대학",
+      "category": "인문",
+      "major": "호텔관광학부 외식경영",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "호텔관광학부"
+      }
+    },
+    {
+      "college": "경영공학대학",
+      "category": "인문",
+      "major": "호텔관광학부 관광경영",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "호텔관광학부"
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "바이오화학산업학부 바이오공학 및 마케팅",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "바이오화학산업학부",
+        "specialQuotas": {
+          "농어촌학생": 1,
+          "특성화고졸업자": 1
+        }
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "바이오화학산업학부 융합화학산업",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "none",
+        "recruiting": false,
+        "note": "2027학년도 모집인원 표에 인원이 없다(모든 전형 모집 없음).",
+        "recruitmentUnit": "전공",
+        "department": "바이오화학산업학부"
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "건설환경에너지공학부 건설환경공학",
+      "general": 10,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "건설환경에너지공학부",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "건설환경에너지공학부 환경에너지공학",
+      "general": 10,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "건설환경에너지공학부",
+        "specialQuotas": {
+          "농어촌학생": 1,
+          "특성화고졸업자": 1
+        }
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "건축도시부동산학부 건축학",
+      "general": 10,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "건축도시부동산학부",
+        "specialQuotas": {
+          "농어촌학생": 1,
+          "특성화고졸업자": 1
+        }
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "건축도시부동산학부 도시부동산학",
+      "general": 7,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "건축도시부동산학부"
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "산업 및 기계공학부 산업공학",
+      "general": 9,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "specialQuotas": {
+          "특성화고졸업자": 1
+        }
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "산업 및 기계공학부 기계공학",
+      "general": 15,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "specialQuotas": {
+          "농어촌학생": 1,
+          "특성화고졸업자": 1
+        }
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "반도체공학과",
+      "general": 12,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english"
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "전기전자공학부 전기공학",
+      "general": 10,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "전기전자공학부",
+        "specialQuotas": {
+          "특성화고졸업자": 1
+        }
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "전기전자공학부 전자공학",
+      "general": 7,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "전기전자공학부"
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "화학공학·신소재공학부 화학공학",
+      "general": 9,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "화학공학·신소재공학부"
+      }
+    },
+    {
+      "college": "혁신공과대학",
+      "category": "자연",
+      "major": "화학공학·신소재공학부 신소재공학",
+      "general": 8,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 13,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "화학공학·신소재공학부"
+      }
+    },
+    {
+      "college": "지능형SW융합대학",
+      "category": "자연",
+      "major": "데이터과학부",
+      "general": 22,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "지능형SW융합대학",
+      "category": "자연",
+      "major": "컴퓨터학부 컴퓨터SW",
+      "general": 23,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "컴퓨터학부"
+      }
+    },
+    {
+      "college": "지능형SW융합대학",
+      "category": "자연",
+      "major": "컴퓨터학부 미디어SW",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "none",
+        "recruiting": false,
+        "note": "2027학년도 모집인원 표에 인원이 없다(모든 전형 모집 없음).",
+        "recruitmentUnit": "전공",
+        "department": "컴퓨터학부"
+      }
+    },
+    {
+      "college": "지능형SW융합대학",
+      "category": "자연",
+      "major": "정보통신학부 정보통신",
+      "general": 10,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "정보통신학부"
+      }
+    },
+    {
+      "college": "지능형SW융합대학",
+      "category": "자연",
+      "major": "정보통신학부 정보보호",
+      "general": 9,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "정보통신학부",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "라이프케어사이언스대학",
+      "category": "자연",
+      "major": "간호학과",
+      "general": 5,
+      "bachelor": 7,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "sameFieldOnly": "일반편입은 전적대학 간호학 동일계열 출신자만 지원 가능(학사편입은 출신계열 무관)"
+      }
+    },
+    {
+      "college": "라이프케어사이언스대학",
+      "category": "자연",
+      "major": "아동가족복지학과",
+      "general": 9,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "라이프케어사이언스대학",
+      "category": "자연",
+      "major": "의류학과",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english"
+      }
+    },
+    {
+      "college": "라이프케어사이언스대학",
+      "category": "자연",
+      "major": "식품영양학과",
+      "general": 7,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "specialQuotas": {
+          "농어촌학생": 2
+        }
+      }
+    },
+    {
+      "college": "라이프케어사이언스대학",
+      "category": "예체능",
+      "major": "스포츠과학부 체육학",
+      "general": 12,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "sports",
+        "recruitmentUnit": "전공",
+        "department": "스포츠과학부"
+      }
+    },
+    {
+      "college": "라이프케어사이언스대학",
+      "category": "예체능",
+      "major": "스포츠과학부 레저스포츠",
+      "general": 7,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "sports",
+        "recruitmentUnit": "전공",
+        "department": "스포츠과학부"
+      }
+    },
+    {
+      "college": "라이프케어사이언스대학",
+      "category": "예체능",
+      "major": "스포츠과학부 운동건강관리",
+      "general": 8,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "sports",
+        "recruitmentUnit": "전공",
+        "department": "스포츠과학부"
+      }
+    },
+    {
+      "college": "디자인앤아트대학",
+      "category": "예체능",
+      "major": "조형예술학부 회화(한국화/서양화)",
+      "general": 21,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "painting",
+        "recruitmentUnit": "전공",
+        "department": "조형예술학부"
+      }
+    },
+    {
+      "college": "디자인앤아트대학",
+      "category": "예체능",
+      "major": "디자인학부 커뮤니케이션디자인",
+      "general": 9,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "design",
+        "recruitmentUnit": "전공",
+        "department": "디자인학부"
+      }
+    },
+    {
+      "college": "디자인앤아트대학",
+      "category": "예체능",
+      "major": "디자인학부 패션디자인",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "design",
+        "recruitmentUnit": "전공",
+        "department": "디자인학부"
+      }
+    },
+    {
+      "college": "디자인앤아트대학",
+      "category": "예체능",
+      "major": "디자인학부 공예디자인",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "design",
+        "recruitmentUnit": "전공",
+        "department": "디자인학부"
+      }
+    },
+    {
+      "college": "음악테크놀로지대학",
+      "category": "예체능",
+      "major": "아트앤테크놀로지작곡과",
+      "general": 7,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "examNote": "예체능 모집단위지만 실기고사가 아니라 필기(영어)고사로 선발"
+      }
+    },
+    {
+      "college": "음악테크놀로지대학",
+      "category": "예체능",
+      "major": "성악과",
+      "general": 20,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "examNote": "예체능 모집단위지만 실기고사가 아니라 필기(영어)고사로 선발"
+      }
+    },
+    {
+      "college": "음악테크놀로지대학",
+      "category": "예체능",
+      "major": "피아노과",
+      "general": 15,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "examNote": "예체능 모집단위지만 실기고사가 아니라 필기(영어)고사로 선발"
+      }
+    },
+    {
+      "college": "음악테크놀로지대학",
+      "category": "예체능",
+      "major": "관현악과",
+      "general": 19,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "examNote": "예체능 모집단위지만 실기고사가 아니라 필기(영어)고사로 선발"
+      }
+    },
+    {
+      "college": "음악테크놀로지대학",
+      "category": "예체능",
+      "major": "국악과",
+      "general": 7,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "examNote": "예체능 모집단위지만 실기고사가 아니라 필기(영어)고사로 선발"
+      }
+    },
+    {
+      "college": "문화예술융합대학",
+      "category": "예체능",
+      "major": "아트앤엔터테인먼트학부 영화예술",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "film",
+        "recruitmentUnit": "전공",
+        "department": "아트앤엔터테인먼트학부"
+      }
+    },
+    {
+      "college": "문화예술융합대학",
+      "category": "예체능",
+      "major": "아트앤엔터테인먼트학부 연기예술",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "acting",
+        "recruitmentUnit": "전공",
+        "department": "아트앤엔터테인먼트학부"
+      }
+    },
+    {
+      "college": "문화예술융합대학",
+      "category": "예체능",
+      "major": "아트앤엔터테인먼트학부 디지털콘텐츠",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "selectionType": "english",
+        "recruitmentUnit": "전공",
+        "department": "아트앤엔터테인먼트학부",
+        "examNote": "예체능 모집단위지만 실기고사가 아니라 필기(영어)고사로 선발"
+      }
+    },
+    {
+      "college": "글로벌인재대학",
+      "category": "인문",
+      "major": "자유전공학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 14,
+      "metadata": {
+        "writtenSubjects": [],
+        "selectionType": "none",
+        "recruiting": false,
+        "note": "2027학년도 모집인원 표에 인원이 없다(모든 전형 모집 없음)."
+      }
+    }
+  ],
+  "validation": {
+    "expectedProgramRows": 56,
+    "expectedGeneralTotal": 449,
+    "expectedBachelorTotal": 42,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 8,
+    "expectedScheduleRows": 9,
+    "tablesChecked": [
+      "PDF 13·14페이지 모집단위 및 모집인원 표(렌더링 육안 대조, 합계 행 일반 449·학사 42·농어촌 16·특성화고 7)",
+      "PDF 15페이지 전형일정 표(요일 검산)",
+      "PDF 16페이지 전형요소 및 반영비율, 17페이지 동점자 처리기준, 18페이지 전형료, 24페이지 필기(영어)고사 형식",
+      "PDF 25~29·33·35페이지 실기고사 과제(일반편입 스포츠과학부 3전공·회화·디자인학부·영화·연기, 학사편입 체육학·디자인학부)"
+    ],
+    "notes": [
+      "PDF 텍스트 레이어 49/49페이지, 페이지 번호는 PDF 물리 페이지 기준(인쇄 쪽번호 없음)",
+      "표에서 인원이 비어 있는 소방행정, 융합화학산업, 미디어SW, 자유전공학부는 0/0 행으로 두고 metadata.recruiting=false",
+      "학부 아래 전공별로 뽑는 행은 모집단위를 '학부 전공'으로 적었다(예: 경영학부 경영)"
+    ]
+  }
+}

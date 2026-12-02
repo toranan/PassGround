@@ -1,0 +1,1680 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "가톨릭대학교",
+    "campus": "전체",
+    "admissionYear": 2027,
+    "documentType": "최종 모집요강",
+    "title": "2027학년도 가톨릭대학교 편입학 모집요강",
+    "sourceFile": "254126_2026120144_01.pdf",
+    "sourceUrl": null,
+    "sha256": "39d94e40c7fccc6fc309d9bdbb80a11670a66485680c0ee9c3497cd54baf4a82",
+    "fileSizeBytes": 718794,
+    "pageCount": 36,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-12-01T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "final",
+      "publishedOn": "2026-12-01",
+      "publisher": "가톨릭대학교 입학처",
+      "admissionsHomepage": "https://ipsi.catholic.ac.kr",
+      "pageNumbering": "PDF 물리 페이지 = 인쇄 쪽번호 + 2 (sourcePage·pageStart는 물리 페이지)",
+      "tableExtraction": "PyMuPDF get_text(일부 페이지에서 'invalid key in dict' 경고가 났지만 36쪽 모두 텍스트 추출됨) + 4·5·6·8쪽 렌더링 육안 대조, 계 행(일반 39·학사 33·농어촌 9·특성화고 1·재직자 6)과 행 합계 대조, 일정 요일 검산",
+      "sourceLocalPath": "/Users/anseung-won/Desktop/편입학pdf모음/2027모집요강모음/2027학년도_가톨릭대학교_편입학모집요강.pdf",
+      "campusModel": "문서 campus는 '전체'이고 모집단위 행 metadata.campus에 교정(성심·성의·성신)을 넣었다. 요강은 '교정'이라 부르지만 지식 문장은 'OO캠퍼스'로 나온다.",
+      "generalQuotaModel": "인문사회계열(17개 학과)·자연공학계열(13개 학과)은 '계열 통합 모집' 행에 계열 인원(일반 8·7, 학사 15·14)을 넣고, 학과 행은 general·bachelor 0과 metadata.generalUnit/generalMax(일반편입학 모집단위별 최대 선발인원, 계열 인원과 같은 8·7)·bachelorAndSpecialUnit으로 두었다. 합계 일반 39·학사 33.",
+      "categoryNote": "요강은 계열을 따로 적지 않은 모집단위가 있어 신학과·특수교육과는 인문, 인공지능·데이터사이언스·바이오메디컬소프트웨어·약학·간호학과는 자연으로 분류했다(간호학과 필답은 영어만).",
+      "sourceErrata": [
+        "5·6쪽(인쇄 3·4쪽) 일반편입학 표의 '모집단위별 최대 선발인원'은 인문사회계열 8명, 자연공학계열 7명으로 계열 모집인원과 같아 학과별 상한 역할을 하지 않는다.",
+        "13쪽(인쇄 11쪽) 학사편입학은 '각 모집단위별 최대 선발인원 범위 내에서' 뽑는다고 했지만 학사편입학 학과별 최대 선발인원 표가 없다.",
+        "3쪽 필답고사 표는 신학과를 '별도 실시'로만 적었고, 신학과 영어 필답의 문항 수는 나오지 않는다(시간은 8쪽 10:00~11:00).",
+        "재직자 전형(글로벌경영학부)의 영어 필답 문항 수는 3쪽 필답고사 표에 따로 적혀 있지 않다."
+      ],
+      "notice": "2026학년도 학제 개편 및 2027학년도 학생 정원 조정계획에 따라 모집단위의 통합·분리·명칭 변경이 있을 수 있고, 요강에 없는 사항은 본교 입학전형위원회가 정한다."
+    }
+  },
+  "sections": [
+    {
+      "key": "quota",
+      "heading": "모집단위 및 모집인원",
+      "pageStart": 5,
+      "pageEnd": 6,
+      "content": "2027학년도 가톨릭대학교 편입학 모집인원은 일반편입학 39명, 학사편입학 33명, 농어촌학생전형 9명, 특성화고교졸업자전형 1명, 특성화고등을졸업한재직자전형 6명이다. 교정별로 성신교정(서울 종로구) 신학과, 성의교정(서울 서초구) 간호학과, 나머지는 성심교정(경기도 부천시)이다. 일반편입학은 성신 신학과 2명, 성심 인문사회계열 8명, 특수교육과 1명, 자연공학계열 7명, 인공지능학과 8명, 데이터사이언스학과 1명, 바이오메디컬소프트웨어학과 4명, 약학과 4명, 성의 간호학과 4명이다. 인문사회계열은 국어국문학과, 철학과, 국사학과, 영어영문학부, 중국언어문화학과, 일어일본문화학과, 프랑스어문화학과, 사회복지학과, 심리학과, 사회학과, 국제학부, 법학과, 경제학과, 행정학과, 아동학과, 경영학과, 회계학과 17개 학과를, 자연공학계열은 화학과, 수학과, 물리학과, 공간디자인·소비자학과, 의류학과, 식품영양학과, 에너지환경공학과, 컴퓨터정보공학부, 미디어기술콘텐츠학과, 정보통신전자공학부, 생명공학과, 바이오메디컬화학공학과, 의생명과학과 13개 학과를 하나로 묶어 계열 모집인원 안에서 계열 지원자 전체를 성적순으로 뽑는다. 단, 한 모집단위에서 뽑을 수 있는 인원은 '모집단위별 최대 선발인원'을 넘을 수 없는데, 일반편입학 표의 최대 선발인원은 인문사회계열 8명, 자연공학계열 7명으로 계열 모집인원과 같다. 따라서 학과별 인원은 정해져 있지 않고 한 학과에서 계열 인원 전부가 나올 수도 있다. 2026학년도 학제 개편 및 2027학년도 학생 정원 조정에 따라 모집단위의 통합·분리·명칭 변경이 있을 수 있다."
+    },
+    {
+      "key": "bachelor-quota",
+      "heading": "학사편입학 모집인원",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "2027학년도 가톨릭대학교 학사편입학 모집인원은 33명으로 성심교정 인문사회계열 15명, 자연공학계열 14명, 성의교정 간호학과 4명이다. 인문사회계열·자연공학계열 학사편입학도 계열 단위로 통합 모집하며 요강은 각 모집단위별 최대 선발인원 범위 안에서 성적순으로 뽑는다고 적었지만, 학사편입학 학과별 최대 선발인원 표는 따로 싣지 않았다. 신학과, 특수교육과, 인공지능학과, 데이터사이언스학과, 바이오메디컬소프트웨어학과, 약학과는 학사편입학을 뽑지 않는다. 본교 재학생·휴학생·제적생(자퇴 포함)도 학사편입학에는 지원할 수 있다."
+    },
+    {
+      "key": "special-quota",
+      "heading": "농어촌학생·특성화고교졸업자·재직자 모집인원",
+      "pageStart": 16,
+      "pageEnd": 23,
+      "content": "농어촌학생전형 편입학은 9명으로 사회학과 1명, 국제학부 1명, 법학과 1명, 경영학과 1명, 컴퓨터정보공학부 1명, 생명공학과 2명, 바이오메디컬화학공학과 1명, 의생명과학과 1명이다(인문사회계열 학과는 영어, 자연공학계열 학과는 영어·수학 필답). 특성화고교졸업자전형 편입학은 자연공학계열 의류학과 1명이다. 특성화고등을졸업한재직자전형 편입학은 경영대학 글로벌경영학부 국제경영학과 2명, 세무회계금융학과 4명이다. 특별전형은 계열 통합 모집이 아니라 표에 적힌 학과별 인원으로 뽑는다."
+    },
+    {
+      "key": "schedule-overview",
+      "heading": "전형일정",
+      "pageStart": 4,
+      "pageEnd": 4,
+      "content": "원서접수는 2026. 12. 8.(화) 10:00 ~ 12. 10.(목) 18:00 입학 홈페이지(ipsi.catholic.ac.kr)·유웨이어플라이에서 받고, 마감 시각 정각에 접속이 차단된다. 필답고사는 2027. 1. 10.(일) 10:00 ~ 11:30이며 간호학과·신학과를 제외한 전 모집단위는 성심교정(경기도 부천시), 간호학과는 성의교정(서울 서초구) 지정고사장에서 본다(입실 08:30 ~ 09:30, 고사장은 고사 3일 전 홈페이지 공지). 신학과는 2027. 1. 12.(화) 성신교정 진리관에서 10:00 ~ 11:00 필답고사, 11:10부터 면접고사를 본다. 1단계 합격자 발표는 2027. 1. 15.(금) 14:00(일반·학사편입학만, 간호학과·신학과 제외). 서류는 2027. 1. 15.(금) ~ 1. 19.(화) 국내 우편 소인까지 등기우편으로 낸다(일반·학사편입학은 1단계 합격자만, 특별전형과 간호학과는 전원, 국외 발송은 1. 22.(금) 도착분까지, 방문제출 불가). 약학과·특수교육과 1단계 합격자는 학업 및 진로 계획서를 1. 15.(금) 16:00 ~ 1. 20.(수) 16:00 원서접수 사이트에 입력한다. 신학과 서류는 2027. 1. 8.(금) 17:00까지 방문 제출하거나 1. 8.(금) 도착 등기우편으로 낸다. 1단계 불합격자 전형료 환불은 2027. 1. 29.(금) 18:00까지, 합격자 발표는 2027. 2. 5.(금) 16:00(신학과는 개별 확인), 등록금 납부 2. 10.(수) ~ 2. 12.(금) 16:00, 추가합격자 발표 및 등록 2. 15.(월) ~ 2. 18.(목) 18:00, 추가합격자 등록마감 2. 19.(금) 16:00이다. 졸업·수료 예정자로 합격한 사람은 2027. 2. 23.(화) 17:00까지 졸업·수료증명서를 추가로 내야 한다."
+    },
+    {
+      "key": "eligibility-general",
+      "heading": "일반편입학 지원자격(약학과·간호학과·신학과 제외)",
+      "pageStart": 7,
+      "pageEnd": 7,
+      "content": "전적대학 학과(전공) 계열과 관계없이 지원할 수 있다. 국내 4년제 대학(한국방송통신대·산업대·사이버대 포함)에서 2학년 또는 4학기(계절학기 제외) 이상 수료(예정)하고 65학점 이상 취득(예정)한 사람, 국내 전문대학 졸업(예정)자, 학점은행제·독학사 등으로 학사학위 또는 전문학사학위를 취득(예정)한 사람, 국외 4년제 대학에서 2학년(4학기) 이상 수료(예정)하고 학사학위 최저 학점의 1/2(영국 3년제는 2/3) 이상이면서 65학점 이상 취득한 사람, 국외 전문대학 졸업(예정)자, 법령상 동등 이상 학력 인정자가 지원할 수 있다. 계절학기는 학기 수에 넣지 않고 이수학점만 인정하며, 수료(예정) 지원자는 본교 지원자격과 전적대학 수료요건을 모두 채워야 한다."
+    },
+    {
+      "key": "pharmacy",
+      "heading": "일반편입학 약학과",
+      "pageStart": 7,
+      "pageEnd": 11,
+      "content": "약학과는 일반편입학 4명만 뽑고 학사편입학은 없다. 일반편입학 공통 지원자격에 더해 선수과목으로 화학·생물학 계열 과목을 각 3학점씩 총 6학점 이상 이수해야 한다(과목명에 화학, chemistry, 생물, 생명, biology, physiology가 있는 경우만 인정, 학점은행제·평생교육법 학점도 인정). 필답고사는 영어 30문항·수학 30문항 60문항, 90분이다. 1단계는 필답 100%(영어 50%·수학 50%)로 모집인원의 7배수(700%, 동점자 전원)를 뽑고, 2단계는 1단계 성적 60%와 서류평가 40%로 뽑는다. 서류평가는 전공적합성·학업역량·발전가능성을 다수·독립 평가로 종합평가한다. 1단계 합격자는 서류를 등기우편으로 내고 학업 및 진로 계획서(입학 후 학업 계획·졸업 후 진로 계획, 각 1,000자 이내)를 1. 15.(금) 16:00 ~ 1. 20.(수) 16:00 온라인으로 입력해야 하며 미입력자는 불합격이다. 전과를 허용하지 않는 약학과는 원서접수일 기준 본교 재학생·휴학생·제적생도 지원할 수 있다. 전형료 150,000원(1단계 불합격 시 30,000원 환불). 2023년 약학교육 평가인증 5년 인증."
+    },
+    {
+      "key": "special-education",
+      "heading": "일반편입학 특수교육과",
+      "pageStart": 6,
+      "pageEnd": 11,
+      "content": "특수교육과는 일반편입학 1명만 뽑는다. 필답고사는 영어 40문항, 90분이다. 1단계는 필답 100%(영어)로 모집인원의 7배수(700%, 동점자 전원)를 뽑고, 2단계는 1단계 성적 60%와 서류평가 40%로 뽑는다. 서류평가는 전공적합성·학업역량·발전가능성을 종합평가하며, 1단계 합격자는 서류 등기우편 제출과 학업 및 진로 계획서 온라인 입력(1. 15.(금) 16:00 ~ 1. 20.(수) 16:00)을 모두 해야 한다. 전형료 150,000원(1단계 불합격 시 30,000원 환불)."
+    },
+    {
+      "key": "nursing",
+      "heading": "간호학과(일반·학사편입학)",
+      "pageStart": 7,
+      "pageEnd": 15,
+      "content": "간호학과는 성의교정(서울 서초구)에서 일반편입학 4명, 학사편입학 4명을 뽑는다. 일반·학사 모두 단계 없이 필답고사(영어 40문항, 90분) 50%와 전적대학 성적 50%를 일괄합산한다. 일반편입학은 국내·외 4년제 대학 간호학과에서 2학년(정규 4개 학기) 이상 수료(예정)하고 65학점 이상 취득(예정)한 사람, 또는 교육부가 지정한 84개 전문대학의 4년제 간호학과 과정에서 2학년 이상 수료(예정)·65학점 이상 취득(예정)한 사람(지정 이후 신입생)만 지원할 수 있고, 기본간호학 이론과 실습 학점을 이수해야 한다(성적증명서에 형광펜 표시). 3년제 전문대학 간호학과 졸업(예정)자는 일반편입학에 지원할 수 없고, 국외 대학 간호학과 출신은 현지에서 체류하며 이수했어야 한다. 필답고사는 2027. 1. 10.(일) 10:00 ~ 11:30 성의교정 지정고사장에서 보고, 간호학과 지원자는 전원 1. 15.(금) ~ 1. 19.(화) 성의교정 교무팀으로 서류를 등기우편으로 낸다. 전형료 70,000원(일괄합산이라 환불 없음). 2025년 간호교육 인증평가 5년 인증."
+    },
+    {
+      "key": "theology",
+      "heading": "신학과(일반편입학)",
+      "pageStart": 8,
+      "pageEnd": 11,
+      "content": "신학과는 성신교정(서울 종로구)에서 일반편입학 2명을 뽑는다. 가톨릭계 신학대학에서 2학년 또는 4학기 이상 수료(예정)하고 65학점 이상 취득(예정)한 사람(STB 과정 포함)이 지원할 수 있으며, 성직지망자는 영세 후 만 3년 이상, 일반지원자는 가톨릭 신자여야 한다. 단계 없이 필답고사(영어) 50%와 전적대학 성적 50%를 일괄합산하고, 면접은 전형총점에 넣지 않고 합격·불합격 자료로만 쓴다. 2027. 1. 12.(화) 성신교정 진리관에서 10:00 ~ 11:00 필답, 11:10부터 면접을 본다. 지원자 전원 서류를 2027. 1. 8.(금) 17:00까지 방문 제출하거나 1. 8.(금) 도착 등기우편으로 내며, 세례성사증명서와 추천서(교구 성소국 추천 공문, 수도회 장상 또는 가톨릭 사제의 추천인확인서)가 필요하다. 합격 여부는 개별 확인한다. 전형료 70,000원(환불 없음)."
+    },
+    {
+      "key": "selection-general-bachelor",
+      "heading": "일반·학사편입학 전형방법(약학과·특수교육과·간호학과·신학과 제외)",
+      "pageStart": 3,
+      "pageEnd": 14,
+      "content": "인문사회계열·자연공학계열·인공지능학과·데이터사이언스학과·바이오메디컬소프트웨어학과 일반편입학과 인문사회계열·자연공학계열 학사편입학은 1단계 필답고사 100%로 모집인원의 5배수(500%, 동점자 전원)를 뽑고, 2단계에서 1단계 성적 70%와 전적대학 성적 30%를 합산한다. 인문사회계열 필답은 영어 100%, 자연공학계열(인공지능·데이터사이언스·바이오메디컬소프트웨어 포함) 필답은 영어 50%·수학 50%다. 면접·서류평가·공인영어는 반영하지 않는다. 전형총점 순으로 뽑되 계열 통합 모집단위는 모집단위별 최대 선발인원 범위 안에서 성적순으로 뽑고, 동점이면 필답고사 성적 우수자를 뽑는다. 필답고사 성적이 일정 기준 점수에 못 미치면 과락으로 불합격하고, 수학능력기준에 미달한다고 판단되면 모집인원과 관계없이 뽑지 않을 수 있다. 전형료 70,000원(1단계 불합격 시 10,000원 환불)."
+    },
+    {
+      "key": "written-exam",
+      "heading": "필답고사 과목·문항·시간",
+      "pageStart": 3,
+      "pageEnd": 8,
+      "content": "필답고사는 2027. 1. 10.(일) 10:00 ~ 11:30(90분)에 본다. 인문사회계열·특수교육과·간호학과는 영어 40문항, 자연공학계열과 인공지능학과·데이터사이언스학과·바이오메디컬소프트웨어학과는 영어 20문항·수학 20문항(40문항), 약학과는 영어 30문항·수학 30문항(60문항)이다. 신학과는 2027. 1. 12.(화) 10:00 ~ 11:00에 별도로 영어 필답고사를 본다. 고사 시작 30분 전까지 입실(08:30 ~ 09:30)해야 하고 수험표와 신분증을 지참해야 하며, 결시하면 불합격이다. 고사장은 고사 3일 전 입학 홈페이지에 공지한다. 농어촌학생·특성화고교졸업자 전형도 같은 날 성심교정에서 계열별 같은 유형(인문사회 영어, 자연공학 영어·수학)으로 보고, 재직자 전형(글로벌경영학부)은 영어로 본다."
+    },
+    {
+      "key": "prior-gpa",
+      "heading": "전적대학 성적 반영",
+      "pageStart": 8,
+      "pageEnd": 8,
+      "content": "전적대학 성적은 성적증명서에 표기된 백분위 환산점수 기준으로 반영하므로 성적증명서에 백분위 환산점수가 반드시 적혀 있어야 한다. 전적대학이 2개 이상이면 최종 대학 성적을 반영하고, 편입한 대학에서 한 학기도 이수하지 않아 성적이 없으면 편입 전 대학 성적을 반영한다. 국외대학 출신 등 성적특이자는 본교가 별도로 산출한다."
+    },
+    {
+      "key": "eligibility-rural",
+      "heading": "농어촌학생전형 편입학",
+      "pageStart": 16,
+      "pageEnd": 19,
+      "content": "일반편입학 지원자격을 갖추고 <유형1> 중·고 6년 동안 농어촌(읍·면, 도서·벽지) 소재 학교를 다니며 학생과 부모 모두 농어촌에 거주했거나, <유형2> 초·중·고 12년 동안 농어촌 소재 학교를 다니며 학생 본인이 농어촌에 거주한 사람이 지원할 수 있다. 특수목적고(과학고·외국어고·국제고·예술고·체육고·마이스터고), 검정고시, 특성화고(일반고 전문계학과 포함), 학력인정 평생교육시설, 비인가 대안학교 출신은 지원할 수 없다. 단계 없이 필답고사 70%와 전적대학 성적 30%를 일괄합산한다(인문사회계열은 영어 70%, 자연공학계열은 영어 35%·수학 35%). 지원자 전원 1. 15.(금) ~ 1. 19.(화) 등기우편으로 지원자격 확인서·학교생활기록부·주민등록초본 등을 낸다. 전형료 70,000원(환불 없음)."
+    },
+    {
+      "key": "eligibility-specialized",
+      "heading": "특성화고교졸업자전형 편입학",
+      "pageStart": 20,
+      "pageEnd": 22,
+      "content": "일반편입학 지원자격을 갖추고 특성화고등학교(일반고 내 특성화 교육과정 포함)에서 지원 모집단위(의류학과)와 동일계열 기준학과를 이수했거나 관련 전문교과를 30단위 이상 이수한 졸업자가 지원할 수 있다. 마이스터고와 학력인정 평생교육시설 졸업자는 지원할 수 없다. 의류학과 1명을 뽑고, 단계 없이 필답고사(영어 35%·수학 35%) 70%와 전적대학 성적 30%를 일괄합산한다. 지원자 전원 서류를 등기우편으로 낸다. 전형료 70,000원(환불 없음)."
+    },
+    {
+      "key": "eligibility-employee",
+      "heading": "특성화고등을졸업한재직자전형 편입학",
+      "pageStart": 23,
+      "pageEnd": 26,
+      "content": "일반편입학 지원자격을 갖추고 특성화고·마이스터고 등을 졸업했으며 산업체 재직 경력이 2027. 3. 1. 기준 합산 3년(1,095일) 이상인 재직자가 지원할 수 있고, 원서접수 기간에 반드시 재직 중이어야 한다(군 의무복무 경력 포함). 경영대학 글로벌경영학부 국제경영학과 2명, 세무회계금융학과 4명을 뽑으며, 단계 없이 필답고사(영어) 70%와 전적대학 성적 30%를 일괄합산한다. 재직증명서·고용보험 자격 이력 내역서 등을 등기우편으로 낸다. 원서접수 마감일 기준 재직기간 3년을 채우지 못한 최종 등록자는 2027. 3. 2. 이후 발급한 고용보험 자격 이력 내역서 등을 2027. 3. 4.(목)까지 등기우편으로 내야 하며, 미제출·자격 상실 시 입학 후라도 취소될 수 있다. 수업은 평일 야간·주말·온라인 강좌 등으로 진행할 예정이고, 복수(부)전공은 글로벌경영학부 안에서만 가능하며 전과는 할 수 없다. 전형료 70,000원(환불 없음)."
+    },
+    {
+      "key": "documents",
+      "heading": "제출서류",
+      "pageStart": 9,
+      "pageEnd": 15,
+      "content": "모든 증명서는 원서접수 시작일(2026. 12. 8.) 이후 발급한 원본이 원칙이고, 전적대학이 2개 이상이면 모든 전적대학의 성적증명서를 낸다. 국내 4년제 대학 출신은 입학원서, 수료(예정) 또는 졸업(예정)증명서(수료증명서가 없으면 본교 양식 2학년 수료예정 확인서), 백분위 환산점수가 적힌 성적증명서를 낸다. 국외 대학 출신은 학력조회동의서와 국외대학 출신자 지원자격 확인서(본교 양식)를 더 내고 졸업·성적증명서에 아포스티유 또는 영사 인증을 받아야 한다. 서류는 경기도 부천시 지봉로 43 가톨릭대학교 성심교정 입학팀(김수환관 128호)으로 등기우편(국내 우편 소인 1. 19.(화)까지)으로 보내며 방문제출은 신학과만 가능하다. 서류를 내지 않으면 성적과 관계없이 불합격이고 전형료는 환불하지 않는다."
+    },
+    {
+      "key": "fee",
+      "heading": "전형료 및 환불",
+      "pageStart": 11,
+      "pageEnd": 29,
+      "content": "전형료는 일반·학사편입학 70,000원(1단계 불합격 시 10,000원 환불), 약학과·특수교육과 150,000원(1단계 불합격 시 30,000원 환불), 간호학과·신학과·농어촌학생·특성화고교졸업자·재직자 전형 70,000원(일괄합산이라 환불 없음)이다. 1단계 불합격자 환불은 2027. 1. 29.(금) 18:00까지 원서접수 때 입력한 계좌로 입금한다. 천재지변·질병 등 수험생 책임이 없는 사유로 응시하지 못하면 증빙 제출 시 접수 수수료를 뺀 전액을 환불받을 수 있다."
+    },
+    {
+      "key": "applicant-notes",
+      "heading": "지원자 유의사항",
+      "pageStart": 27,
+      "pageEnd": 28,
+      "content": "1개 전형의 1개 모집단위에만 지원할 수 있다(전형 간·전형 내 복수지원 불가). 원서접수일 기준 본교 재학생·휴학생·제적생(자퇴 포함)은 지원할 수 없지만 학사편입학과 약학과에는 지원할 수 있다. 원서접수 마감 2026. 12. 10.(목) 18:00 정각에 접속이 차단되며 결제 후에는 수정·취소·환불이 안 된다. 서류 도착 여부는 발송 3~4일 후 입학 홈페이지에서 확인할 수 있다. 졸업·수료 예정자로 합격하면 2027. 2. 23.(화) 17:00까지 졸업·수료증명서를 내야 하며 내지 않으면 합격이 취소된다. 입학전형 성적은 공개하지 않는다."
+    },
+    {
+      "key": "registration-academics",
+      "heading": "등록·학사제도 안내",
+      "pageStart": 28,
+      "pageEnd": 29,
+      "content": "합격자 발표는 2027. 2. 5.(금) 16:00 입학 홈페이지(신학과는 개별 확인), 등록금 납부는 2. 10.(수) ~ 2. 12.(금) 16:00, 추가합격자 발표 및 등록은 2. 15.(월) ~ 2. 18.(목) 18:00, 추가합격자 등록마감은 2. 19.(금) 16:00이다. 등록포기(환불) 신청은 2027. 2. 18.(목) 18:00까지 입학 홈페이지에서 하고, 신학과는 성신교정 교학팀을 직접 방문해 등록포기각서를 낸다. 편입생은 입학 후 4개 학기 이상 등록해야 하고, 3학년 이전 전공기초·전공필수를 추가로 이수해야 하면 수업연한이 늘어날 수 있다. 편입생은 입학 후 전과할 수 없고 복수전공은 모집단위별 규정에 따라 할 수 있다."
+    },
+    {
+      "key": "contact",
+      "heading": "문의처",
+      "pageStart": 29,
+      "pageEnd": 29,
+      "content": "전형 문의: 전 모집단위(간호학과·신학과 제외) 성심교정 입학팀 02-2164-4587, 4197(ipsi.catholic.ac.kr), 간호학과 성의교정 교무팀 02-3147-8126~9, 신학과 성신교정 교학팀 02-740-9877. 인터넷 원서접수 문의 유웨이어플라이 1588-8988."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "humanities-social",
+      "scopeType": "category",
+      "scopeValue": "성심교정 인문사회계열(국어국문학과 등 17개 학과 계열 통합 모집)",
+      "transferTypes": [
+        "일반편입학",
+        "학사편입학"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 90,
+      "questionCount": 40,
+      "examFormat": "영어 40문항, 2027. 1. 10.(일) 10:00~11:30",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 70,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 5,
+      "stage1SelectionMaxMultiple": 5,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        3,
+        8,
+        9,
+        14
+      ],
+      "notes": "1단계 필답 100%(영어)로 모집인원의 5배수(500%, 동점자 전원)를 뽑고 2단계는 1단계 성적 70%와 전적대학 성적(백분위 환산점수) 30%를 합산한다. 면접·서류평가·공인영어는 없다. 일반편입학 8명·학사편입학 15명을 계열 지원자 전체 성적순으로 뽑으며 한 학과 최대 선발인원(일반편입학 8명)은 계열 인원과 같다. 동점이면 필답 성적 우수자, 필답이 기준 점수에 못 미치면 과락. 전형료 70,000원(1단계 불합격 시 10,000원 환불).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "subjectWeights": {
+          "영어": 100
+        },
+        "finalPriorUniversityWeight": 30
+      }
+    },
+    {
+      "key": "natural-engineering",
+      "scopeType": "category",
+      "scopeValue": "성심교정 자연공학계열(화학과 등 13개 학과 계열 통합 모집)과 인공지능학과·데이터사이언스학과·바이오메디컬소프트웨어학과",
+      "transferTypes": [
+        "일반편입학",
+        "학사편입학"
+      ],
+      "writtenSubjects": [
+        "영어",
+        "수학"
+      ],
+      "examMinutes": 90,
+      "questionCount": 40,
+      "examFormat": "영어 20문항·수학 20문항, 2027. 1. 10.(일) 10:00~11:30",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 70,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 5,
+      "stage1SelectionMaxMultiple": 5,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        3,
+        8,
+        9,
+        14
+      ],
+      "notes": "1단계 필답 100%(영어 50%·수학 50%)로 모집인원의 5배수(500%, 동점자 전원)를 뽑고 2단계는 1단계 성적 70%와 전적대학 성적 30%를 합산한다. 면접·서류평가·공인영어는 없다. 자연공학계열은 일반편입학 7명·학사편입학 14명을 계열 통합으로 뽑고, 인공지능학과 8명·데이터사이언스학과 1명·바이오메디컬소프트웨어학과 4명은 일반편입학만 학과별로 뽑는다. 동점이면 필답 성적 우수자, 필답 과락 있음. 전형료 70,000원(1단계 불합격 시 10,000원 환불).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "subjectWeights": {
+          "영어": 50,
+          "수학": 50
+        },
+        "finalPriorUniversityWeight": 30
+      }
+    },
+    {
+      "key": "pharmacy",
+      "scopeType": "major",
+      "scopeValue": "약학과",
+      "transferTypes": [
+        "일반편입학"
+      ],
+      "writtenSubjects": [
+        "영어",
+        "수학"
+      ],
+      "examMinutes": 90,
+      "questionCount": 60,
+      "examFormat": "영어 30문항·수학 30문항, 2027. 1. 10.(일) 10:00~11:30",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        3,
+        7,
+        8,
+        9,
+        11
+      ],
+      "notes": "1단계 필답 100%(영어 50%·수학 50%)로 모집인원의 7배수(700%, 동점자 전원)를 뽑고 2단계는 1단계 성적 60%와 서류평가 40%(전공적합성·학업역량·발전가능성)를 합산하며 전적대학 성적은 반영하지 않는다. 선수과목 화학·생물학 계열 각 3학점 총 6학점 이상. 1단계 합격자는 서류 등기우편 제출과 학업 및 진로 계획서 온라인 입력(1. 15. 16:00 ~ 1. 20. 16:00, 미입력 시 불합격)을 모두 해야 한다. 본교 재학·휴학·제적생도 지원 가능. 일반편입학 4명, 전형료 150,000원(1단계 불합격 시 30,000원 환불).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "subjectWeights": {
+          "영어": 50,
+          "수학": 50
+        }
+      }
+    },
+    {
+      "key": "special-education",
+      "scopeType": "major",
+      "scopeValue": "특수교육과",
+      "transferTypes": [
+        "일반편입학"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 90,
+      "questionCount": 40,
+      "examFormat": "영어 40문항, 2027. 1. 10.(일) 10:00~11:30",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        3,
+        8,
+        9,
+        11
+      ],
+      "notes": "1단계 필답 100%(영어)로 모집인원의 7배수(700%, 동점자 전원)를 뽑고 2단계는 1단계 성적 60%와 서류평가 40%를 합산하며 전적대학 성적은 반영하지 않는다. 1단계 합격자는 서류 등기우편 제출과 학업 및 진로 계획서 온라인 입력을 모두 해야 한다. 일반편입학 1명, 전형료 150,000원(1단계 불합격 시 30,000원 환불).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "subjectWeights": {
+          "영어": 100
+        }
+      }
+    },
+    {
+      "key": "nursing",
+      "scopeType": "major",
+      "scopeValue": "간호학과(성의교정)",
+      "transferTypes": [
+        "일반편입학",
+        "학사편입학"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 90,
+      "questionCount": 40,
+      "examFormat": "영어 40문항, 2027. 1. 10.(일) 10:00~11:30 성의교정",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 50,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        3,
+        7,
+        8,
+        14
+      ],
+      "notes": "단계 없이 필답(영어) 50%와 전적대학 성적 50%를 일괄합산한다. 일반편입학 4명은 간호학과 2학년 이상 수료·65학점 이상(교육부 지정 84개 4년제 간호 전문대 과정 포함)과 기본간호학 이론·실습 이수가 필요하고 3년제 전문대 간호학과 졸업자는 지원할 수 없다. 학사편입학 4명. 지원자 전원 1. 15.~1. 19. 성의교정 교무팀으로 서류 등기우편. 전형료 70,000원(환불 없음).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "finalPriorUniversityWeight": 50,
+        "noStageSelection": true
+      }
+    },
+    {
+      "key": "theology",
+      "scopeType": "major",
+      "scopeValue": "신학과(성신교정)",
+      "transferTypes": [
+        "일반편입학"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 60,
+      "questionCount": null,
+      "examFormat": "영어 필답, 2027. 1. 12.(화) 10:00~11:00 성신교정 진리관(면접 11:10~)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 50,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        6,
+        8,
+        11
+      ],
+      "notes": "단계 없이 필답(영어) 50%와 전적대학 성적 50%를 일괄합산하고, 면접은 전형총점에 넣지 않고 합격·불합격 자료로만 쓴다. 가톨릭계 신학대학 2학년 이상 수료·65학점 이상, 성직지망자는 영세 후 만 3년 이상, 일반지원자는 가톨릭 신자. 세례성사증명서와 추천서를 1. 8.(금)까지 방문 또는 등기우편으로 낸다. 일반편입학 2명, 합격 여부 개별 확인, 전형료 70,000원(환불 없음).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "finalPriorUniversityWeight": 50,
+        "interviewPassFail": true,
+        "noStageSelection": true
+      }
+    },
+    {
+      "key": "special-humanities",
+      "scopeType": "category",
+      "scopeValue": "농어촌학생전형 인문사회계열 모집단위(사회학과·국제학부·법학과·경영학과)",
+      "transferTypes": [
+        "농어촌학생전형 편입학"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 90,
+      "questionCount": 40,
+      "examFormat": "영어 40문항, 2027. 1. 10.(일) 10:00~11:30 성심교정",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 70,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        17
+      ],
+      "notes": "단계 없이 필답(영어) 70%와 전적대학 성적 30%를 일괄합산한다. 지원자 전원 1. 15.~1. 19. 등기우편으로 서류 제출. 동점이면 필답 성적 우수자. 전형료 70,000원(환불 없음).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "subjectWeights": {
+          "영어": 70
+        },
+        "finalPriorUniversityWeight": 30,
+        "noStageSelection": true
+      }
+    },
+    {
+      "key": "special-natural",
+      "scopeType": "category",
+      "scopeValue": "농어촌학생전형 자연공학계열 모집단위와 특성화고교졸업자전형 의류학과",
+      "transferTypes": [
+        "농어촌학생전형 편입학",
+        "특성화고교졸업자전형 편입학"
+      ],
+      "writtenSubjects": [
+        "영어",
+        "수학"
+      ],
+      "examMinutes": 90,
+      "questionCount": 40,
+      "examFormat": "영어 20문항·수학 20문항, 2027. 1. 10.(일) 10:00~11:30 성심교정",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 70,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        16,
+        17,
+        20,
+        21
+      ],
+      "notes": "단계 없이 필답(영어 35%·수학 35%) 70%와 전적대학 성적 30%를 일괄합산한다. 농어촌학생 컴퓨터정보공학부 1명·생명공학과 2명·바이오메디컬화학공학과 1명·의생명과학과 1명, 특성화고교졸업자 의류학과 1명. 지원자 전원 서류 등기우편 제출. 전형료 70,000원(환불 없음).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "subjectWeights": {
+          "영어": 35,
+          "수학": 35
+        },
+        "finalPriorUniversityWeight": 30,
+        "noStageSelection": true
+      }
+    },
+    {
+      "key": "vocational-employee",
+      "scopeType": "major",
+      "scopeValue": "경영대학 글로벌경영학부(국제경영학과·세무회계금융학과)",
+      "transferTypes": [
+        "특성화고등을졸업한재직자전형 편입학"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 90,
+      "questionCount": null,
+      "examFormat": "영어 필답, 2027. 1. 10.(일) 10:00~11:30 성심교정(문항 수는 요강 필답고사 표에 따로 적혀 있지 않음)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 70,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        3,
+        23,
+        24
+      ],
+      "notes": "단계 없이 필답(영어) 70%와 전적대학 성적 30%를 일괄합산한다. 2027. 3. 1. 기준 산업체 재직 3년(1,095일) 이상, 원서접수 기간 재직 중이어야 한다. 국제경영학과 2명, 세무회계금융학과 4명. 수업은 평일 야간·주말·온라인 강좌 등 예정. 전형료 70,000원(환불 없음).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "subjectWeights": {
+          "영어": 70
+        },
+        "finalPriorUniversityWeight": 30,
+        "noStageSelection": true
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application",
+      "audience": "전 모집단위 지원자",
+      "label": "원서접수",
+      "startsAt": "2026-12-08T10:00:00+09:00",
+      "endsAt": "2026-12-10T18:00:00+09:00",
+      "startsOn": "2026-12-08",
+      "endsOn": "2026-12-10",
+      "displayText": "2026. 12. 8.(화) 10:00 ~ 12. 10.(목) 18:00",
+      "details": "입학 홈페이지(ipsi.catholic.ac.kr)·유웨이어플라이. 마감 시각 정각에 접속 차단, 결제 후 수정·취소 불가.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "theology-documents",
+      "audience": "신학과 지원자 전원",
+      "label": "신학과 서류제출 마감",
+      "startsAt": null,
+      "endsAt": "2027-01-08T17:00:00+09:00",
+      "startsOn": "2027-01-08",
+      "endsOn": "2027-01-08",
+      "displayText": "2027. 1. 8.(금) 17:00까지(방문) / 1. 8.(금) 도착분까지(등기우편)",
+      "details": "성신교정 교학팀(서울 종로구 창경궁로 296-12)에 방문 제출하거나 등기우편으로 보낸다.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "written-exam",
+      "audience": "간호학과·신학과를 제외한 전 모집단위 지원자(성심교정), 간호학과 지원자(성의교정)",
+      "label": "필답고사",
+      "startsAt": "2027-01-10T10:00:00+09:00",
+      "endsAt": "2027-01-10T11:30:00+09:00",
+      "startsOn": "2027-01-10",
+      "endsOn": "2027-01-10",
+      "displayText": "2027. 1. 10.(일) 10:00 ~ 11:30 (입실 08:30 ~ 09:30)",
+      "details": "성심교정(경기도 부천시)·성의교정(서울 서초구) 지정고사장. 고사장은 고사 3일 전 입학 홈페이지 공지, 수험표·신분증 지참, 결시하면 불합격.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "theology-exam",
+      "audience": "신학과 지원자",
+      "label": "신학과 필답·면접고사",
+      "startsAt": "2027-01-12T10:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-01-12",
+      "endsOn": "2027-01-12",
+      "displayText": "2027. 1. 12.(화) 필답 10:00 ~ 11:00, 면접 11:10 ~",
+      "details": "성신교정 진리관(서울 종로구), 입실 09:00 ~ 09:30. 면접은 합불 자료로만 활용.",
+      "sourcePage": 8,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "stage1-results",
+      "audience": "일반·학사편입학 지원자(간호학과·신학과 제외)",
+      "label": "1단계 합격자 발표",
+      "startsAt": "2027-01-15T14:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-01-15",
+      "endsOn": "2027-01-15",
+      "displayText": "2027. 1. 15.(금) 14:00",
+      "details": "입학 홈페이지 발표.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "documents",
+      "audience": "일반·학사편입학 1단계 합격자, 농어촌학생·특성화고교졸업자·재직자 전형 지원자 전원, 간호학과 지원자 전원",
+      "label": "서류제출(등기우편)",
+      "startsAt": "2027-01-15T00:00:00+09:00",
+      "endsAt": "2027-01-19T23:59:59+09:00",
+      "startsOn": "2027-01-15",
+      "endsOn": "2027-01-19",
+      "displayText": "2027. 1. 15.(금) ~ 1. 19.(화) 국내 우편 소인까지",
+      "details": "성심교정 입학팀(간호학과는 성의교정 교무팀)으로 등기우편. 국외 발송은 1. 22.(금) 도착분까지, 방문제출 불가. 미제출 시 불합격.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "study-plan",
+      "audience": "약학과·특수교육과 1단계 합격자",
+      "label": "학업 및 진로 계획서 입력(약학과·특수교육과)",
+      "startsAt": "2027-01-15T16:00:00+09:00",
+      "endsAt": "2027-01-20T16:00:00+09:00",
+      "startsOn": "2027-01-15",
+      "endsOn": "2027-01-20",
+      "displayText": "2027. 1. 15.(금) 16:00 ~ 1. 20.(수) 16:00",
+      "details": "유웨이어플라이에 온라인 입력·저장(각 1,000자 이내 2문항, 출력물 제출 없음). 미입력자는 불합격.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "refund",
+      "audience": "일반·학사편입학 1단계 불합격자(간호학과·신학과 제외)",
+      "label": "1단계 불합격자 전형료 환불",
+      "startsAt": null,
+      "endsAt": "2027-01-29T18:00:00+09:00",
+      "startsOn": "2027-01-29",
+      "endsOn": "2027-01-29",
+      "displayText": "2027. 1. 29.(금) 18:00까지",
+      "details": "원서접수 때 입력한 계좌로 환불(일반·학사 10,000원, 약학과·특수교육과 30,000원).",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "results",
+      "audience": "전체 지원자",
+      "label": "합격자 발표",
+      "startsAt": "2027-02-05T16:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-05",
+      "endsOn": "2027-02-05",
+      "displayText": "2027. 2. 5.(금) 16:00",
+      "details": "입학 홈페이지 발표, 신학과는 개별 확인.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "registration",
+      "audience": "최초합격자",
+      "label": "등록금 납부",
+      "startsAt": "2027-02-10T00:00:00+09:00",
+      "endsAt": "2027-02-12T16:00:00+09:00",
+      "startsOn": "2027-02-10",
+      "endsOn": "2027-02-12",
+      "displayText": "2027. 2. 10.(수) ~ 2. 12.(금) 16:00까지",
+      "details": "지정 계좌로 납부(합격자 발표 시 안내).",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional",
+      "audience": "추가합격자",
+      "label": "추가합격자 발표 및 등록",
+      "startsAt": "2027-02-15T00:00:00+09:00",
+      "endsAt": "2027-02-18T18:00:00+09:00",
+      "startsOn": "2027-02-15",
+      "endsOn": "2027-02-18",
+      "displayText": "2027. 2. 15.(월) ~ 2. 18.(목) 18:00까지",
+      "details": "지정 계좌로 납부(합격자 발표 시 안내). 연락 두절 책임은 수험생 본인.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-close",
+      "audience": "추가합격자",
+      "label": "추가합격자 등록마감",
+      "startsAt": null,
+      "endsAt": "2027-02-19T16:00:00+09:00",
+      "startsOn": "2027-02-19",
+      "endsOn": "2027-02-19",
+      "displayText": "2027. 2. 19.(금) 16:00까지",
+      "details": "지정 계좌로 납부.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "graduation-certificate",
+      "audience": "졸업·수료 예정자로 합격한 사람",
+      "label": "졸업(수료)증명서 제출 마감",
+      "startsAt": null,
+      "endsAt": "2027-02-23T17:00:00+09:00",
+      "startsOn": "2027-02-23",
+      "endsOn": "2027-02-23",
+      "displayText": "2027. 2. 23.(화) 17:00까지",
+      "details": "별도 안내에 따라 졸업·수료증명서 추가 제출, 기한 내 미제출 시 합격 취소.",
+      "sourcePage": 28,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "college": "계열 통합 모집",
+      "category": "인문",
+      "major": "인문사회계열(17개 학과 통합 모집)",
+      "general": 8,
+      "bachelor": 15,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "unitLevel": "계열",
+        "majors": [
+          "국어국문학과",
+          "철학과",
+          "국사학과",
+          "영어영문학부",
+          "중국언어문화학과",
+          "일어일본문화학과",
+          "프랑스어문화학과",
+          "사회복지학과",
+          "심리학과",
+          "사회학과",
+          "국제학부",
+          "법학과",
+          "경제학과",
+          "행정학과",
+          "아동학과",
+          "경영학과",
+          "회계학과"
+        ],
+        "generalMaxPerUnit": 8,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "note": "인문사회계열은 일반편입학 8명, 학사편입학 15명을 계열 단위로 모집해 계열 지원자 전체를 성적순으로 뽑는다. 일반편입학 표의 '모집단위별 최대 선발인원'은 8명(계열 인원과 같음)이고, 학사편입학은 학과별 최대 선발인원 표가 없다."
+      }
+    },
+    {
+      "college": "계열 통합 모집",
+      "category": "자연",
+      "major": "자연공학계열(13개 학과 통합 모집)",
+      "general": 7,
+      "bachelor": 14,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "unitLevel": "계열",
+        "majors": [
+          "화학과",
+          "수학과",
+          "물리학과",
+          "공간디자인·소비자학과",
+          "의류학과",
+          "식품영양학과",
+          "에너지환경공학과",
+          "컴퓨터정보공학부",
+          "미디어기술콘텐츠학과",
+          "정보통신전자공학부",
+          "생명공학과",
+          "바이오메디컬화학공학과",
+          "의생명과학과"
+        ],
+        "generalMaxPerUnit": 7,
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "note": "자연공학계열은 일반편입학 7명, 학사편입학 14명을 계열 단위로 모집해 계열 지원자 전체를 성적순으로 뽑는다. 일반편입학 표의 '모집단위별 최대 선발인원'은 7명(계열 인원과 같음)이고, 학사편입학은 학과별 최대 선발인원 표가 없다."
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "국어국문학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "철학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "국사학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "영어영문학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "중국언어문화학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "일어일본문화학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "프랑스어문화학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "사회복지학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "심리학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "사회학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "국제학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "법학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "경제학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "행정학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "아동학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "경영학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "인문사회계열",
+      "category": "인문",
+      "major": "회계학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "인문사회계열",
+        "generalMax": 8,
+        "bachelorAndSpecialUnit": "인문사회계열"
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "화학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열"
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "수학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열"
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "물리학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열"
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "공간디자인·소비자학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열"
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "의류학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열",
+        "specialQuotas": {
+          "특성화고교졸업자": 1
+        }
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "식품영양학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열"
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "에너지환경공학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열"
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "컴퓨터정보공학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "미디어기술콘텐츠학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열"
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "정보통신전자공학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열"
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "생명공학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열",
+        "specialQuotas": {
+          "농어촌학생": 2
+        }
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "바이오메디컬화학공학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "자연공학계열",
+      "category": "자연",
+      "major": "의생명과학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "계열 통합 모집",
+        "generalUnit": "자연공학계열",
+        "generalMax": 7,
+        "bachelorAndSpecialUnit": "자연공학계열",
+        "specialQuotas": {
+          "농어촌학생": 1
+        }
+      }
+    },
+    {
+      "college": "신학과",
+      "category": "인문",
+      "major": "신학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성신",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "개별 모집",
+        "note": "성신교정(서울 종로구). 가톨릭계 신학대학 출신만 지원할 수 있고 필답(영어) 50%와 전적대학 성적 50%를 일괄합산하며 면접은 합불 자료로만 쓴다."
+      }
+    },
+    {
+      "college": "특수교육과",
+      "category": "인문",
+      "major": "특수교육과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "개별 모집",
+        "stage1Multiple": 7,
+        "note": "일반편입학만 뽑는다. 1단계 필답 100%(영어)로 7배수, 2단계 1단계 성적 60%와 서류평가 40%."
+      }
+    },
+    {
+      "college": "인공지능학과",
+      "category": "자연",
+      "major": "인공지능학과",
+      "general": 8,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "개별 모집",
+        "note": "일반편입학만 뽑고 학사편입학은 없다. 필답고사는 자연공학계열과 같은 영어 20문항·수학 20문항이다."
+      }
+    },
+    {
+      "college": "데이터사이언스학과",
+      "category": "자연",
+      "major": "데이터사이언스학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "개별 모집",
+        "note": "일반편입학만 뽑고 학사편입학은 없다. 필답고사는 자연공학계열과 같은 영어 20문항·수학 20문항이다."
+      }
+    },
+    {
+      "college": "바이오메디컬소프트웨어학과",
+      "category": "자연",
+      "major": "바이오메디컬소프트웨어학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "개별 모집",
+        "note": "일반편입학만 뽑고 학사편입학은 없다. 필답고사는 자연공학계열과 같은 영어 20문항·수학 20문항이다."
+      }
+    },
+    {
+      "college": "약학과",
+      "category": "자연",
+      "major": "약학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어",
+          "수학"
+        ],
+        "recruitmentMode": "개별 모집",
+        "prerequisites": "화학·생물학 계열 과목 각 3학점씩 총 6학점 이상",
+        "stage1Multiple": 7,
+        "note": "일반편입학만 뽑는다. 1단계 필답 100%(영어 50·수학 50)로 7배수, 2단계 1단계 성적 60%와 서류평가 40%. 본교 재학·휴학·제적생도 지원할 수 있다."
+      }
+    },
+    {
+      "college": "간호학과",
+      "category": "자연",
+      "major": "간호학과",
+      "general": 4,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성의",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "개별 모집",
+        "note": "성의교정(서울 서초구). 일반·학사편입학 모두 단계 없이 필답(영어) 50%와 전적대학 성적 50%를 일괄합산한다. 일반편입학은 간호학과 출신만 지원할 수 있다."
+      }
+    },
+    {
+      "college": "글로벌경영학부",
+      "category": "인문",
+      "major": "국제경영학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "특성화고 등을 졸업한 재직자 편입학만 모집",
+        "specialQuotas": {
+          "특성화고 등을 졸업한 재직자": 2
+        },
+        "note": "경영대학 글로벌경영학부는 일반·학사편입학 없이 특성화고 등을 졸업한 재직자 전형으로만 뽑는다. 수업은 평일 야간·주말·온라인 강좌 등으로 진행할 예정이고 복수(부)전공은 학부 안에서만, 전과는 불가."
+      }
+    },
+    {
+      "college": "글로벌경영학부",
+      "category": "인문",
+      "major": "세무회계금융학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "campus": "성심",
+        "writtenSubjects": [
+          "영어"
+        ],
+        "recruitmentMode": "특성화고 등을 졸업한 재직자 편입학만 모집",
+        "specialQuotas": {
+          "특성화고 등을 졸업한 재직자": 4
+        },
+        "note": "경영대학 글로벌경영학부는 일반·학사편입학 없이 특성화고 등을 졸업한 재직자 전형으로만 뽑는다. 수업은 평일 야간·주말·온라인 강좌 등으로 진행할 예정이고 복수(부)전공은 학부 안에서만, 전과는 불가."
+      }
+    }
+  ],
+  "validation": {
+    "expectedProgramRows": 41,
+    "expectedGeneralTotal": 39,
+    "expectedBachelorTotal": 33,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 9,
+    "expectedScheduleRows": 13,
+    "tablesChecked": [
+      "PDF 5페이지 전형별 모집인원 표(렌더링 육안 대조, 계 행 일반 39·학사 33·농어촌 9·특성화고 1·재직자 6)",
+      "PDF 6페이지 일반편입학 모집단위·최대 선발인원·필답 유형 표, 13·16·20·23페이지 학사·농어촌·특성화고·재직자 모집인원 표",
+      "PDF 4페이지 전형일정 표(렌더링, 요일 검산), 3·8·14·17·20·24페이지 전형요소 및 반영비율"
+    ],
+    "notes": [
+      "PDF 텍스트 레이어 사용, 표는 렌더링으로 대조. 페이지 번호는 PDF 물리 페이지 기준(인쇄 쪽번호 + 2)",
+      "계열 통합 모집 학과는 general·bachelor 0 + metadata.generalUnit/generalMax/bachelorAndSpecialUnit, 계열 인원은 '계열 통합 모집' 행 2개에 넣었다.",
+      "글로벌경영학부 국제경영학과·세무회계금융학과는 재직자 전형만 있어 general·bachelor 0, metadata.specialQuotas에 인원을 넣었다."
+    ]
+  }
+}

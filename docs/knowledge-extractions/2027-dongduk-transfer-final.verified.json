@@ -1,0 +1,1439 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "동덕여자대학교",
+    "campus": "전체",
+    "admissionYear": 2027,
+    "documentType": "최종 모집요강",
+    "title": "2027학년도 동덕여자대학교 편입학 모집요강",
+    "sourceFile": "254155_2026120133_01.pdf",
+    "sourceUrl": null,
+    "sha256": "b987d1f6f5c8829a424c05b1c5830ca36c4a46485ad457a85111af6f65404122",
+    "fileSizeBytes": 453977,
+    "pageCount": 34,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-12-02T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "final",
+      "publishedOn": "2026-12-01",
+      "publisher": "동덕여자대학교 입학처",
+      "admissionsHomepage": "https://ipsi.dongduk.ac.kr",
+      "coverTitle": "2027학년도 전기 동덕여자대학교 편입학모집요강",
+      "pageNumbering": "PDF 물리 페이지 = 인쇄 쪽번호 + 2 (sourcePage·pageStart는 물리 페이지, 요강 본문의 '(p.13)' 참조는 인쇄 쪽번호)",
+      "tableExtraction": "PyMuPDF get_text + 3·5·15쪽 렌더링 육안 대조, 5쪽 총괄표 계 행(일반 85·농어촌 4·기회균등 4·특성화고교 5·재외국민 1·학사 30)과 열별 합 대조, 일정 요일 검산",
+      "sourceLocalPath": "/Users/anseung-won/Desktop/편입학pdf모음/2027모집요강모음/2027학년도_동덕여자대학교_편입학모집요강.pdf",
+      "quotaModel": "모집단위별 주요 선발 유형(영어필답·실기고사·약학필답·서류평가)을 programs[].metadata.selectionType에 넣었다. 정원 외 특별전형 인원은 metadata.specialQuotas, 전 교육과정 국외이수자·북한이탈주민(정원제한 없음)은 metadata.overseasAllCurriculumQuota에 적었다. 학사편입은 정원 외다.",
+      "categoryNote": "인문·사회과학·경영대학과 큐레이터학전공(예술대학이지만 영어 필답)·문화지식융합대학 인문 전공은 인문, 자연정보과학대학·약학과·HCI사이언스·데이터사이언스는 자연, 실기 모집단위(체육학 포함, 문예창작 제외)는 예체능으로 분류했다. 문예창작전공은 인문대학 소속이라 인문으로 두고 규칙 tracks에 예체능을 함께 넣었다.",
+      "sourceErrata": [
+        "5쪽 모집인원 총괄표 계 행의 '특성화고 등 고졸재직자'는 5명이지만 행은 세무회계학전공(야) 5명, 금융융합경영학전공(야) 10명으로 합이 15명이다. programs에는 행 값(5·10)을 넣었다.",
+        "5쪽 '전교육과정/북한이탈주민' 열은 '정원제한 없음(단, 약학과 및 야간전공 제외)'으로 병합돼 있고 계 행은 '-'다.",
+        "4쪽 전형일정 표는 필답·실기고사의 시작 시각을 적지 않고 2027. 1. 12.(화) 17:00 홈페이지 안내로 미뤘다."
+      ],
+      "notice": "입학에 관한 기타 사항은 2027학년도 편입학 기본계획에 따르고, 일정은 학교 사정으로 바뀔 수 있다(변경 시 입학처 홈페이지 공지)."
+    }
+  },
+  "sections": [
+    {
+      "key": "overview",
+      "heading": "모집 개요",
+      "pageStart": 3,
+      "pageEnd": 6,
+      "content": "2027학년도 동덕여자대학교 편입학(전기)은 정원 내 일반편입 85명과 정원 외 학사편입 30명, 농어촌학생 4명, 기회균등 4명, 특성화고교 5명, 특성화고 등 고졸재직자 15명(세무회계학전공(야) 5명, 금융융합경영학전공(야) 10명), 재외국민과 외국인 1명을 뽑고, 전 교육과정 국외이수자·북한이탈주민 편입은 정원 제한 없이 뽑는다(약학과·야간전공 제외). 모두 3학년으로 편입하며 2학년·4학년 편입은 따로 하지 않는다. 모집단위마다 주요 선발 유형이 정해져 있어 인문·사회과학·경영·자연정보과학·문화지식융합대학과 큐레이터학전공은 영어 필답고사 100%, 문예창작·미술·디자인·공연예술 전공은 실기고사 100%, 약학과는 약학 필답고사 80%·공인영어 10%·전적대학 성적 10%, 미래인재융합대학 야간전공(고졸재직자)은 서류평가 40%·전적대학 성적 60%로 뽑는다. 2027학년도부터 일반·학사·정원 외 특별전형의 공인영어 유형을 없애고 영어 필답고사로 바꿨다. 지원자는 1개 전형, 1개 모집단위만 지원할 수 있고 전적대학 전공과 관계없이 지원할 수 있다. 동덕여대 재학생·휴학생·수료생과 전적대학에서 징계로 제적된 사람은 지원할 수 없다."
+    },
+    {
+      "key": "quota",
+      "heading": "모집단위별 모집인원",
+      "pageStart": 5,
+      "pageEnd": 5,
+      "content": "일반편입(정원 내 85명)은 인문대학 국어국문학전공 2명, 국사학전공 1명, 문예창작전공 2명, 영어전공 3명, 일어일본학전공 1명, 유러피언스터디즈전공 1명, 중어중국학전공 1명, 사회과학대학 문헌정보학전공 1명, 사회복지학전공 2명, 아동학전공 1명, 경영대학 경영융합학부 4명, 자연정보과학대학 식품영양학전공 1명, 보건관리학전공 2명, 응용화학전공 3명, 화장품학전공 2명, 컴퓨터학전공 4명, 정보통계학전공 2명, 약학대학 약학과 3명, 예술대학 회화전공 3명, 디지털공예전공 2명, 큐레이터학전공 3명, 디자인이노베이션대학 패션디자인전공 1명, 시각&실내디자인전공 1명, 미디어디자인전공 1명, 공연예술대학 방송연예전공 3명, 실용음악전공 3명, 문화지식융합대학 커뮤니케이션콘텐츠전공 3명, HCI사이언스전공 1명, 데이터사이언스전공 23명, 문화예술경영전공 2명, 글로벌MICE융합전공 2명, 앙트러프러너십전공 1명이다. 학사편입(정원 외 30명)은 국어국문학전공 1명, 영어전공 1명, 일어일본학전공 1명, 유러피언스터디즈전공 1명, 중어중국학전공 1명, 아동학전공 1명, 경영융합학부 3명, 식품영양학전공 1명, 컴퓨터학전공 1명, 정보통계학전공 1명, 약학과 1명, 회화전공 1명, 디지털공예전공 1명, 패션디자인전공 1명, 시각&실내디자인전공 2명, 미디어디자인전공 1명, 패션디자인전공(야) 1명, 방송연예전공 1명, 실용음악전공 1명, 방송연예전공(야) 1명, 커뮤니케이션콘텐츠전공 1명, HCI사이언스전공 1명, 데이터사이언스전공 2명, 문화예술경영전공 1명, 글로벌MICE융합전공 1명, 앙트러프러너십전공 1명이다. 농어촌학생은 문예창작전공 1명, 경영융합학부 2명, 응용화학전공 1명, 기회균등은 국어국문학전공·문예창작전공·사회복지학전공·정보통계학전공 각 1명, 특성화고교는 경영융합학부 2명, 컴퓨터학전공 1명, 정보통계학전공 2명, 특성화고 등 고졸재직자는 미래인재융합대학 세무회계학전공(야) 5명, 금융융합경영학전공(야) 10명, 재외국민과 외국인은 실용음악전공 1명이다. 체육학전공, 피아노전공, 관현악전공, 성악전공, 무용전공, 모델전공은 2027학년도 편입학 모집인원이 없다. 패션디자인전공(야)·방송연예전공(야)은 학사편입 1명씩만 뽑는다. 시각&실내디자인전공은 시각디자인·실내디자인 구분 없이, 실용음악전공은 보컬·악기 구분 없이 지원자 중 성적순으로 뽑는다."
+    },
+    {
+      "key": "changes",
+      "heading": "주요 변경사항(2026학년도 대비)",
+      "pageStart": 3,
+      "pageEnd": 3,
+      "content": "2026학년도에는 일반편입·정원 외 특별전형·학사편입을 공인영어 성적 100%(국사학·일어일본학·중어중국학전공은 공인영어 100 + 가산점 10)로 뽑았지만, 2027학년도부터는 공인영어 유형을 영어 필답고사로 바꿔 영어 필답 100%(세 전공은 영어 필답 100 + 가산점 10, 학사편입은 가산점 없음)로 뽑는다. 회화전공 실기는 한국화(인물수묵담채화)를 뽑지 않고 서양화 인물수채화(4시간)만 본다. 디지털공예전공 실기는 색채정밀묘사(3시간 30분)에서 기초디자인(4시간, 켄트지 4절지, 입체적 첨가형식 재료 불허)으로 바뀌었다. 요강은 모집단위·모집인원·세부 유의사항·제출서류 변경은 변경사항 표에서 생략했다고 적었다."
+    },
+    {
+      "key": "schedule-overview",
+      "heading": "전형일정",
+      "pageStart": 4,
+      "pageEnd": 4,
+      "content": "인터넷 원서접수는 2026. 12. 14.(월) 11:00 ~ 12. 18.(금) 18:00 유웨이어플라이(uwayapply.com)에서 받는다. 제출서류는 2026. 12. 14.(월) 11:00 ~ 12. 22.(화) 18:00 원서접수 사이트에 PDF로 온라인 업로드만 받고 마감 뒤에는 올릴 수 없다. 필답·실기고사 입실장소와 입실시간은 2027. 1. 12.(화) 17:00 입학처 홈페이지에 안내하며 개별 통보하지 않는다. 영어 필답고사와 약학 필답고사는 2027. 1. 18.(월) 동덕여자대학교 본교(월곡동)에서 본다. 방송연예전공(주·야)·실용음악전공 실기고사는 2027. 1. 15.(금) 공연예술센터(동숭동·대학로), 문예창작·회화·디지털공예·패션디자인(주·야)·시각&실내디자인·미디어디자인전공 실기고사는 2027. 1. 21.(목) 본교(월곡동)에서 본다. 최초합격자 발표는 2027. 2. 5.(금) 15:00 입학처 홈페이지, 최초합격자 등록은 2. 5.(금) ~ 2. 11.(목)(하나은행 가상계좌 이체), 충원합격자 발표 및 등록은 2. 12.(금) ~ 2. 18.(목) 18:00, 최종 등록마감은 2. 19.(금)이다. 일정은 학교 사정으로 바뀔 수 있고 바뀌면 입학처 홈페이지(ipsi.dongduk.ac.kr)에 공지한다."
+    },
+    {
+      "key": "eligibility-general",
+      "heading": "일반편입 지원자격",
+      "pageStart": 6,
+      "pageEnd": 6,
+      "content": "국내·외 정규 4년제 대학(방송통신대·산업대·사이버대 포함)에서 2학년 또는 4학기 이상 수료(예정)하고 전적대학의 2학년 수료기준 학점을 이수(예정)한 사람, 국내 2·3년제 전문대학 졸업(예정)자, 교육부 지정 전문대학 4년제 간호학 과정을 2학년(4학기) 이상 수료(예정)하고 65학점 이상 취득(예정)한 사람, 학점은행제 학사학위과정 70학점 이상 취득(예정)자·전문학사 이상 학위 취득(예정)자·독학사 취득(예정)자, 교육부 지정 각종학교(4년제)에서 2학년 이상 수료(예정)한 사람이 지원할 수 있다. 국외 2·3년제 대학 졸업(예정)자는 지원할 수 없다. '예정'은 2027년 2월까지 요건을 채울 예정이라는 뜻이고, 계절학기는 학기 수에는 넣지 않지만 학점에는 포함한다. 학점은행제 학점은 국가평생교육진흥원 학점인정 절차가 끝난 경우만 인정한다. 학적조회에서 전적대학 2학년 수료학점을 채우지 못해 합격이 취소되는 사례가 있으니 수료요건을 꼭 확인해야 한다."
+    },
+    {
+      "key": "eligibility-bachelor",
+      "heading": "학사편입 지원자격",
+      "pageStart": 12,
+      "pageEnd": 12,
+      "content": "국내·외 정규 4년제 대학 졸업(예정)자로 학사학위 취득(예정)자(방송통신대·산업대·사이버대 포함), 국내 전문대학 학사학위 전공심화과정 학위 취득(예정)자, 독학사·학점은행제 학사학위 취득(예정)자, 법령상 동등 이상 자격자가 지원할 수 있다. 학위취득 요건을 갖췄어도 국가평생교육진흥원에 학위신청을 하지 않았으면 지원할 수 없다. 학사편입은 영어 필답 100%, 실기 100%, 약학 필답 80%·공인영어 10%·전적대학 10% 중 모집단위 유형대로 뽑고 가산점은 반영하지 않는다. 총점 순으로 모집단위별 인원을 뽑고, 미등록 결원은 같은 모집단위에서 충원하며 충원 대상자가 없으면 같은 주요 선발 유형(영어 필답 또는 실기)에서, 그래도 결원이 남으면 다른 선발 유형에서 충원한다(약학과 제외)."
+    },
+    {
+      "key": "eligibility-special",
+      "heading": "정원 외 특별전형 지원자격(농어촌·기회균등·특성화고교·고졸재직자)",
+      "pageStart": 7,
+      "pageEnd": 9,
+      "content": "모든 정원 외 특별전형은 일반편입 지원자격을 갖추고, 전적대학 신입학 때 같은 정원 외 전형으로 입학했거나 동덕여대 해당 전형 신입학 자격을 갖춰야 한다. 농어촌학생은 중·고 6년(부모 거주 포함) 또는 초·중·고 12년(본인 거주) 농어촌 요건이 필요하고 검정고시·특수목적고(과학고·국제고·예술고·외국어고·체육고·마이스터고) 출신은 지원할 수 없다. 기회균등은 기초생활수급자·차상위계층·한부모가족 지원 대상자가 지원한다. 특성화고교는 특성화고 출신 학과와 지원 전공이 동일계열(경영융합학부, 컴퓨터학·정보통계학전공 기준학과)이어야 하고, 기준학과가 아니면 관련 전문교과 30단위 이상 이수 시 동일계열 확인서[양식3]로 심의받는다(마이스터고·종합고 보통과·대안학교·평생교육시설 졸업자 불가). 농어촌·기회균등·특성화고교는 일반편입과 같이 영어 필답 100% 또는 실기 100%로 뽑는다. 특성화고 등 고졸재직자는 특성화고·산업수요 맞춤형고 등을 졸업하고 2027. 3. 1. 기준 산업체 근무(영업)기간이 통산 3년(1,095일) 이상이며 원서접수 시작일과 2027. 3. 1. 모두 재직 중이어야 한다(3. 1.에 휴직 중이면 입학 취소). 고졸재직자는 서류평가 40%와 전적대학 성적 60%로 뽑고 서류평가가 60점 미만이면 불합격이며, 학업계획서(진학동기·학업·진로 계획 각 500자 이내)를 원서접수 때 온라인으로 입력한다."
+    },
+    {
+      "key": "eligibility-overseas",
+      "heading": "재외국민과 외국인·전 교육과정 국외이수자·북한이탈주민 편입",
+      "pageStart": 10,
+      "pageEnd": 11,
+      "content": "일반편입 지원자격을 갖추고 전적대학 신입학 때 해당 정원 외 전형으로 입학했거나 동덕여대 해당 신입학 자격을 갖춘 사람이 지원한다. 재외국민과 외국인(입학정원 2% 이내)은 부모가 통산 3년 이상 국외근무하는 동안 고교 1개 학년 포함 중·고 3개 학년 이상을 국외에서 이수해야 하고, 학생은 매년 3/4 이상, 부모는 2/3 이상 국외에 체류해야 한다. 전 교육과정 국외이수자는 국외에서 초·중·고 12년을 모두 이수한 사람(외국인은 TOPIK 3급, 예체능 2급 이상)이고, 북한이탈주민은 고졸 학력 인정자(고졸 검정고시 포함)다. 자격 기준시점은 2027. 2. 28.이다. 영어 필답 100% 또는 실기 100%로 뽑고, 전 교육과정 국외이수자·북한이탈주민 편입은 약학과와 야간전공을 뽑지 않는다. 2027학년도 재외국민과 외국인 모집인원은 실용음악전공 1명이고, 전 교육과정 국외이수자·북한이탈주민은 정원 제한이 없다."
+    },
+    {
+      "key": "selection-methods",
+      "heading": "전형요소 및 선발방법",
+      "pageStart": 6,
+      "pageEnd": 12,
+      "content": "영어 필답고사 유형은 영어 필답 100%, 실기고사 유형은 실기 100%, 약학 필답고사 유형(약학과)은 약학 필답 80% + 공인영어 10% + 전적대학 성적 10%, 서류평가 유형(고졸재직자)은 서류평가 40% + 전적대학 성적 60%다. 전형총점은 1,000점이다. 면접은 없고, 영어 필답 유형은 전적대학 성적과 공인영어를 반영하지 않는다. 모집단위별 인원 안에서 성적순으로 뽑는다. 지원자격 미충족, 약학 필답 한 과목 또는 실기 한 종목이라도 결시, 실기 평균 60점 미만(100점 만점), 서류평가 60점 미만(고졸재직자), 입학사정회에서 학력수준 미달로 판단한 경우는 불합격이다."
+    },
+    {
+      "key": "english-exam",
+      "heading": "영어 필답고사",
+      "pageStart": 15,
+      "pageEnd": 15,
+      "content": "영어 필답고사는 인문대학·사회과학대학·경영대학·자연정보과학대학·문화지식융합대학과 큐레이터학전공(문예창작전공·체육학전공 제외) 지원자가 본다. 시험과목은 영어, 객관식 5지선다형 40문항(문항별 배점 상이), 고사시간 60분이다. 2027. 1. 18.(월) 본교(월곡동)에서 보며 입실장소·시간은 1. 12.(화) 17:00 홈페이지 안내. 수학 시험은 없다. 동점자는 독해영역 총득점, 논리영역 총득점, 4점 배점 문항 총득점, 3점 배점 문항 총득점, 전적대학 성적 순으로 가린다."
+    },
+    {
+      "key": "bonus",
+      "heading": "가산점(국사학·일어일본학·중어중국학전공)",
+      "pageStart": 14,
+      "pageEnd": 14,
+      "content": "각 전형의 국사학전공은 한국사능력검정시험(1급 10점, 2급 7점), 일어일본학전공은 JLPT(N1 10점, N2 7점, N3 4점, N4 1점, N5 0점), 중어중국학전공은 HSK(6급 10점, 5급 7점, 4급 4점, 3급 1점) 성적을 가산점으로 반영한다(학사편입 제외). 2024. 12. 14. 이후 응시해 취득한 성적만 인정하고, 10점 만점 가산점을 100점 만점으로 환산해 전형총점 1,000점에 더한다(영어 필답과 가산점 만점이면 1,100점). 해당 지원자는 가산점 성적증명서를 서류제출 기간에 올린다."
+    },
+    {
+      "key": "pharmacy",
+      "heading": "약학과(약학 필답고사·공인영어)",
+      "pageStart": 13,
+      "pageEnd": 15,
+      "content": "약학과는 일반편입 3명, 학사편입 1명을 약학 필답고사 80%, 공인영어 10%, 전적대학 성적 10%로 뽑는다. 약학 필답고사는 화학(일반화학·유기화학 전 영역) 50%와 생물(일반생물 전 영역) 50%, 과목별 25문항(총 50문항, 배점 동일) 객관식 5지선다형, 과목별 50분(총 100분)이고 2027. 1. 18.(월) 본교에서 본다. 공인영어는 TOEIC·TOEFL(iBT)·TEPS를 100점 만점 배점기준표로 환산한다(100점은 TOEFL 120·TEPS 587~600·TOEIC 990, 90점은 TOEFL 110·TEPS 412~427·TOEIC 940, 80점은 TOEFL 100·TEPS 345~347·TOEIC 865, 최저 29점은 TOEFL 49 이하·TEPS 186 이하·TOEIC 465 이하). 2025. 3. 1. 이후 응시해 제출서류 마감일까지 취득한 성적만 인정하고, TOEIC은 국내 정기시험만(발급번호·QR코드 필수), TOEFL은 My Best Scores를 인정하지 않는다. 성적이 둘 이상이면 가장 높은 환산점수만, 같으면 TOEFL·TEPS·TOEIC 순으로 반영한다. 동점자는 화학, 생물, 공인영어, 총취득학점, 전적대학 성적 순. 약학 필답 한 과목이라도 결시하면 불합격이다. 약사법 제5조 결격사유가 없어야 하고, 3학년으로 편입해도 약학과 1·2학년 전공과목을 이수해야 해 재학 연한이 늘 수 있다. 전형료 150,000원."
+    },
+    {
+      "key": "practical-exam",
+      "heading": "실기고사 내용",
+      "pageStart": 15,
+      "pageEnd": 16,
+      "content": "문예창작전공은 작문(운문 또는 산문) 60분, 회화전공은 서양화 인물수채화(수채화물감, 켄트지 2절지, 사진제시, 이젤에서 실시) 4시간, 디지털공예전공은 기초디자인(켄트지 4절지, 입체적 첨가형식 재료 불허) 4시간, 패션디자인전공(주·야)은 패션일러스트레이션(켄트지 4절지, 오브제·화기 사용금지) 3시간 30분, 시각&실내디자인전공은 시각디자인(시각매체디자인)·실내디자인(공간 설계 도면 및 투시도) 중 택1 4시간, 미디어디자인전공은 일러스트레이션(켄트지 4절지) 3시간 30분이다. 실기용지 외 재료는 수험생이 준비한다. 방송연예전공(주·야)은 연기 및 특기 2분 이내(선택 작품 대사연기와 특기)와 질의응답 1분 이내를 보며 MR·AR 등 음향 사용 불가, 신발 벗고 검은색 연습복, 컬러렌즈·메이크업·액세서리 금지다. 실용음악전공은 보컬(자유곡 2곡 4분 이내, 가요 1곡 필수, 간단한 코드 초견 건반화성학 포함) 또는 기악(자유곡 2곡 4분 이내, 피아노·앰프·드럼 외 악기 지참) 중 택1이고 자작곡도 된다(장르: 가요·팝송·Blues·Jazz). 실기는 100% 반영하고 평균 60점 미만이면 불합격이다. 동점자는 전적대학 성적, 총취득학점 순. 방송연예·실용음악은 2027. 1. 15.(금) 공연예술센터(대학로), 나머지는 1. 21.(목) 본교에서 본다."
+    },
+    {
+      "key": "documents",
+      "heading": "제출서류",
+      "pageStart": 17,
+      "pageEnd": 22,
+      "content": "모든 서류는 2026. 12. 14.(월) 11:00 ~ 12. 22.(화) 18:00 원서접수 사이트(uwayapply.com)에 PDF로 업로드한다. 공통으로 성적증명서(전 학년 취득학점, 평균평점, 100점 만점 환산점수 기재)를 내고, 일반편입은 수료(예정)증명서(없으면 재학·휴학·재적증명서와 본교 수료예정확인서[양식4]) 또는 졸업(예정)·학위증명서를, 학사편입은 졸업(예정) 또는 학위수여(예정)증명서를 낸다. 약학과는 공인영어 성적증명서, 국사학·일어일본학·중어중국학전공은 가산점 성적증명서를 더 낸다. 국외대학 서류는 영사확인 또는 아포스티유가 필요하다. 별도 기준일이 없는 서류는 접수 마감일 기준 1개월 이내 발급분이어야 하고, 기회균등 서류는 원서접수 시작일 이후 발급분만 인정한다. 기한 내 업로드하지 않으면 지원자격 미달로 불합격이다. 최종 등록자는 업로드한 모든 서류 원본(졸업·수료 예정자는 최종 증명서와 성적증명서)을 2027. 2. 24.(수) 18:00까지 입학처에 도착하도록 등기우편 또는 방문으로 낸다(서울시 성북구 화랑로13길 60 동덕여자대학교 입학처 편입학 담당자)."
+    },
+    {
+      "key": "fee",
+      "heading": "전형료",
+      "pageStart": 24,
+      "pageEnd": 24,
+      "content": "전형료는 일반·농어촌·기회균등·특성화고교·고졸재직자·학사편입 모두 영어 필답고사 80,000원, 서류평가 50,000원, 실기고사 100,000원, 약학 필답고사 150,000원이다. 재외국민과 외국인(전 교육과정 국외이수자 포함)은 영어 필답 100,000원, 실기 120,000원, 북한이탈주민은 50,000원이다(인터넷 접수 수수료 4,500원 포함). 과납, 대학 귀책, 천재지변, 입원·사망으로 응시하지 못한 경우만 수수료를 뺀 금액을 환불하고 지원 포기·자격 미달·결시 등 개인 사유는 환불하지 않는다. 전형 수입·지출 잔액은 2027년 4월에 비례 반환할 예정이다."
+    },
+    {
+      "key": "applicant-notes",
+      "heading": "지원자 유의사항",
+      "pageStart": 21,
+      "pageEnd": 22,
+      "content": "1개 전형, 1개 모집단위만 지원할 수 있고, 전형료 결제와 원서접수 완료 후에는 변경·취소할 수 없다. 전적대학 성적은 100점 만점 환산점수와 평균평점을 성적증명서 그대로 입력하며, 전적대학이 둘 이상이면 최종학교 성적증명서 기준이다. 필답·실기고사에는 수험표와 신분증을 지참해야 하고 전자통신기기는 소지할 수 없다. 지정된 입실시간은 바꿀 수 없고 다른 대학 고사일과 겹쳐도 환불되지 않는다. 고사·평가 결과는 공개하지 않는다. AI를 활용한 부정행위가 적발되면 해당 고사를 무효 처리하고 형사 고발될 수 있다. 합격·등록 후라도 학력조회로 지원자격 미달이 확인되면 입학을 취소한다."
+    },
+    {
+      "key": "registration",
+      "heading": "합격자 발표·등록·등록포기",
+      "pageStart": 25,
+      "pageEnd": 26,
+      "content": "최초합격자는 2027. 2. 5.(금) 15:00 입학처 홈페이지에서 발표하고(개별 통보 없음), 등록은 2. 5.(금) ~ 2. 11.(목) 하나은행 가상계좌 이체로 한다. 충원합격자는 2. 12.(금) ~ 2. 18.(목) 18:00 홈페이지 또는 전화로 발표하며 저녁·심야·주말에도 발표될 수 있고 통화는 녹취한다. 최종 충원합격자 발표 마감은 2. 18.(목) 18:00, 최종 등록마감은 2. 19.(금)이다. 등록포기(환불)는 2. 12.(금) ~ 2. 18.(목) 18:00 입학처 홈페이지에서 신청하고 입학관리팀(02-940-4047~9)에 전화로 알려야 하며, 다른 대학 등록을 포기하지 않으면 이중등록으로 입학이 취소된다."
+    },
+    {
+      "key": "contact",
+      "heading": "문의처",
+      "pageStart": 28,
+      "pageEnd": 28,
+      "content": "입학관리팀(입학상담·등록) 02-940-4047~9, 팩스 02-940-4180, 서울시 성북구 화랑로13길 60(하월곡동) 동덕여자대학교 본관 1층, 입학처 홈페이지 ipsi.dongduk.ac.kr. 학사지원팀 02-940-4037~8, 학생지원팀(장학금·학자금대출) 02-940-4057, 4059."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "english-written",
+      "scopeType": "category",
+      "scopeValue": "영어 필답고사 유형 모집단위(인문대학·사회과학대학·경영대학·자연정보과학대학·문화지식융합대학과 예술대학 큐레이터학전공, 문예창작전공·체육학전공 제외)",
+      "transferTypes": [
+        "일반편입학",
+        "학사편입학",
+        "농어촌학생 편입학",
+        "기회균등 편입학",
+        "특성화고교 편입학",
+        "재외국민과 외국인 편입학"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 60,
+      "questionCount": 40,
+      "examFormat": "객관식 5지선다형 영어 40문항(문항별 배점 상이), 2027. 1. 18.(월) 본교(월곡동)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        6,
+        7,
+        12,
+        14,
+        15
+      ],
+      "notes": "단계 없이 영어 필답고사 100%로 모집단위별 인원 안에서 성적순으로 뽑는다. 수학 시험·면접·전적대학 성적·공인영어는 반영하지 않는다(2026학년도의 공인영어 100% 유형을 2027학년도부터 영어 필답으로 바꿈). 국사학·일어일본학·중어중국학전공은 가산점 10점(100점 환산)을 더한다(학사편입 제외). 동점자는 독해영역, 논리영역, 4점 문항, 3점 문항 총득점, 전적대학 성적 순. 전형료 80,000원(재외국민과 외국인 100,000원).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "noStageSelection": true,
+        "tracks": [
+          "인문",
+          "자연"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "subjectWeights": {
+          "영어": 100
+        }
+      }
+    },
+    {
+      "key": "bonus-majors",
+      "scopeType": "major",
+      "scopeValue": "국사학전공·일어일본학전공·중어중국학전공",
+      "transferTypes": [
+        "일반편입학",
+        "정원 외 특별전형 편입학"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": 60,
+      "questionCount": 40,
+      "examFormat": "객관식 5지선다형 영어 40문항, 2027. 1. 18.(월) 본교(월곡동)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        3,
+        6,
+        14
+      ],
+      "notes": "영어 필답 100%(1,000점)에 가산점(10점 만점을 100점으로 환산)을 더한다. 국사학전공 한국사능력검정시험 1급 10점·2급 7점, 일어일본학전공 JLPT N1 10점·N2 7점·N3 4점·N4 1점·N5 0점, 중어중국학전공 HSK 6급 10점·5급 7점·4급 4점·3급 1점. 2024. 12. 14. 이후 응시 성적만 인정하고 학사편입에는 가산점이 없다. 2027 모집인원은 국사학 일반 1명, 일어일본학 일반 1명·학사 1명, 중어중국학 일반 1명·학사 1명.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "noStageSelection": true,
+        "tracks": [
+          "인문"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "subjectWeights": {
+          "영어": 100
+        },
+        "bonusPoints": {
+          "국사학전공": "한국사능력검정시험 1급 10점, 2급 7점",
+          "일어일본학전공": "JLPT N1 10점, N2 7점, N3 4점, N4 1점, N5 0점",
+          "중어중국학전공": "HSK 6급 10점, 5급 7점, 4급 4점, 3급 1점"
+        }
+      }
+    },
+    {
+      "key": "pharmacy",
+      "scopeType": "major",
+      "scopeValue": "약학대학 약학과",
+      "transferTypes": [
+        "일반편입학",
+        "학사편입학"
+      ],
+      "writtenSubjects": [
+        "화학",
+        "생물"
+      ],
+      "examMinutes": 100,
+      "questionCount": 50,
+      "examFormat": "화학 25문항·생물 25문항(과목별 50분), 객관식 5지선다형, 문항별 배점 동일, 2027. 1. 18.(월) 본교(월곡동)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 80,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        6,
+        12,
+        13,
+        14,
+        15
+      ],
+      "notes": "단계 없이 약학 필답고사 80%(화학 50%·생물 50%, 화학은 일반화학·유기화학, 생물은 일반생물 전 영역), 공인영어 10%(TOEIC·TOEFL iBT·TEPS 100점 만점 환산, 2025. 3. 1. 이후 응시), 전적대학 성적 10%를 합산한다. 한 과목이라도 결시하면 불합격. 동점자는 화학, 생물, 공인영어, 총취득학점, 전적대학 성적 순. 일반편입 3명·학사편입 1명, 전형료 150,000원. 전 교육과정 국외이수자·북한이탈주민 편입으로는 뽑지 않는다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "noStageSelection": true,
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "화학": 50,
+          "생물": 50
+        },
+        "finalPriorUniversityWeight": 10,
+        "finalLanguageWeight": 10,
+        "englishTest": {
+          "role": "weighted",
+          "stage": "single",
+          "weight": 10,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL(iBT)",
+            "TEPS",
+            "TOEIC"
+          ],
+          "sourcePages": [
+            13,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "key": "creative-writing",
+      "scopeType": "major",
+      "scopeValue": "인문대학 문예창작전공",
+      "transferTypes": [
+        "일반편입학",
+        "농어촌학생 편입학",
+        "기회균등 편입학"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "실기고사 100%: 작문(운문 또는 산문) 60분, 2027. 1. 21.(목) 본교(월곡동)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": 100,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        5,
+        6,
+        15
+      ],
+      "notes": "단계 없이 실기 100%로 뽑고 실기 평균 60점 미만은 불합격이다. 영어 필답은 보지 않는다. 일반편입 2명, 농어촌학생 1명, 기회균등 1명(학사편입 없음). 동점자는 전적대학 성적, 총취득학점 순. 전형료 100,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "noStageSelection": true,
+        "tracks": [
+          "인문",
+          "예체능"
+        ],
+        "englishTest": {
+          "role": "none"
+        }
+      }
+    },
+    {
+      "key": "art-design",
+      "scopeType": "college",
+      "scopeValue": "예술대학 회화전공·디지털공예전공, 디자인이노베이션대학 패션디자인전공(주·야)·시각&실내디자인전공·미디어디자인전공",
+      "transferTypes": [
+        "일반편입학",
+        "학사편입학"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "실기고사 100%: 회화 서양화 인물수채화 4시간, 디지털공예 기초디자인 4시간, 패션디자인 패션일러스트레이션 3시간 30분, 시각&실내디자인 시각매체디자인·공간과 표현 중 택1 4시간, 미디어디자인 일러스트레이션 3시간 30분, 2027. 1. 21.(목) 본교(월곡동)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": 100,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        3,
+        4,
+        15,
+        16
+      ],
+      "notes": "단계 없이 실기 100%로 뽑고 실기 평균 60점 미만 또는 한 종목이라도 결시하면 불합격이다. 2027학년도 회화전공은 한국화를 뽑지 않고, 디지털공예 실기는 색채정밀묘사에서 기초디자인으로 바뀌었다. 실기용지 외 재료는 수험생이 준비하고 화기 사용은 금지된다. 동점자는 전적대학 성적, 총취득학점 순. 전형료 100,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "noStageSelection": true,
+        "tracks": [
+          "예체능"
+        ],
+        "englishTest": {
+          "role": "none"
+        }
+      }
+    },
+    {
+      "key": "performing-arts",
+      "scopeType": "college",
+      "scopeValue": "공연예술대학 방송연예전공(주·야)·실용음악전공",
+      "transferTypes": [
+        "일반편입학",
+        "학사편입학",
+        "재외국민과 외국인 편입학"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "실기고사 100%: 방송연예 연기 및 특기 2분 이내 + 질의응답 1분 이내, 실용음악 보컬 또는 기악 자유곡 2곡 4분 이내, 2027. 1. 15.(금) 공연예술센터(동숭동·대학로)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": null,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": 100,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        4,
+        5,
+        16
+      ],
+      "notes": "단계 없이 실기 100%로 뽑고 평균 60점 미만이면 불합격이다. 방송연예는 음향 사용 불가, 검은색 연습복, 메이크업·액세서리 금지. 실용음악은 보컬(가요 1곡 필수, 간단한 코드 초견 포함)·기악 중 택1이고 보컬·악기 구분 없이 성적순으로 뽑는다. 일반편입 방송연예 3명·실용음악 3명, 학사편입 방송연예·방송연예(야)·실용음악 각 1명, 재외국민과 외국인 실용음악 1명. 무용·모델전공은 모집하지 않는다. 전형료 100,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "noStageSelection": true,
+        "tracks": [
+          "예체능"
+        ],
+        "englishTest": {
+          "role": "none"
+        }
+      }
+    },
+    {
+      "key": "employee-documents",
+      "scopeType": "college",
+      "scopeValue": "미래인재융합대학 세무회계학전공(야)·금융융합경영학전공(야)",
+      "transferTypes": [
+        "특성화고 등 고졸재직자 편입학"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "서류평가 40% + 전적대학 성적 60%(필기·실기 없음)",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": null,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "englishToeicMin": null,
+      "englishTepsMin": null,
+      "englishToeflIbtMin": null,
+      "englishScoreValidFrom": null,
+      "englishScoreValidThrough": null,
+      "sourcePages": [
+        5,
+        9,
+        19
+      ],
+      "notes": "단계 없이 서류평가 40%와 전적대학 성적 60%를 합산하고 서류평가가 60점 미만이면 불합격이다. 특성화고 등을 졸업하고 2027. 3. 1. 기준 산업체 재직 통산 3년(1,095일) 이상, 원서접수 시작일과 3. 1. 모두 재직 중이어야 한다. 학업계획서(진학동기·학업·진로 계획 각 500자 이내)를 온라인 입력. 세무회계학전공(야) 5명, 금융융합경영학전공(야) 10명. 동점자는 서류평가, 총취득학점, 전적대학 성적 순. 전형료 50,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "noStageSelection": true,
+        "tracks": [
+          "인문"
+        ],
+        "englishTest": {
+          "role": "none"
+        },
+        "finalPriorUniversityWeight": 60
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application",
+      "audience": "전 전형 지원자",
+      "label": "원서접수",
+      "startsAt": "2026-12-14T11:00:00+09:00",
+      "endsAt": "2026-12-18T18:00:00+09:00",
+      "startsOn": "2026-12-14",
+      "endsOn": "2026-12-18",
+      "displayText": "2026. 12. 14.(월) 11:00 ~ 12. 18.(금) 18:00",
+      "details": "유웨이어플라이(uwayapply.com) 인터넷 접수. 결제 후 변경·취소 불가.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "documents",
+      "audience": "전 전형 지원자",
+      "label": "서류제출(온라인 업로드)",
+      "startsAt": "2026-12-14T11:00:00+09:00",
+      "endsAt": "2026-12-22T18:00:00+09:00",
+      "startsOn": "2026-12-14",
+      "endsOn": "2026-12-22",
+      "displayText": "2026. 12. 14.(월) 11:00 ~ 12. 22.(화) 18:00",
+      "details": "원서접수 사이트에 PDF 업로드만 받고 마감 후 업로드 불가. 기한 내 미제출 시 지원자격 미달로 불합격.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "exam-room-notice",
+      "audience": "영어·약학 필답고사 및 실기고사 응시자",
+      "label": "입실장소·입실시간 공지",
+      "startsAt": "2027-01-12T17:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-01-12",
+      "endsOn": "2027-01-12",
+      "displayText": "2027. 1. 12.(화) 17:00",
+      "details": "입학처 홈페이지 안내, 개별 통보 없음.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "practical-performing",
+      "audience": "방송연예전공(주·야)·실용음악전공 지원자",
+      "label": "실기고사(방송연예·실용음악)",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-15",
+      "endsOn": "2027-01-15",
+      "displayText": "2027. 1. 15.(금)",
+      "details": "동덕여자대학교 공연예술센터(동숭동·대학로). 개별 입실시간은 1. 12. 공지.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "written-exam",
+      "audience": "영어 필답고사 유형 모집단위와 약학과 지원자",
+      "label": "필답고사(영어·약학)",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-18",
+      "endsOn": "2027-01-18",
+      "displayText": "2027. 1. 18.(월)",
+      "details": "동덕여자대학교 본교(월곡동). 영어 40문항 60분, 약학 화학·생물 각 25문항 과목별 50분. 입실시간은 1. 12. 공지.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "practical-art",
+      "audience": "문예창작·회화·디지털공예·패션디자인(주·야)·시각&실내디자인·미디어디자인전공 지원자",
+      "label": "실기고사(문예창작·미술·디자인)",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-21",
+      "endsOn": "2027-01-21",
+      "displayText": "2027. 1. 21.(목)",
+      "details": "동덕여자대학교 본교(월곡동). 개별 입실시간은 1. 12. 공지.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "results",
+      "audience": "전 전형 지원자",
+      "label": "최초합격자 발표",
+      "startsAt": "2027-02-05T15:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-05",
+      "endsOn": "2027-02-05",
+      "displayText": "2027. 2. 5.(금) 15:00",
+      "details": "입학처 홈페이지(ipsi.dongduk.ac.kr), 개별 통보 없음.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "registration",
+      "audience": "최초합격자",
+      "label": "최초합격자 등록",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-02-05",
+      "endsOn": "2027-02-11",
+      "displayText": "2027. 2. 5.(금) ~ 2. 11.(목)",
+      "details": "하나은행 가상계좌 계좌이체.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional",
+      "audience": "충원합격자",
+      "label": "충원합격자 발표 및 등록",
+      "startsAt": null,
+      "endsAt": "2027-02-18T18:00:00+09:00",
+      "startsOn": "2027-02-12",
+      "endsOn": "2027-02-18",
+      "displayText": "2027. 2. 12.(금) ~ 2. 18.(목) 18:00",
+      "details": "입학처 홈페이지 온라인 발표 또는 유선통보(저녁·심야·주말 발표 가능, 통화 녹취).",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "refund",
+      "audience": "등록 후 포기하려는 합격자",
+      "label": "등록포기(환불) 신청",
+      "startsAt": null,
+      "endsAt": "2027-02-18T18:00:00+09:00",
+      "startsOn": "2027-02-12",
+      "endsOn": "2027-02-18",
+      "displayText": "2027. 2. 12.(금) ~ 2. 18.(목) 18:00",
+      "details": "입학처 홈페이지에서 신청하고 입학관리팀(02-940-4047~9)에 전화로 알린다.",
+      "sourcePage": 26,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "final-registration",
+      "audience": "충원합격자",
+      "label": "최종 등록마감",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-02-19",
+      "endsOn": "2027-02-19",
+      "displayText": "2027. 2. 19.(금)",
+      "details": "최종 충원합격자 등록 마감.",
+      "sourcePage": 4,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "original-documents",
+      "audience": "최종 등록자",
+      "label": "합격자 원본서류 제출 마감",
+      "startsAt": null,
+      "endsAt": "2027-02-24T18:00:00+09:00",
+      "startsOn": "2027-02-24",
+      "endsOn": "2027-02-24",
+      "displayText": "2027. 2. 24.(수) 18:00까지 도착",
+      "details": "업로드한 모든 서류 원본(졸업·수료 예정자는 최종 증명서·성적증명서)을 등기우편 또는 방문으로 입학처에 제출.",
+      "sourcePage": 21,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "college": "인문대학",
+      "category": "인문",
+      "major": "국어국문학전공",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "specialQuotas": {
+          "기회균등": 1
+        },
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "인문대학",
+      "category": "인문",
+      "major": "국사학전공",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "bonus": "한국사능력검정시험 1급 10점, 2급 7점(2024. 12. 14. 이후 응시 성적, 10점 만점을 100점으로 환산해 전형총점 1,000점에 더함, 학사편입 제외)",
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "인문대학",
+      "category": "인문",
+      "major": "문예창작전공",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "practicalExam": "작문(운문 또는 산문), 60분",
+        "practicalExamDate": "2027. 1. 21.(목) 본교(월곡동)",
+        "specialQuotas": {
+          "농어촌학생": 1,
+          "기회균등": 1
+        },
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음",
+        "note": "인문대학에서 유일하게 영어 필답 대신 실기고사(작문)로 뽑는다. 학사편입은 없다."
+      }
+    },
+    {
+      "college": "인문대학",
+      "category": "인문",
+      "major": "영어전공",
+      "general": 3,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "인문대학",
+      "category": "인문",
+      "major": "일어일본학전공",
+      "general": 1,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "bonus": "JLPT N1 10점, N2 7점, N3 4점, N4 1점, N5 0점(2024. 12. 14. 이후 응시 성적, 10점 만점을 100점으로 환산해 전형총점 1,000점에 더함, 학사편입 제외)",
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "인문대학",
+      "category": "인문",
+      "major": "유러피언스터디즈전공",
+      "general": 1,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "인문대학",
+      "category": "인문",
+      "major": "중어중국학전공",
+      "general": 1,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "bonus": "HSK 6급 10점, 5급 7점, 4급 4점, 3급 1점(2024. 12. 14. 이후 응시 성적, 10점 만점을 100점으로 환산해 전형총점 1,000점에 더함, 학사편입 제외)",
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "문헌정보학전공",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "사회복지학전공",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "specialQuotas": {
+          "기회균등": 1
+        },
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "아동학전공",
+      "general": 1,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "경영대학",
+      "category": "인문",
+      "major": "경영융합학부",
+      "general": 4,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "specialQuotas": {
+          "농어촌학생": 2,
+          "특성화고교": 2
+        },
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "자연정보과학대학",
+      "category": "자연",
+      "major": "식품영양학전공",
+      "general": 1,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "자연정보과학대학",
+      "category": "자연",
+      "major": "보건관리학전공",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "자연정보과학대학",
+      "category": "자연",
+      "major": "응용화학전공",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "specialQuotas": {
+          "농어촌학생": 1
+        },
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "자연정보과학대학",
+      "category": "자연",
+      "major": "화장품학전공",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "자연정보과학대학",
+      "category": "자연",
+      "major": "컴퓨터학전공",
+      "general": 4,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "specialQuotas": {
+          "특성화고교": 1
+        },
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "자연정보과학대학",
+      "category": "자연",
+      "major": "정보통계학전공",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "specialQuotas": {
+          "기회균등": 1,
+          "특성화고교": 2
+        },
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "자연정보과학대학",
+      "category": "예체능",
+      "major": "체육학전공",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "note": "2027학년도 모집인원 표에 인원이 없다(모든 전형 모집 없음)."
+      }
+    },
+    {
+      "college": "약학대학",
+      "category": "자연",
+      "major": "약학과",
+      "general": 3,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "약학필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "화학",
+          "생물"
+        ],
+        "note": "약학 필답고사(화학 25문항·생물 25문항, 과목별 50분) 80%, 공인영어(TOEIC·TOEFL iBT·TEPS 환산) 10%, 전적대학 성적 10%. 약학대학 3학년으로 편입하지만 약학과 1·2학년 전공과목을 이수해야 해 재학 연한이 늘 수 있다."
+      }
+    },
+    {
+      "college": "예술대학",
+      "category": "예체능",
+      "major": "회화전공",
+      "general": 3,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "practicalExam": "서양화 인물수채화(수채화물감, 켄트지 2절지, 사진제시 출제, 이젤에서 실시), 4시간. 2027학년도는 한국화를 뽑지 않는다",
+        "practicalExamDate": "2027. 1. 21.(목) 본교(월곡동)",
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "예술대학",
+      "category": "예체능",
+      "major": "디지털공예전공",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "practicalExam": "기초디자인(재료 제한 없음, 입체적 첨가형식 재료 불허, 켄트지 4절지), 4시간",
+        "practicalExamDate": "2027. 1. 21.(목) 본교(월곡동)",
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "예술대학",
+      "category": "인문",
+      "major": "큐레이터학전공",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음",
+        "note": "예술대학 소속이지만 실기 없이 영어 필답고사로 뽑는다. 학사편입은 없다."
+      }
+    },
+    {
+      "college": "예술대학",
+      "category": "예체능",
+      "major": "피아노전공",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "note": "2027학년도 모집인원 표에 인원이 없다(모든 전형 모집 없음)."
+      }
+    },
+    {
+      "college": "예술대학",
+      "category": "예체능",
+      "major": "관현악전공",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "note": "2027학년도 모집인원 표에 인원이 없다(모든 전형 모집 없음)."
+      }
+    },
+    {
+      "college": "예술대학",
+      "category": "예체능",
+      "major": "성악전공",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "note": "2027학년도 모집인원 표에 인원이 없다(모든 전형 모집 없음)."
+      }
+    },
+    {
+      "college": "디자인이노베이션대학",
+      "category": "예체능",
+      "major": "패션디자인전공",
+      "general": 1,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "practicalExam": "패션일러스트레이션(켄트지 4절지, 오브제 사용금지), 3시간 30분",
+        "practicalExamDate": "2027. 1. 21.(목) 본교(월곡동)",
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "디자인이노베이션대학",
+      "category": "예체능",
+      "major": "시각&실내디자인전공",
+      "general": 1,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "practicalExam": "시각디자인(시각매체디자인)·실내디자인(공간과 표현: 도면 및 투시도) 중 택1, 켄트지 4절지, 4시간. 시각디자인·실내디자인 구분 없이 지원자 중 성적순으로 뽑는다",
+        "practicalExamDate": "2027. 1. 21.(목) 본교(월곡동)",
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "디자인이노베이션대학",
+      "category": "예체능",
+      "major": "미디어디자인전공",
+      "general": 1,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "practicalExam": "일러스트레이션(켄트지 4절지), 3시간 30분",
+        "practicalExamDate": "2027. 1. 21.(목) 본교(월곡동)",
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "디자인이노베이션대학",
+      "category": "예체능",
+      "major": "패션디자인전공(야)",
+      "general": 0,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "practicalExam": "패션일러스트레이션(켄트지 4절지, 오브제 사용금지), 3시간 30분",
+        "practicalExamDate": "2027. 1. 21.(목) 본교(월곡동)",
+        "note": "야간전공으로 일반편입 없이 학사편입 1명만 뽑는다. 실기고사는 주간 전공과 같다."
+      }
+    },
+    {
+      "college": "공연예술대학",
+      "category": "예체능",
+      "major": "방송연예전공",
+      "general": 3,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "practicalExam": "연기 및 특기(2분 이내)와 질의응답(1분 이내). 음향 사용 불가, 검은색 연습복, 메이크업·액세서리 금지",
+        "practicalExamDate": "2027. 1. 15.(금) 공연예술센터(동숭동·대학로)",
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "공연예술대학",
+      "category": "예체능",
+      "major": "실용음악전공",
+      "general": 3,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "practicalExam": "보컬(자유곡 2곡 4분 이내, 가요 1곡 필수, 건반화성학 간단한 코드 초견 포함) 또는 기악(자유곡 2곡 4분 이내) 중 택1, 자작곡 가능. 보컬·악기 구분 없이 지원자 중 성적순으로 뽑는다",
+        "practicalExamDate": "2027. 1. 15.(금) 공연예술센터(동숭동·대학로)",
+        "specialQuotas": {
+          "재외국민과 외국인": 1
+        },
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "공연예술대학",
+      "category": "예체능",
+      "major": "무용전공",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "note": "2027학년도 모집인원 표에 인원이 없다(모든 전형 모집 없음)."
+      }
+    },
+    {
+      "college": "공연예술대학",
+      "category": "예체능",
+      "major": "모델전공",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "note": "2027학년도 모집인원 표에 인원이 없다(모든 전형 모집 없음)."
+      }
+    },
+    {
+      "college": "공연예술대학",
+      "category": "예체능",
+      "major": "방송연예전공(야)",
+      "general": 0,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "실기고사",
+        "entryYear": 3,
+        "practicalExam": "연기 및 특기(2분 이내)와 질의응답(1분 이내). 음향 사용 불가, 검은색 연습복, 메이크업·액세서리 금지",
+        "practicalExamDate": "2027. 1. 15.(금) 공연예술센터(동숭동·대학로)",
+        "note": "야간전공으로 일반편입 없이 학사편입 1명만 뽑는다. 실기고사는 주간 전공과 같다."
+      }
+    },
+    {
+      "college": "문화지식융합대학",
+      "category": "인문",
+      "major": "커뮤니케이션콘텐츠전공",
+      "general": 3,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "문화지식융합대학",
+      "category": "자연",
+      "major": "HCI사이언스전공",
+      "general": 1,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "문화지식융합대학",
+      "category": "자연",
+      "major": "데이터사이언스전공",
+      "general": 23,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음",
+        "note": "일반편입 23명으로 동덕여대 편입 모집단위 중 가장 많다."
+      }
+    },
+    {
+      "college": "문화지식융합대학",
+      "category": "인문",
+      "major": "문화예술경영전공",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "문화지식융합대학",
+      "category": "인문",
+      "major": "글로벌MICE융합전공",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "문화지식융합대학",
+      "category": "인문",
+      "major": "앙트러프러너십전공",
+      "general": 1,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "영어필답",
+        "entryYear": 3,
+        "writtenSubjects": [
+          "영어"
+        ],
+        "overseasAllCurriculumQuota": "전 교육과정 국외이수자·북한이탈주민 편입은 정원제한 없음"
+      }
+    },
+    {
+      "college": "미래인재융합대학",
+      "category": "인문",
+      "major": "세무회계학전공(야)",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "서류평가",
+        "entryYear": 3,
+        "specialQuotas": {
+          "특성화고 등 고졸재직자": 5
+        },
+        "note": "금융회계학부 소속 야간전공. 일반·학사편입 없이 특성화고 등 고졸재직자 편입만 서류평가 40%와 전적대학 성적 60%로 뽑는다(모집인원 총괄표 계 행의 고졸재직자 합계는 5명으로 적혀 있어 행 합 15명과 다르다)."
+      }
+    },
+    {
+      "college": "미래인재융합대학",
+      "category": "인문",
+      "major": "금융융합경영학전공(야)",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 5,
+      "metadata": {
+        "selectionType": "서류평가",
+        "entryYear": 3,
+        "specialQuotas": {
+          "특성화고 등 고졸재직자": 10
+        },
+        "note": "금융회계학부 소속 야간전공. 일반·학사편입 없이 특성화고 등 고졸재직자 편입만 서류평가 40%와 전적대학 성적 60%로 뽑는다(모집인원 총괄표 계 행의 고졸재직자 합계는 5명으로 적혀 있어 행 합 15명과 다르다)."
+      }
+    }
+  ],
+  "validation": {
+    "expectedProgramRows": 42,
+    "expectedGeneralTotal": 85,
+    "expectedBachelorTotal": 30,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 7,
+    "expectedScheduleRows": 12,
+    "tablesChecked": [
+      "PDF 5페이지 모집인원 총괄표(220dpi 위·아래 반쪽 렌더링 육안 대조, 계 행 85·4·4·5·5·1·-·30, 고졸재직자 열만 행 합 15와 불일치)",
+      "PDF 3페이지 주요 변경사항(렌더링), 4페이지 전형일정 표(요일 검산)",
+      "PDF 13~14페이지 약학과 공인영어 배점기준표·가산점·동점자 기준, 15~16페이지 필답·실기고사 내용(렌더링), 24페이지 전형료"
+    ],
+    "notes": [
+      "PDF 텍스트 레이어 사용, 표는 렌더링으로 대조. 페이지 번호는 PDF 물리 페이지 기준(인쇄 쪽번호 + 2).",
+      "모집인원이 전혀 없는 체육학·피아노·관현악·성악·무용·모델전공은 general·bachelor 0 행으로 넣고 metadata.note에 '모집 없음'을 적었다.",
+      "고졸재직자 전용 야간전공 2개는 general·bachelor 0, metadata.specialQuotas에 인원을 넣었다."
+    ]
+  }
+}

@@ -1,0 +1,2134 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "고려대학교",
+    "campus": "서울",
+    "admissionYear": 2027,
+    "documentType": "최종 모집요강",
+    "title": "2027학년도 고려대학교 편입학 모집요강(서울캠퍼스)",
+    "sourceFile": "253961_2026112752_01.pdf",
+    "sourceUrl": null,
+    "sha256": "0e8eab0b76df63b06c07e117239426a0244d112ee2d9beb05642edea8b40e60c",
+    "fileSizeBytes": 353232,
+    "pageCount": 22,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-11-27T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "final",
+      "pdfCreatedOn": "2026-11-27",
+      "admissionsHomepage": "https://oku.korea.ac.kr",
+      "tableExtraction": "PyMuPDF get_text + 3·4·5·13·14쪽 렌더링 육안 대조, 모집인원 합계 행(일반 16·학사 76·군위탁 약간명)과 행 합계 대조, 일정 요일 검산",
+      "supersedes": "2027-korea-written-subjects-and-scope.verified.json (필기고사 과목·출제범위(안), 2026-06-26)",
+      "carriedOver": "최종 요강에 자연계 과목별 출제범위(참고도서)가 없어 6월 출제범위(안)의 수학·생명과학·물리·화학·지구과학·정보 범위를 scope-* 섹션으로 옮겼다(섹션 metadata.carriedOverFrom).",
+      "sourceErrata": [
+        "5쪽 고사 일정 표는 필기 시간대에 '14쪽 참고'라고 적었지만 14쪽에는 면접고사 안내만 있고 과목별 시험시간이 없다.",
+        "13쪽 전형요소 표는 '인문계, 자연계(의과대학 제외)'만 적고 예·체능 모집단위와 군위탁편입학의 반영비율을 따로 적지 않았다(2027학년도 예·체능 모집단위와 의과대학은 일반·학사편입 미선발).",
+        "18쪽 수강신청 확인서 서식에 '2학기(의과대학에 한함)' 항목이 있지만 의과대학은 2027학년도 일반·학사편입을 뽑지 않는다."
+      ],
+      "notice": "모집요강에 명시되지 않은 사항은 고려대학교 대학입학전형관리위원회가 정하는 바 또는 학칙에 따른다."
+    }
+  },
+  "sections": [
+    {
+      "key": "quota",
+      "heading": "모집단위 및 모집인원",
+      "pageStart": 3,
+      "pageEnd": 4,
+      "content": "2027학년도 고려대학교 서울캠퍼스 편입학 모집인원은 일반편입학 16명, 학사편입학 76명, 군위탁편입학 약간명이다(모두 3학년). 일반편입학은 첨단학과만 뽑아 공과대학 융합에너지공학과 3명, 정보대학 데이터과학과 1명·인공지능학과 9명, 스마트보안학부 3명이다. 모집하는 모집단위는 경영대학 학사 12명, 문과대학 국어국문학과 학사 2명, 문과대학 영어영문학과 학사 4명, 문과대학 중어중문학과 학사 1명, 생명과학대학 생명과학부 학사 3명, 생명과학대학 생명공학부 학사 4명, 생명과학대학 식품공학과 학사 1명, 생명과학대학 환경생태공학부 학사 2명, 정경대학 정치외교학과 학사 2명, 정경대학 경제학과 학사 5명, 공과대학 화공생명공학과 학사 3명, 공과대학 신소재공학부 학사 4명, 공과대학 건축사회환경공학부 학사 3명, 공과대학 건축학과 학사 1명, 공과대학 기계공학부 학사 5명, 공과대학 산업경영공학부 학사 1명, 공과대학 전기전자공학부 학사 8명, 공과대학 융합에너지공학과 일반 3명, 간호대학 학사 2명, 정보대학 컴퓨터학과 학사 4명, 정보대학 데이터과학과 일반 1명, 정보대학 인공지능학과 일반 9명, 보건과학대학 바이오의공학부 학사 3명, 보건과학대학 바이오시스템의과학부 학사 2명, 보건과학대학 보건환경융합과학부 학사 4명, 스마트보안학부 일반 3명이다. 표에 '-'로 적힌 철학과, 한국사학과, 사학과, 사회학과, 한문학과, 독어독문학과, 불어불문학과, 노어노문학과, 일어일문학과, 서어서문학과, 언어학과, 식품자원경제학과, 통계학과, 행정학과, 수학과, 물리학과, 화학과, 지구환경과학과, 공과대학, 의과대학, 교육학과, 국어교육과, 영어교육과, 지리교육과, 역사교육과, 가정교육과, 수학교육과, 체육교육과, 디자인조형학부, 국제학부, 글로벌한국융합학부, 미디어학부, 보건정책관리학부, 자유전공학부, 심리학부, 학부대학은 2027학년도 일반·학사편입을 뽑지 않는다. 군위탁편입학은 국방부 추천이 있는 경우에만 시행하며 모집단위별 약간명을 뽑는다. 의료인력전문학사(간호사 양성 관련학과 전문학사) 편입학은 모집하지 않는다. 건축학과는 5년 과정, 의과대학은 6년 과정이다. 모집단위의 신설·통합·분리·명칭변경 등으로 모집인원이 조정될 수 있어 최종 모집인원은 원서접수 때 확인해야 한다."
+    },
+    {
+      "key": "schedule-overview",
+      "heading": "전형 일정",
+      "pageStart": 5,
+      "pageEnd": 6,
+      "content": "원서접수 2026. 12. 1.(화) 10:00 ~ 12. 3.(목) 17:00. 필기 고사장 발표 12. 16.(수) 17:00. 필기고사 12. 19.(토), 오전 일반논술·사회논술, 오후 수학/과학. 1단계(필기) 합격자 발표 12. 29.(화) 17:00. 1단계 합격자만 학업계획서·온라인 서류 제출 2027. 1. 7.(목) 10:00 ~ 1. 8.(금) 17:00. 면접고사 2027. 1. 15.(금) 13:00까지 입실. 최초합격자 발표 2. 1.(월) 17:00, 등록 2. 2.(화) 10:00 ~ 2. 4.(목) 14:00. 1차 충원 발표 2. 5.(금) 10:00(등록 ~2. 10.(수) 14:00), 2차 충원 발표 2. 10.(수) 18:00(등록 ~2. 11.(목) 14:00), 3차 이후 충원은 2. 11.(목) 14:00 ~ 18:00 전화 통보. 등록 포기·환불 신청 2. 11.(목) 14:00까지. 최종합격자 원본서류 제출 2. 19.(금)까지."
+    },
+    {
+      "key": "application-notes",
+      "heading": "원서접수 유의사항",
+      "pageStart": 5,
+      "pageEnd": 5,
+      "content": "접수가 끝난 뒤에는 전형·모집단위 변경과 지원 취소를 할 수 없고 전형료도 돌려주지 않는다. 원서접수·온라인 서류 제출 기한이 지나면 입력·수정할 수 없다. 전형유형별로 하나의 모집단위만 고를 수 있다. 서울캠퍼스와 세종캠퍼스 간 이중지원은 가능하지만, 일반편입학과 학사편입학 간 이중지원은 불가능하다. 원서는 지원자 본인만 작성해야 한다. 주민등록번호·출신대학·연락처·환불계좌 등을 잘못 적어 생긴 불이익은 지원자 책임이다. 원서에는 최근 3개월 이내 촬영한 24KB 이하 증명사진이 필요하다."
+    },
+    {
+      "key": "eligibility",
+      "heading": "전형별 지원자격",
+      "pageStart": 9,
+      "pageEnd": 9,
+      "content": "전적 대학 학과(전공) 계열과 관계없이 지원할 수 있다. 일반편입학(3학년): 국내 4년제 정규대학(방송통신대·산업대 포함)은 2학년(정규학기 4학기) 이상 수료(예정)와 이수 학점을 모두 충족해야 하며, 계절학기는 정규학기로 인정하지 않는다. 이수 학점(정규+계절)은 의과대학 74학점, 사범대학·건축학과 71학점, 그 외 67학점 이상이다. 해외대학은 2학년(4학기) 이상 수료(예정)에 3년제는 졸업 최저학점의 2/3, 4년제 1/2, 6년제 1/3 이상을 이수해야 한다. 국내·외 전문대학(2·3년제) 졸업(예정)자, 학점은행제 전문학사학위 취득(예정)자, 법령상 동등 학력 인정자도 지원할 수 있다. 학사편입학(3학년): 학사학위 취득자(2027년 2월 취득 예정자 포함) 또는 법령상 동등 이상 학력 인정자. 학점은행제는 학사학위를 실제 취득한 경우만 인정하며 학력인정(예정)증명서로 대신할 수 없다. 군위탁편입학(3학년): 군위탁으로 국방부 장관 추천을 받고 일반편입학 지원자격을 갖춘 자. 재학 중 군위탁 자격을 유지해야 하며 해임되면 제적된다. 2026학년도 2학기·겨울 계절학기 학점을 포함해야 학점을 충족하는 지원자는 수강신청 확인서를 내야 한다."
+    },
+    {
+      "key": "selection-method",
+      "heading": "전형요소 및 반영비율",
+      "pageStart": 13,
+      "pageEnd": 14,
+      "content": "인문계·자연계(의과대학 제외) 모두 단계별 전형이다. 1단계는 필기고사 100%로 모집단위별 모집인원의 3배수를 뽑고 동점자는 모두 선발한다. 2단계는 1단계 성적 60%와 면접 40%로 최종 선발하며, 동점자는 ①필기 ②면접 성적순이다. 전적대학 성적(학점)과 공인어학 성적은 반영비율에 없다. 면접에 응시한 1단계 합격자만 지원자격을 검토하며, 자격 미달자는 성적과 관계없이 불합격이다."
+    },
+    {
+      "key": "written-subjects",
+      "heading": "모집단위별 필기고사 과목",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "필기고사 과목은 모집단위별로 다음과 같다(2027학년도 일반·학사편입 미선발 모집단위 포함, 군위탁편입학에도 같은 과목표가 적용된다). 사회논술: 경영대학, 사회학과, 식품자원경제학과, 정치외교학과, 경제학과, 통계학과, 행정학과, 국제학부, 미디어학부, 보건정책관리학부. 일반논술: 국어국문학과, 철학과, 한국사학과, 사학과, 한문학과, 영어영문학과, 독어독문학과, 불어불문학과, 중어중문학과, 노어노문학과, 일어일문학과, 서어서문학과, 언어학과, 교육학과, 국어교육과, 영어교육과, 지리교육과, 역사교육과, 체육교육과, 디자인조형학부. 생명과학·화학: 생명과학부, 생명공학부, 식품공학과, 환경생태공학부, 의과대학, 바이오시스템의과학부. 수학: 수학과. 수학·물리: 물리학과, 건축사회환경공학부, 기계공학부, 전기전자공학부, 바이오의공학부. 수학·화학: 화학과, 화공생명공학과. 수학·지구과학: 지구환경과학과, 건축학과. 물리·화학: 신소재공학부, 융합에너지공학과, 보건환경융합과학부. 수학(심화): 산업경영공학부, 수학교육과, 스마트보안학부. A 사회논술·B 화학 중 선택: 가정교육과, 심리학부. 생명과학: 간호대학. 수학·정보: 컴퓨터학과, 데이터과학과, 인공지능학과. 필기고사는 2026. 12. 19.(토)에 오전 일반논술·사회논술, 오후 수학/과학 순으로 치르며, 과목별 시험시간과 문항 수는 요강에 없다."
+    },
+    {
+      "key": "changes-from-draft",
+      "heading": "6월 필기고사 과목(안)과 달라진 점",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "2026. 6. 26. 공개된 필기고사 과목(안)과 비교하면 최종 모집요강에서 심리학부 선택 과목이 사회논술·생명과학 중 선택에서 A 사회논술·B 화학 중 선택으로 바뀌었고, 사범대학 지리교육과는 사회논술에서 일반논술로 바뀌었다. 두 모집단위 모두 2027학년도에는 일반·학사편입을 뽑지 않는다. 또 모집인원을 보면 일반편입학은 첨단학과(융합에너지공학과·데이터과학과·인공지능학과·스마트보안학부)만 16명을 뽑고, 학사편입학은 22개 모집단위에서 76명을 뽑는다.",
+      "metadata": {
+        "comparedWith": "2027-korea-written-subjects-and-scope.verified.json"
+      }
+    },
+    {
+      "key": "scope-math",
+      "heading": "수학 출제범위(6월 출제범위(안) 기준)",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "최종 모집요강에는 출제범위가 실려 있지 않아, 고려대 입학처가 2026. 6. 26. 공개한 '2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)' 기준이다. 수학 참고도서는 James Stewart, Daniel Clegg, Saleem Watson의 'Calculus: Early Transcendentals (9/E)'(ISBN 9780357533215)이다. 출제범위는 2 Limits and Derivatives, 3 Differentiation Rules, 4 Applications of Differentiation, 5 Integrals, 6 Applications of Integration, 7 Techniques of Integration, 8 Further Applications of Integration, 10 Parametric Equations and Polar Coordinates, 11 Sequences, Series, and Power Series, 12 Vector and the Geometry of Space, 13 Vector Functions, 14 Partial Derivatives, 15 Multiple Integrals, 16 Vector Calculus다. 9장은 범위에 없다. 수학(심화)와 수학의 범위 차이는 공개되지 않았다.",
+      "metadata": {
+        "carriedOverFrom": "2027-korea-written-subjects-and-scope.verified.json",
+        "carriedOverDocument": "2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)",
+        "carriedOverDocumentDate": "2026-06-26",
+        "reason": "최종 모집요강에 자연계 과목별 출제범위가 없어 6월 출제범위(안) 내용을 옮겨 적음"
+      }
+    },
+    {
+      "key": "scope-biology",
+      "heading": "생명과학 출제범위(6월 출제범위(안) 기준)",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "최종 모집요강에는 출제범위가 실려 있지 않아, 고려대 입학처가 2026. 6. 26. 공개한 '2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)' 기준이다. 생명과학은 Urry의 '캠벨 생명과학 포커스'(㈜바이오사이언스, 2021. 3. 10., ISBN 9788968241154) 전 범위에서 출제한다.",
+      "metadata": {
+        "carriedOverFrom": "2027-korea-written-subjects-and-scope.verified.json",
+        "carriedOverDocument": "2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)",
+        "carriedOverDocumentDate": "2026-06-26",
+        "reason": "최종 모집요강에 자연계 과목별 출제범위가 없어 6월 출제범위(안) 내용을 옮겨 적음"
+      }
+    },
+    {
+      "key": "scope-physics",
+      "heading": "물리 출제범위(6월 출제범위(안) 기준)",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "최종 모집요강에는 출제범위가 실려 있지 않아, 고려대 입학처가 2026. 6. 26. 공개한 '2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)' 기준이다. 물리는 David Halliday, Robert Resnick, Jearl Walker의 'Halliday and Resnick's Principles of Physics 12/E'(ISBN 9781119820611) 전 범위에서 출제한다.",
+      "metadata": {
+        "carriedOverFrom": "2027-korea-written-subjects-and-scope.verified.json",
+        "carriedOverDocument": "2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)",
+        "carriedOverDocumentDate": "2026-06-26",
+        "reason": "최종 모집요강에 자연계 과목별 출제범위가 없어 6월 출제범위(안) 내용을 옮겨 적음"
+      }
+    },
+    {
+      "key": "scope-chemistry",
+      "heading": "화학 출제범위(6월 출제범위(안) 기준)",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "최종 모집요강에는 출제범위가 실려 있지 않아, 고려대 입학처가 2026. 6. 26. 공개한 '2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)' 기준이다. 화학은 Zumdahl의 '줌달의 일반화학'(2019. 2. 18., ISBN 9788962184358) 전 범위에서 출제한다.",
+      "metadata": {
+        "carriedOverFrom": "2027-korea-written-subjects-and-scope.verified.json",
+        "carriedOverDocument": "2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)",
+        "carriedOverDocumentDate": "2026-06-26",
+        "reason": "최종 모집요강에 자연계 과목별 출제범위가 없어 6월 출제범위(안) 내용을 옮겨 적음"
+      }
+    },
+    {
+      "key": "scope-earth-science",
+      "heading": "지구과학 출제범위(6월 출제범위(안) 기준)",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "최종 모집요강에는 출제범위가 실려 있지 않아, 고려대 입학처가 2026. 6. 26. 공개한 '2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)' 기준이다. 지구과학은 Brian J. Skinner·Barbara W. Murck의 '푸른 행성 지구-지구계 과학 입문, 3판'(ISBN 9788968660870)과 John P. Grotzinger·Thomas H. Jordan의 '지구의 이해'(ISBN 9791162260364) 전 범위에서 출제한다.",
+      "metadata": {
+        "carriedOverFrom": "2027-korea-written-subjects-and-scope.verified.json",
+        "carriedOverDocument": "2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)",
+        "carriedOverDocumentDate": "2026-06-26",
+        "reason": "최종 모집요강에 자연계 과목별 출제범위가 없어 6월 출제범위(안) 내용을 옮겨 적음"
+      }
+    },
+    {
+      "key": "scope-information",
+      "heading": "정보 출제범위(6월 출제범위(안) 기준)",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "최종 모집요강에는 출제범위가 실려 있지 않아, 고려대 입학처가 2026. 6. 26. 공개한 '2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)' 기준이다. 정보 참고도서는 Al Kelly·Ira Pohl(Addison Wesley)의 'A Book on C (4/E)'(ISBN 9780201183993)이며 1~12장에서 출제한다.",
+      "metadata": {
+        "carriedOverFrom": "2027-korea-written-subjects-and-scope.verified.json",
+        "carriedOverDocument": "2027학년도 편입학 필기고사 과목 및 자연계 과목별 출제범위(안)",
+        "carriedOverDocumentDate": "2026-06-26",
+        "reason": "최종 모집요강에 자연계 과목별 출제범위가 없어 6월 출제범위(안) 내용을 옮겨 적음"
+      }
+    },
+    {
+      "key": "interview",
+      "heading": "면접고사",
+      "pageStart": 14,
+      "pageEnd": 14,
+      "content": "면접은 1단계(필기) 합격자가 2027. 1. 15.(금) 13:00까지 입실해 본다. 모든 수험생의 성명, 수험번호, 출신기관, 부모(친인척 포함)의 실명·직업·직장·직위 등 개인정보를 블라인드 처리하며, 고사 중 이를 밝히면 불이익을 받을 수 있다. 면접위원 2인이 고려대 인재상에 맞는 기본 역량을 갖췄는지 평가하며, 수학능력이 부족하다고 판단하면 모집인원과 관계없이 뽑지 않을 수 있다. 면접 반영비율은 2단계의 40%다."
+    },
+    {
+      "key": "documents",
+      "heading": "제출서류",
+      "pageStart": 10,
+      "pageEnd": 12,
+      "content": "서류는 1단계 합격자만 2027. 1. 7.(목) 10:00 ~ 1. 8.(금) 17:00에 원서접수 사이트에서 낸다. 학업계획서(필수, 온라인 입력), 학력증명서(필수), 성적증명서(필수)를 내고, 공인성적표는 선택이다. 국내 대학 학력·성적증명서는 2027. 1. 5.(화) 이후(2026학년도 2학기 성적 반영 후) 발급분만 인정한다. 국내 대학 성적증명서에는 총 평점평균의 백분위 환산점수가 있어야 한다. 학력증명서는 졸업(예정)·학위(예정)·2학년 이상 수료(예정)증명서만 인정하고 재학증명서·학점인정증명서는 인정하지 않는다. 전적대학이 2개 이상이면 모든 전적대학의 제적증명서와 성적증명서를 낸다. 공인성적표는 TOEIC, TOEFL iBT, TEPS, HSK, JLPT 등 2025. 3. 1. 이후(대학 입학 이후) 취득 성적만 5개 이내로 내며, 진위 확인 수단(ID/PW 등)을 제공해야 한다. 2026학년도 2학기·겨울 계절학기 학점을 포함해야 지원자격을 채우는 지원자는 수강신청 확인서를 낸다. 해외대학 출신자는 인가 증빙, 졸업요구학점 증빙, 해외대학 출신자 지원자격확인서를 추가로 낸다. 한국어·영어 외 서류는 번역확인서·번역본·원본대조 사본을 한 PDF로 낸다. 파일은 5MB 이내이고, 기한 내에 내지 않으면 불합격이다."
+    },
+    {
+      "key": "study-plan",
+      "heading": "학업계획서",
+      "pageStart": 15,
+      "pageEnd": 16,
+      "content": "학업계획서는 원서접수 사이트에서 국문으로 입력하며 문항은 세 개다. 1) 해당 모집단위 지원 동기와 졸업 후 진로·계획(1,000자 이내). 2) 학업 이외 대학 시절의 중요한 활동과 결과, 그 경험이 지원 전공 공부에 갖는 의미(1,000자 이내). 3) 입학 후 학습목표와 학업계획(1,000자 이내). 본인·부모·친인척의 성명, 직장명 등 신상을 적으면 불합격될 수 있고, 허위 기재·대리 작성이 드러나면 합격·입학이 취소되고 이후 고려대 입학전형 지원이 제한될 수 있다. 학점은행제 등으로 자격을 얻은 경우 자격 취득 준비 기간(학위 취득일 기준 2년 이내)을 중심으로 쓴다."
+    },
+    {
+      "key": "results-registration",
+      "heading": "합격자 발표·충원·등록",
+      "pageStart": 6,
+      "pageEnd": 8,
+      "content": "최초합격자 발표 2027. 2. 1.(월) 17:00, 등록 2. 2.(화) 10:00 ~ 2. 4.(목) 14:00. 1차 충원 2. 5.(금) 10:00 발표, 등록 ~2. 10.(수) 14:00. 2차 충원 2. 10.(수) 18:00 발표, 등록 ~2. 11.(목) 14:00. 3차 이후 충원은 2. 11.(목) 14:00 ~ 18:00 전화로 개별 통보하며, 원서의 연락처로 최대 3회 통화가 안 되면 등록 의사가 없는 것으로 보고 제외한다. 합격 여부는 입학처 홈페이지 합격자 조회에서 직접 확인해야 한다. 등록 포기·환불은 2. 11.(목) 14:00까지 입학처 홈페이지에서 한다. 최종합격자는 온라인으로 낸 모든 서류의 원본을 2. 19.(금)까지 우편으로 내야 하며, 해외대학 출신은 학력·성적증명서에 영사(아포스티유) 확인이 필요하다. 일반편입 최종합격자는 출신 대학 최종 성적증명서 1부를 소속 단과대학/학부 행정실에 2. 19.(금)까지 직접 내고 학점 인정 안내를 받는다. 임신·출산·육아, 질병, 군입대, 재난·감염병 외의 사유로는 입학 후 첫 학기 휴학을 할 수 없다."
+    },
+    {
+      "key": "applicant-notes",
+      "heading": "지원자 유의사항·공정성",
+      "pageStart": 7,
+      "pageEnd": 8,
+      "content": "전형 성적과 평가 내용은 공개하지 않는다. 장애 등 특별한 사유가 있으면 고사 2일 전까지 편의제공 요청서를 내면 편의를 받을 수 있다. 필기·면접에서 이름·수험번호·학교·직장 등 신분을 드러내 블라인드 원칙을 어기거나, 입실 완료 시각까지 입실하지 않거나, 서류를 위·변조하거나, 전자·통신기기 등 휴대금지 물품을 소지하면 불합격 또는 합격·입학 취소된다. 입학이 취소되면 납부한 등록금은 돌려주지 않으며, 거짓 자료가 발견되면 지원자가 지원한 다른 대학에 공유될 수 있다."
+    },
+    {
+      "key": "fee",
+      "heading": "전형료 및 반환",
+      "pageStart": 22,
+      "pageEnd": 22,
+      "content": "전형료는 인문계·자연계 120,000원, 예·체능계 160,000원이다. 1단계 불합격자는 1단계 합격자 발표 후 30일 내외에 인문·자연계 30,000원, 예·체능계 70,000원을 돌려받는다. 천재지변, 의료기관 입원, 본인 사망으로 응시하지 못한 경우 대학별 고사 다음 수요일까지 증명서류를 우편으로 내면 전액 반환한다."
+    },
+    {
+      "key": "credits",
+      "heading": "학점·학기 인정",
+      "pageStart": 22,
+      "pageEnd": 22,
+      "content": "편입생 학점은 학기당 17학점(졸업최소학점 135 이상인 사범대학·건축학과는 18학점) 이내에서 인정한다. 학점을 인정받은 과목은 재수강할 수 없다. 일반편입생이 전적 학교에서 이수한 과목은 전공 최소요구학점의 2분의 1 이내에서 전공 과목으로 인정하며, 사범대학 일반편입생의 전공 학점은 전공이 같을 때만 인정한다. 학사편입생은 전적 학교 학점을 인정하지 않는다."
+    },
+    {
+      "key": "contact",
+      "heading": "문의처",
+      "pageStart": 22,
+      "pageEnd": 22,
+      "content": "서울캠퍼스 입학처 02-3290-5161~3, 홈페이지 https://oku.korea.ac.kr. 개인정보 변경 요청은 okuadmission@korea.ac.kr. 학사팀 02-3290-2734~6, 학생지원팀(장학금) 02-3290-1104~7, 재정팀(등록금) 02-3290-1187."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "general-essay",
+      "scopeType": "category",
+      "scopeValue": "일반논술 모집단위(문과대학 국어국문학과·영어영문학과·중어중문학과)",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "일반논술"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "논술형 필기고사로 2026. 12. 19.(토) 오전 시간대에 본다(과목별 시험시간·문항 수는 요강에 없음)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "sourcePages": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "notes": "2027학년도 모집인원: 문과대학 국어국문학과 학사 2명, 문과대학 영어영문학과 학사 4명, 문과대학 중어중문학과 학사 1명. 2단계의 필기 60%는 1단계 필기고사 성적이며, 전적대학 성적과 공인어학 성적은 반영비율에 없다. 1단계 동점자는 모두 선발하고, 2단계 동점자는 필기, 면접 성적순으로 뽑는다. 필기고사 2026. 12. 19.(토), 면접 2027. 1. 15.(금) 13:00까지 입실(1단계 합격자).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "majorCount": 3,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            10,
+            11
+          ],
+          "optionalSubmission": true,
+          "optionalTests": [
+            "TOEIC",
+            "TOEFL iBT",
+            "TEPS",
+            "HSK",
+            "JLPT"
+          ]
+        },
+        "finalPriorUniversityWeight": 0,
+        "stage1Note": "모집단위별 모집인원의 3배수, 동점자 모두 선발"
+      }
+    },
+    {
+      "key": "social-essay",
+      "scopeType": "category",
+      "scopeValue": "사회논술 모집단위(경영대학, 정경대학 정치외교학과·경제학과)",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "사회논술"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "논술형 필기고사로 2026. 12. 19.(토) 오전 시간대에 본다(과목별 시험시간·문항 수는 요강에 없음)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "sourcePages": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "notes": "2027학년도 모집인원: 경영대학 학사 12명, 정경대학 정치외교학과 학사 2명, 정경대학 경제학과 학사 5명. 2단계의 필기 60%는 1단계 필기고사 성적이며, 전적대학 성적과 공인어학 성적은 반영비율에 없다. 1단계 동점자는 모두 선발하고, 2단계 동점자는 필기, 면접 성적순으로 뽑는다. 필기고사 2026. 12. 19.(토), 면접 2027. 1. 15.(금) 13:00까지 입실(1단계 합격자).",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "majorCount": 3,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            10,
+            11
+          ],
+          "optionalSubmission": true,
+          "optionalTests": [
+            "TOEIC",
+            "TOEFL iBT",
+            "TEPS",
+            "HSK",
+            "JLPT"
+          ]
+        },
+        "finalPriorUniversityWeight": 0,
+        "stage1Note": "모집단위별 모집인원의 3배수, 동점자 모두 선발"
+      }
+    },
+    {
+      "key": "biology-chemistry",
+      "scopeType": "category",
+      "scopeValue": "생명과학·화학 모집단위(생명과학대학 생명과학부·생명공학부·식품공학과·환경생태공학부, 보건과학대학 바이오시스템의과학부)",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "생명과학",
+        "화학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "과목별 필기고사로 2026. 12. 19.(토) 오후 수학/과학 시간대에 본다(과목별 시험시간·문항 수는 요강에 없음)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "sourcePages": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "notes": "2027학년도 모집인원: 생명과학대학 생명과학부 학사 3명, 생명과학대학 생명공학부 학사 4명, 생명과학대학 식품공학과 학사 1명, 생명과학대학 환경생태공학부 학사 2명, 보건과학대학 바이오시스템의과학부 학사 2명. 2단계의 필기 60%는 1단계 필기고사 성적이며, 전적대학 성적과 공인어학 성적은 반영비율에 없다. 1단계 동점자는 모두 선발하고, 2단계 동점자는 필기, 면접 성적순으로 뽑는다. 필기고사 2026. 12. 19.(토), 면접 2027. 1. 15.(금) 13:00까지 입실(1단계 합격자). 생명과학 출제범위는 6월 출제범위(안) 기준 '캠벨 생명과학 포커스' 전 범위다. 화학 출제범위는 6월 출제범위(안) 기준 '줌달의 일반화학' 전 범위다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "majorCount": 5,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            10,
+            11
+          ],
+          "optionalSubmission": true,
+          "optionalTests": [
+            "TOEIC",
+            "TOEFL iBT",
+            "TEPS",
+            "HSK",
+            "JLPT"
+          ]
+        },
+        "finalPriorUniversityWeight": 0,
+        "stage1Note": "모집단위별 모집인원의 3배수, 동점자 모두 선발"
+      }
+    },
+    {
+      "key": "math-chemistry",
+      "scopeType": "major",
+      "scopeValue": "공과대학 화공생명공학과",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "화학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "과목별 필기고사로 2026. 12. 19.(토) 오후 수학/과학 시간대에 본다(과목별 시험시간·문항 수는 요강에 없음)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "sourcePages": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "notes": "2027학년도 모집인원: 공과대학 화공생명공학과 학사 3명. 2단계의 필기 60%는 1단계 필기고사 성적이며, 전적대학 성적과 공인어학 성적은 반영비율에 없다. 1단계 동점자는 모두 선발하고, 2단계 동점자는 필기, 면접 성적순으로 뽑는다. 필기고사 2026. 12. 19.(토), 면접 2027. 1. 15.(금) 13:00까지 입실(1단계 합격자). 수학 출제범위는 2026. 6. 26. 입학처 공개 출제범위(안) 기준 Stewart 'Calculus: Early Transcendentals (9/E)' 2~8장, 10~16장이다. 화학 출제범위는 6월 출제범위(안) 기준 '줌달의 일반화학' 전 범위다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "majorCount": 1,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            10,
+            11
+          ],
+          "optionalSubmission": true,
+          "optionalTests": [
+            "TOEIC",
+            "TOEFL iBT",
+            "TEPS",
+            "HSK",
+            "JLPT"
+          ]
+        },
+        "finalPriorUniversityWeight": 0,
+        "stage1Note": "모집단위별 모집인원의 3배수, 동점자 모두 선발"
+      }
+    },
+    {
+      "key": "physics-chemistry",
+      "scopeType": "category",
+      "scopeValue": "물리·화학 모집단위(공과대학 신소재공학부·융합에너지공학과, 보건과학대학 보건환경융합과학부)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "물리",
+        "화학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "과목별 필기고사로 2026. 12. 19.(토) 오후 수학/과학 시간대에 본다(과목별 시험시간·문항 수는 요강에 없음)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "sourcePages": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "notes": "2027학년도 모집인원: 공과대학 신소재공학부 학사 4명, 공과대학 융합에너지공학과 일반 3명, 보건과학대학 보건환경융합과학부 학사 4명. 2단계의 필기 60%는 1단계 필기고사 성적이며, 전적대학 성적과 공인어학 성적은 반영비율에 없다. 1단계 동점자는 모두 선발하고, 2단계 동점자는 필기, 면접 성적순으로 뽑는다. 필기고사 2026. 12. 19.(토), 면접 2027. 1. 15.(금) 13:00까지 입실(1단계 합격자). 융합에너지공학과는 일반편입(첨단학과)만, 신소재공학부·보건환경융합과학부는 학사편입만 뽑는다. 물리 출제범위는 6월 출제범위(안) 기준 'Halliday and Resnick's Principles of Physics 12/E' 전 범위다. 화학 출제범위는 6월 출제범위(안) 기준 '줌달의 일반화학' 전 범위다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "majorCount": 3,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            10,
+            11
+          ],
+          "optionalSubmission": true,
+          "optionalTests": [
+            "TOEIC",
+            "TOEFL iBT",
+            "TEPS",
+            "HSK",
+            "JLPT"
+          ]
+        },
+        "finalPriorUniversityWeight": 0,
+        "stage1Note": "모집단위별 모집인원의 3배수, 동점자 모두 선발"
+      }
+    },
+    {
+      "key": "math-physics",
+      "scopeType": "category",
+      "scopeValue": "수학·물리 모집단위(공과대학 건축사회환경공학부·기계공학부·전기전자공학부, 보건과학대학 바이오의공학부)",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "물리"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "과목별 필기고사로 2026. 12. 19.(토) 오후 수학/과학 시간대에 본다(과목별 시험시간·문항 수는 요강에 없음)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "sourcePages": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "notes": "2027학년도 모집인원: 공과대학 건축사회환경공학부 학사 3명, 공과대학 기계공학부 학사 5명, 공과대학 전기전자공학부 학사 8명, 보건과학대학 바이오의공학부 학사 3명. 2단계의 필기 60%는 1단계 필기고사 성적이며, 전적대학 성적과 공인어학 성적은 반영비율에 없다. 1단계 동점자는 모두 선발하고, 2단계 동점자는 필기, 면접 성적순으로 뽑는다. 필기고사 2026. 12. 19.(토), 면접 2027. 1. 15.(금) 13:00까지 입실(1단계 합격자). 수학 출제범위는 2026. 6. 26. 입학처 공개 출제범위(안) 기준 Stewart 'Calculus: Early Transcendentals (9/E)' 2~8장, 10~16장이다. 물리 출제범위는 6월 출제범위(안) 기준 'Halliday and Resnick's Principles of Physics 12/E' 전 범위다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "majorCount": 4,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            10,
+            11
+          ],
+          "optionalSubmission": true,
+          "optionalTests": [
+            "TOEIC",
+            "TOEFL iBT",
+            "TEPS",
+            "HSK",
+            "JLPT"
+          ]
+        },
+        "finalPriorUniversityWeight": 0,
+        "stage1Note": "모집단위별 모집인원의 3배수, 동점자 모두 선발"
+      }
+    },
+    {
+      "key": "math-earth-science",
+      "scopeType": "major",
+      "scopeValue": "공과대학 건축학과(5년제)",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "지구과학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "과목별 필기고사로 2026. 12. 19.(토) 오후 수학/과학 시간대에 본다(과목별 시험시간·문항 수는 요강에 없음)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "sourcePages": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "notes": "2027학년도 모집인원: 공과대학 건축학과 학사 1명. 2단계의 필기 60%는 1단계 필기고사 성적이며, 전적대학 성적과 공인어학 성적은 반영비율에 없다. 1단계 동점자는 모두 선발하고, 2단계 동점자는 필기, 면접 성적순으로 뽑는다. 필기고사 2026. 12. 19.(토), 면접 2027. 1. 15.(금) 13:00까지 입실(1단계 합격자). 수학 출제범위는 2026. 6. 26. 입학처 공개 출제범위(안) 기준 Stewart 'Calculus: Early Transcendentals (9/E)' 2~8장, 10~16장이다. 지구과학 출제범위는 6월 출제범위(안) 기준 '푸른 행성 지구'(3판)와 '지구의 이해' 전 범위다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "majorCount": 1,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            10,
+            11
+          ],
+          "optionalSubmission": true,
+          "optionalTests": [
+            "TOEIC",
+            "TOEFL iBT",
+            "TEPS",
+            "HSK",
+            "JLPT"
+          ]
+        },
+        "finalPriorUniversityWeight": 0,
+        "stage1Note": "모집단위별 모집인원의 3배수, 동점자 모두 선발"
+      }
+    },
+    {
+      "key": "advanced-math",
+      "scopeType": "category",
+      "scopeValue": "수학(심화) 모집단위(공과대학 산업경영공학부, 스마트보안학부)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학(심화)"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "과목별 필기고사로 2026. 12. 19.(토) 오후 수학/과학 시간대에 본다(과목별 시험시간·문항 수는 요강에 없음)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "sourcePages": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "notes": "2027학년도 모집인원: 공과대학 산업경영공학부 학사 1명, 스마트보안학부 일반 3명. 2단계의 필기 60%는 1단계 필기고사 성적이며, 전적대학 성적과 공인어학 성적은 반영비율에 없다. 1단계 동점자는 모두 선발하고, 2단계 동점자는 필기, 면접 성적순으로 뽑는다. 필기고사 2026. 12. 19.(토), 면접 2027. 1. 15.(금) 13:00까지 입실(1단계 합격자). 스마트보안학부는 일반편입(첨단학과)만, 산업경영공학부는 학사편입만 뽑는다. 수학(심화)와 수학의 범위 차이는 공개되지 않았다. 수학 출제범위는 2026. 6. 26. 입학처 공개 출제범위(안) 기준 Stewart 'Calculus: Early Transcendentals (9/E)' 2~8장, 10~16장이다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "majorCount": 2,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            10,
+            11
+          ],
+          "optionalSubmission": true,
+          "optionalTests": [
+            "TOEIC",
+            "TOEFL iBT",
+            "TEPS",
+            "HSK",
+            "JLPT"
+          ]
+        },
+        "finalPriorUniversityWeight": 0,
+        "stage1Note": "모집단위별 모집인원의 3배수, 동점자 모두 선발"
+      }
+    },
+    {
+      "key": "biology-only",
+      "scopeType": "major",
+      "scopeValue": "간호대학",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "생명과학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "과목별 필기고사로 2026. 12. 19.(토) 오후 수학/과학 시간대에 본다(과목별 시험시간·문항 수는 요강에 없음)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "sourcePages": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "notes": "2027학년도 모집인원: 간호대학 학사 2명. 2단계의 필기 60%는 1단계 필기고사 성적이며, 전적대학 성적과 공인어학 성적은 반영비율에 없다. 1단계 동점자는 모두 선발하고, 2단계 동점자는 필기, 면접 성적순으로 뽑는다. 필기고사 2026. 12. 19.(토), 면접 2027. 1. 15.(금) 13:00까지 입실(1단계 합격자). 생명과학 출제범위는 6월 출제범위(안) 기준 '캠벨 생명과학 포커스' 전 범위다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "majorCount": 1,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            10,
+            11
+          ],
+          "optionalSubmission": true,
+          "optionalTests": [
+            "TOEIC",
+            "TOEFL iBT",
+            "TEPS",
+            "HSK",
+            "JLPT"
+          ]
+        },
+        "finalPriorUniversityWeight": 0,
+        "stage1Note": "모집단위별 모집인원의 3배수, 동점자 모두 선발"
+      }
+    },
+    {
+      "key": "math-information",
+      "scopeType": "category",
+      "scopeValue": "수학·정보 모집단위(정보대학 컴퓨터학과·데이터과학과·인공지능학과)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학",
+        "정보"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "과목별 필기고사로 2026. 12. 19.(토) 오후 수학/과학 시간대에 본다(과목별 시험시간·문항 수는 요강에 없음)",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 40,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": 3,
+      "stage1SelectionMaxMultiple": 3,
+      "sourcePages": [
+        3,
+        4,
+        5,
+        13
+      ],
+      "notes": "2027학년도 모집인원: 정보대학 컴퓨터학과 학사 4명, 정보대학 데이터과학과 일반 1명, 정보대학 인공지능학과 일반 9명. 2단계의 필기 60%는 1단계 필기고사 성적이며, 전적대학 성적과 공인어학 성적은 반영비율에 없다. 1단계 동점자는 모두 선발하고, 2단계 동점자는 필기, 면접 성적순으로 뽑는다. 필기고사 2026. 12. 19.(토), 면접 2027. 1. 15.(금) 13:00까지 입실(1단계 합격자). 데이터과학과·인공지능학과는 일반편입(첨단학과)만, 컴퓨터학과는 학사편입만 뽑는다. 수학 출제범위는 2026. 6. 26. 입학처 공개 출제범위(안) 기준 Stewart 'Calculus: Early Transcendentals (9/E)' 2~8장, 10~16장이다. 정보 출제범위는 6월 출제범위(안) 기준 'A Book on C (4/E)' 1~12장이다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "majorCount": 3,
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            10,
+            11
+          ],
+          "optionalSubmission": true,
+          "optionalTests": [
+            "TOEIC",
+            "TOEFL iBT",
+            "TEPS",
+            "HSK",
+            "JLPT"
+          ]
+        },
+        "finalPriorUniversityWeight": 0,
+        "stage1Note": "모집단위별 모집인원의 3배수, 동점자 모두 선발"
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application",
+      "audience": "모든 지원자",
+      "label": "원서접수",
+      "startsAt": "2026-12-01T10:00:00+09:00",
+      "endsAt": "2026-12-03T17:00:00+09:00",
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-03",
+      "displayText": "2026. 12. 1.(화) 10:00 ~ 12. 3.(목) 17:00",
+      "details": "인터넷 원서접수. 최근 3개월 이내 촬영한 24KB 이하 증명사진 필수. 접수 후 전형·모집단위 변경과 취소 불가.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "written-venue",
+      "audience": "필기고사 응시자 전체",
+      "label": "필기고사 고사장 확인",
+      "startsAt": "2026-12-16T17:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2026-12-16",
+      "endsOn": null,
+      "displayText": "2026. 12. 16.(수) 17:00",
+      "details": "입학처 홈페이지에서 고사장 발표.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "written-exam",
+      "audience": "지원자 전체",
+      "label": "필기고사",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2026-12-19",
+      "endsOn": null,
+      "displayText": "2026. 12. 19.(토) 오전 일반논술·사회논술 / 오후 수학·과학",
+      "details": "오전에 일반논술·사회논술, 오후에 수학/과학 과목을 본다. 과목별 시험시간은 요강에 없다.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "stage1-result",
+      "audience": "필기고사 응시자",
+      "label": "1단계 합격자 발표",
+      "startsAt": "2026-12-29T17:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2026-12-29",
+      "endsOn": null,
+      "displayText": "2026. 12. 29.(화) 17:00",
+      "details": "필기고사 100%로 모집단위별 모집인원의 3배수 선발(동점자 모두 선발).",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "documents",
+      "audience": "1단계 합격자",
+      "label": "학업계획서·온라인 서류 제출",
+      "startsAt": "2027-01-07T10:00:00+09:00",
+      "endsAt": "2027-01-08T17:00:00+09:00",
+      "startsOn": "2027-01-07",
+      "endsOn": "2027-01-08",
+      "displayText": "2027. 1. 7.(목) 10:00 ~ 1. 8.(금) 17:00",
+      "details": "원서접수 사이트에서 학업계획서 입력과 학력·성적증명서 등 업로드. 국내 대학 증명서는 2027. 1. 5.(화) 이후 발급분만 인정. 기한 내 미제출 시 불합격.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "interview",
+      "audience": "1단계(필기) 합격자",
+      "label": "면접고사",
+      "startsAt": "2027-01-15T13:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-01-15",
+      "endsOn": null,
+      "displayText": "2027. 1. 15.(금) 13:00까지 입실",
+      "details": "면접에 응시한 1단계 합격자만 지원자격을 검토한다.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "initial-result",
+      "audience": "면접 응시자",
+      "label": "최초합격자 발표",
+      "startsAt": "2027-02-01T17:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-01",
+      "endsOn": null,
+      "displayText": "2027. 2. 1.(월) 17:00",
+      "details": "입학처 홈페이지 합격자 조회.",
+      "sourcePage": 6,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "initial-registration",
+      "audience": "최초합격자",
+      "label": "최초합격자 등록",
+      "startsAt": "2027-02-02T10:00:00+09:00",
+      "endsAt": "2027-02-04T14:00:00+09:00",
+      "startsOn": "2027-02-02",
+      "endsOn": "2027-02-04",
+      "displayText": "2027. 2. 2.(화) 10:00 ~ 2. 4.(목) 14:00",
+      "details": "",
+      "sourcePage": 6,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "waitlist-1",
+      "audience": "충원 대상자",
+      "label": "1차 충원합격자 발표",
+      "startsAt": "2027-02-05T10:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-05",
+      "endsOn": null,
+      "displayText": "2027. 2. 5.(금) 10:00",
+      "details": "홈페이지 발표. 등록은 발표 시부터 2027. 2. 10.(수) 14:00까지.",
+      "sourcePage": 6,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "waitlist-2",
+      "audience": "충원 대상자",
+      "label": "2차 충원합격자 발표",
+      "startsAt": "2027-02-10T18:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-10",
+      "endsOn": null,
+      "displayText": "2027. 2. 10.(수) 18:00",
+      "details": "홈페이지 발표. 등록은 발표 시부터 2027. 2. 11.(목) 14:00까지.",
+      "sourcePage": 6,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "waitlist-3",
+      "audience": "충원 대상자",
+      "label": "3차 이후 충원합격 전화 통보",
+      "startsAt": "2027-02-11T14:00:00+09:00",
+      "endsAt": "2027-02-11T18:00:00+09:00",
+      "startsOn": "2027-02-11",
+      "endsOn": null,
+      "displayText": "2027. 2. 11.(목) 14:00 ~ 18:00",
+      "details": "개별 전화 통보, 발표 당일 18시까지. 원서에 적은 연락처로 최대 3회 통화를 시도하고 연락이 안 되면 등록 의사가 없는 것으로 본다.",
+      "sourcePage": 6,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "withdrawal",
+      "audience": "등록자",
+      "label": "등록 포기·환불 신청 마감",
+      "startsAt": null,
+      "endsAt": "2027-02-11T14:00:00+09:00",
+      "startsOn": "2027-02-11",
+      "endsOn": null,
+      "displayText": "2027. 2. 11.(목) 14:00까지",
+      "details": "입학처 홈페이지에서 신청.",
+      "sourcePage": 6,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "original-documents",
+      "audience": "최종합격자",
+      "label": "최종합격자 원본서류 제출 마감",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-02-19",
+      "endsOn": null,
+      "displayText": "2027. 2. 19.(금)까지",
+      "details": "온라인으로 낸 모든 서류의 원본을 등기우편·DHL 등 배송 확인 가능한 우편으로 입학처((02841) 서울특별시 성북구 안암로 145 고려대학교 라이시움 입학처)에 제출. 일반편입 최종합격자는 출신 대학 최종 성적증명서 1부를 소속 단과대학/학부 행정실에도 같은 기한까지 낸다.",
+      "sourcePage": 8,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "college": "경영대학",
+      "category": "인문",
+      "major": "경영대학",
+      "general": 0,
+      "bachelor": 12,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술"
+        ]
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "국어국문학과",
+      "general": 0,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ]
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "철학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "한국사학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "사학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "사회학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "한문학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "영어영문학과",
+      "general": 0,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ]
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "독어독문학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "불어불문학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "중어중문학과",
+      "general": 0,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ]
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "노어노문학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "일어일문학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "서어서문학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "문과대학",
+      "category": "인문",
+      "major": "언어학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "생명과학대학",
+      "category": "자연",
+      "major": "생명과학부",
+      "general": 0,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "생명과학",
+          "화학"
+        ]
+      }
+    },
+    {
+      "college": "생명과학대학",
+      "category": "자연",
+      "major": "생명공학부",
+      "general": 0,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "생명과학",
+          "화학"
+        ]
+      }
+    },
+    {
+      "college": "생명과학대학",
+      "category": "자연",
+      "major": "식품공학과",
+      "general": 0,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "생명과학",
+          "화학"
+        ]
+      }
+    },
+    {
+      "college": "생명과학대학",
+      "category": "자연",
+      "major": "환경생태공학부",
+      "general": 0,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "생명과학",
+          "화학"
+        ]
+      }
+    },
+    {
+      "college": "생명과학대학",
+      "category": "인문",
+      "major": "식품자원경제학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "정경대학",
+      "category": "인문",
+      "major": "정치외교학과",
+      "general": 0,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술"
+        ]
+      }
+    },
+    {
+      "college": "정경대학",
+      "category": "인문",
+      "major": "경제학과",
+      "general": 0,
+      "bachelor": 5,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술"
+        ]
+      }
+    },
+    {
+      "college": "정경대학",
+      "category": "인문",
+      "major": "통계학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "정경대학",
+      "category": "인문",
+      "major": "행정학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "수학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "물리학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "화학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "화학"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "이과대학",
+      "category": "자연",
+      "major": "지구환경과학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "지구과학"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "공과대학",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjectsNote": "13쪽 필기고사 과목표에 없는 모집단위(2027학년도 일반·학사편입 미선발)",
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "화공생명공학과",
+      "general": 0,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "화학"
+        ]
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "신소재공학부",
+      "general": 0,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "물리",
+          "화학"
+        ]
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "건축사회환경공학부",
+      "general": 0,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ]
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "건축학과",
+      "general": 0,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 71,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "지구과학"
+        ],
+        "programYears": 5
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "기계공학부",
+      "general": 0,
+      "bachelor": 5,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ]
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "산업경영공학부",
+      "general": 0,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학(심화)"
+        ]
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "전기전자공학부",
+      "general": 0,
+      "bachelor": 8,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ]
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "융합에너지공학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "물리",
+          "화학"
+        ]
+      }
+    },
+    {
+      "college": "의과대학",
+      "category": "자연",
+      "major": "의과대학",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "의학",
+        "generalMinCredits": 74,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "생명과학",
+          "화학"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)",
+        "programYears": 6
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "교육학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 71,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "국어교육과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 71,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "영어교육과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 71,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "지리교육과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 71,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "역사교육과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 71,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "자연",
+      "major": "가정교육과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 71,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술",
+          "화학"
+        ],
+        "writtenSubjectChoice": "A: 사회논술, B: 화학 중 지원자 선택",
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "자연",
+      "major": "수학교육과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 71,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학(심화)"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "예체능",
+      "major": "체육교육과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "체능",
+        "generalMinCredits": 71,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "간호대학",
+      "category": "자연",
+      "major": "간호대학",
+      "general": 0,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "생명과학"
+        ]
+      }
+    },
+    {
+      "college": "정보대학",
+      "category": "자연",
+      "major": "컴퓨터학과",
+      "general": 0,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "정보"
+        ]
+      }
+    },
+    {
+      "college": "정보대학",
+      "category": "자연",
+      "major": "데이터과학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "정보"
+        ]
+      }
+    },
+    {
+      "college": "정보대학",
+      "category": "자연",
+      "major": "인공지능학과",
+      "general": 9,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "정보"
+        ]
+      }
+    },
+    {
+      "college": "디자인조형학부",
+      "category": "예체능",
+      "major": "디자인조형학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "예능",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "일반논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "국제대학",
+      "category": "인문",
+      "major": "국제학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "국제대학",
+      "category": "인문",
+      "major": "글로벌한국융합학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjectsNote": "13쪽 필기고사 과목표에 없는 모집단위(2027학년도 일반·학사편입 미선발)",
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "미디어대학",
+      "category": "인문",
+      "major": "미디어학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "보건과학대학",
+      "category": "자연",
+      "major": "바이오의공학부",
+      "general": 0,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학",
+          "물리"
+        ]
+      }
+    },
+    {
+      "college": "보건과학대학",
+      "category": "자연",
+      "major": "바이오시스템의과학부",
+      "general": 0,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "생명과학",
+          "화학"
+        ]
+      }
+    },
+    {
+      "college": "보건과학대학",
+      "category": "자연",
+      "major": "보건환경융합과학부",
+      "general": 0,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "물리",
+          "화학"
+        ]
+      }
+    },
+    {
+      "college": "보건과학대학",
+      "category": "인문",
+      "major": "보건정책관리학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술"
+        ],
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "자유전공학부",
+      "category": "인문",
+      "major": "자유전공학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjectsNote": "13쪽 필기고사 과목표에 없는 모집단위(2027학년도 일반·학사편입 미선발)",
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "스마트보안학부",
+      "category": "자연",
+      "major": "스마트보안학부",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "수학(심화)"
+        ]
+      }
+    },
+    {
+      "college": "심리학부",
+      "category": "인문",
+      "major": "심리학부",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "인문",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjects": [
+          "사회논술",
+          "화학"
+        ],
+        "writtenSubjectChoice": "A: 사회논술, B: 화학 중 지원자 선택",
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    },
+    {
+      "college": "학부대학",
+      "category": "자연",
+      "major": "학부대학",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "trackLabel": "자연",
+        "generalMinCredits": 67,
+        "militaryCommission": "약간명(국방부 추천이 있는 경우)",
+        "writtenSubjectsNote": "13쪽 필기고사 과목표에 없는 모집단위(2027학년도 일반·학사편입 미선발)",
+        "notRecruiting": "2027학년도 일반·학사편입 미선발(군위탁편입학만 해당)"
+      }
+    }
+  ],
+  "validation": {
+    "expectedProgramRows": 62,
+    "expectedGeneralTotal": 16,
+    "expectedBachelorTotal": 76,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 10,
+    "expectedScheduleRows": 13,
+    "tablesChecked": [
+      "PDF 3·4페이지 모집단위 및 모집인원 표(렌더링 육안 대조, 합계 행 일반 16·학사 76·군위탁 약간명)",
+      "PDF 5페이지 원서접수·고사 일정 표, 6페이지 합격자 발표·충원·등록 표(렌더링 육안 대조, 요일 검산)",
+      "PDF 13페이지 전형요소 및 반영비율, 모집단위별 필기고사 과목 표(렌더링 육안 대조)",
+      "PDF 22페이지 전형료·반환금"
+    ],
+    "notes": [
+      "PDF 텍스트 레이어 22/22페이지, 페이지 번호는 PDF 물리 페이지와 인쇄 쪽번호가 같다.",
+      "모집인원 표의 '-' 행 46개는 일반 0·학사 0으로 넣고 metadata.notRecruiting에 군위탁만 해당함을 적었다.",
+      "군위탁편입학 '약간명'은 숫자가 아니라 specialQuotas 대신 metadata.militaryCommission과 quota 섹션에 적었다."
+    ]
+  }
+}

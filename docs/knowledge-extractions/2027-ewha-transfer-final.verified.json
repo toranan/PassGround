@@ -1,0 +1,1809 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "이화여자대학교",
+    "campus": "전체",
+    "admissionYear": 2027,
+    "documentType": "최종 모집요강",
+    "title": "2027학년도 이화여자대학교 편입학 모집요강",
+    "sourceFile": "253927_2026112637_01.pdf",
+    "sourceUrl": null,
+    "sha256": "c66e784356b8e292ddc4ece2e5cc19eb7bea76e17405504b57c02c74a7a4290b",
+    "fileSizeBytes": 908569,
+    "pageCount": 14,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-11-26T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "final",
+      "pdfCreatedOn": "2026-11-24",
+      "admissionsHomepage": "http://admission.ewha.ac.kr",
+      "tableExtraction": "PyMuPDF get_text(표지 1쪽은 글꼴 인코딩이 깨져 렌더링으로 확인) + 3·4·5·7·8쪽 렌더링 육안 대조, 일반편입 행 합계 199·학사 계열별 합계 63 대조, 일정 요일 검산",
+      "supersedes": null,
+      "basicPlanNote": "서비스에 적재된 2027 이화여자대학교 기본계획이 없어 대체할 문서가 없다. 최신뉴스에는 2026학년도 모집요강 게시글(2026-03-02)만 있다.",
+      "sourceErrata": [],
+      "notice": "본 모집요강에 명시되어 있지 않은 모든 사항은 본교 입학 관련 위원회가 정하는 바에 따른다."
+    }
+  },
+  "sections": [
+    {
+      "key": "quota",
+      "heading": "모집단위 및 모집인원",
+      "pageStart": 2,
+      "pageEnd": 4,
+      "content": "2027학년도 이화여자대학교 편입학 모집인원은 일반편입 199명, 학사편입 63명이다. 일반편입은 모집단위별로 선발한다. 학사편입은 모집단위별 최대 모집인원 범위 안에서 계열별로 선발하며 계열별 모집인원은 인문 36명, 자연 23명, 간호 2명, 국제 2명이고, 합격자가 해당 계열 모집인원에 미달하면 다른 계열에서 선발할 수 있다. 사범대학, 약학대학 약학전공, 공과대학 융합전자반도체공학부(전자전기공학전공, 지능형반도체공학전공), 인공지능대학 인공지능데이터사이언스학부(인공지능전공, 데이터사이언스전공)는 학사편입을 뽑지 않고 일반편입만 뽑는다. 일반편입 인원이 많은 모집단위는 약학전공 17명, 지능형반도체공학전공 15명, 데이터사이언스전공 14명, 인공지능전공 12명이다. 인문과학대학 독어독문학과와 사범대학 특수교육과 초등특수교육전공은 일반편입을 뽑지 않으며, 독어독문학과는 학사편입(인문계열, 최대 2명)만 뽑는다. 공과대학 건축학과는 5년제다. 이화여자대학교는 기독교 정신으로 설립된 학교로 매 학기 채플 수업이 있고, 채플 참석으로 학칙에 정한 훈련 학점을 취득해야 졸업할 수 있다."
+    },
+    {
+      "key": "bachelor-track",
+      "heading": "학사편입 계열별 선발과 모집단위별 최대인원",
+      "pageStart": 3,
+      "pageEnd": 4,
+      "content": "이화여자대학교 학사편입은 계열별 모집인원 안에서 선발하되 모집단위별 최대 모집인원을 넘지 않는다. 인문계열 36명의 모집단위별 최대인원은 국어국문학과 2명, 중어중문학과 2명, 불어불문학과 2명, 독어독문학과 2명, 사학과 1명, 철학과 1명, 기독교학과 1명, 영어영문학부 3명, 정치외교학과 2명, 행정학과 1명, 경제학과 2명, 문헌정보학과 1명, 사회학과 1명, 사회복지학과 1명, 심리학과 2명, 소비자학과 1명, 커뮤니케이션·미디어학부 3명, 경영학부 4명, 융합콘텐츠학과 1명, 의류산업학과 2명, 국제사무학과 1명이다. 자연계열 23명의 모집단위별 최대인원은 식품영양학과 2명, 융합보건학과 1명, 수학과 1명, 통계학과 2명, 물리학과 1명, 화학·나노과학과 2명, 생명과학과 2명, 식품생명공학과 1명, 화공신소재공학과 2명, 건축학과(5년제) 1명, 건축도시시스템공학과 1명, 환경공학과 1명, 기후에너지시스템공학과 1명, 휴먼기계바이오공학과 2명, 컴퓨터공학과 2명, 사이버보안학과 1명이다. 간호계열 2명은 간호학부 간호학전공 2명, 간호학부 글로벌건강간호학전공 2명(합쳐서 2명), 국제계열 2명은 국제학부 국제학전공 2명, 국제학부 글로벌한국학전공 2명(합쳐서 2명)까지 뽑을 수 있다."
+    },
+    {
+      "key": "schedule-overview",
+      "heading": "전형 일정",
+      "pageStart": 5,
+      "pageEnd": 5,
+      "content": "원서접수는 2026년 12월 1일(화) 13:00부터 12월 3일(목) 17:00까지이며 접수 방법은 입학처 홈페이지에 공지된다. 필답고사는 2026년 12월 13일(일)에 일반편입(약학전공 제외)과 학사편입 지원자가 치르며, 수험생 유의사항과 모집단위별 고사장은 12월 11일(금) 17:00 입학처 홈페이지에 공지될 예정이다. 영어 고사 모집단위는 08:30~12:30, 수학·물리·화학·생명과학 고사 모집단위는 14:00~18:00에 치른다. 필답고사 합격자(1단계 합격자) 발표는 2026년 12월 18일(금) 17:00 예정이고 개별 안내하지 않는다. 서류 제출(성적·학업계획서 입력과 서류 업로드)은 2026년 12월 21일(월) 13:00부터 12월 23일(수) 13:00까지 인터넷으로 하며 1단계 합격자가 내고 약학전공은 지원자 전체가 낸다. 최종 합격자 발표는 2027년 2월 4일(목) 17:00 예정이다. 등록금 납부는 2027년 2월 10일(수)부터 2월 12일(금)까지 매일 09:00~16:00이며 그 시간 외에는 납부할 수 없다. 미등록 충원 발표는 2027년 2월 18일(목) 18:00까지다. 최종 합격자의 원본 서류는 국내 발송분이 2027년 2월 19일(금) 소인까지, 해외 발송분이 2월 22일(월) 도착분까지 유효하며 (03760) 서울특별시 서대문구 이화여대길 52 이화여자대학교 입학처 편입학 전형 담당자 앞으로 보낸다. 모든 일정은 한국 표준시 기준이다."
+    },
+    {
+      "key": "eligibility",
+      "heading": "지원 자격",
+      "pageStart": 6,
+      "pageEnd": 6,
+      "content": "모든 학력과 학점 이수는 2027년 2월 28일(일) 기준으로 충족해야 한다. 일반편입학은 다음 중 하나에 해당해야 한다. 가. 국내·외 4년제 정규대학(산업대학, 원격대학, 교육부 지정 전문대학 간호학과 등 포함, 지정 이후 신입생에 한함)에서 2학년 또는 4학기 이상(1년 2학기제, 계절학기 제외) 수료(예정)하고 65학점 이상 취득(예정)한 자. 65학점 이상이어도 전적 대학 수료 조건을 충족해야 하며, 65학점 미만이면 졸업소요학점의 1/2 이상 취득하고 2학년 이상 수료증명서를 내면 졸업소요학점·이수 학기 등을 종합해 판단한다. 외국대학 출신자는 2학년 이상 수료(예정)하고 학사학위 최저 학점의 1/2(영국 학제 3년제는 2/3) 이상 취득한 자다. 나. 국내·외 전문대학 전문학사학위 취득(예정)자. 다. 학점은행제·평생교육법에 따른 전문학사 취득(예정)자와 학사학위 과정자로서 70학점 이상 취득한 자. 라. 법령상 이와 같은 수준 이상의 학력이 인정되는 자. 계절학기는 학기 수에 넣지 않고 이수학점만 인정하며, 원서접수 후 겨울계절학기 이수예정 학점도 포함한다. 전적대학(본교 포함) 학칙에 따라 징계 제적된 자와 본교 학부 재학생·휴학생은 지원할 수 없다. 학사편입학은 국내·외 대학 학사학위 취득(예정)자 또는 법령상 같은 수준 이상의 학력이 인정된 자(학점은행제·평생교육법에 따른 학사학위 취득(예정)자 포함)가 지원할 수 있다. 일반편입학 또는 학사편입학 중 1개 전형, 1개 모집단위에만 지원할 수 있다."
+    },
+    {
+      "key": "selection-method",
+      "heading": "전형방법(약학전공 제외)",
+      "pageStart": 7,
+      "pageEnd": 7,
+      "content": "약학전공을 제외한 모든 모집단위는 단계별 선발이다. 1단계는 필답고사 100%로 모집인원의 7배수를 뽑고, 2단계는 1단계 성적 60%와 서류평가 40%로 최종 선발한다. 서류평가는 제출 서류를 바탕으로 전적대학 성적, 전공적합성, 발전가능성 등을 종합 평가한다. 필답고사에 결시하면 불합격이다. 동점자 처리기준은 본교가 정한 기준에 따른다."
+    },
+    {
+      "key": "written-subjects",
+      "heading": "모집단위별 필답고사 과목 및 고사일정",
+      "pageStart": 7,
+      "pageEnd": 7,
+      "content": "필답고사는 2026년 12월 13일(일)에 치른다. 08:30~12:30에는 영어 고사를 치르며 인문과학대학, 사회과학대학, 경영대학, 신산업융합대학(식품영양학과·융합보건학과 포함), 사범대학(과학교육과·수학교육과 제외), 간호대학 지원자가 응시하고 국제학부는 영어에세이가 포함된 영어를 본다. 14:00~18:00에는 전공 과목 고사를 치른다. 수학은 수학과, 통계학과, 공과대학(화공신소재공학과 제외, 융합전자반도체공학부 포함), 과학교육과 물리교육전공·지구과학교육전공, 수학교육과, 인공지능대학(인공지능데이터사이언스학부 포함)이 본다. 물리는 물리학과, 화학은 화학·나노과학과, 화공신소재공학과, 과학교육과 화학교육전공, 생명과학(생물)은 생명과학과와 과학교육과 생물교육전공이 본다. 약학전공은 필답고사가 없다. 고사 중 휴대전화, 스마트워치·스마트안경, 전자사전, 태블릿, 전자계산기, 통신 기능 이어폰, 화면표시기가 있는 시계, 전자담배 등 모든 전자기기를 소지할 수 없고 위반하면 부정행위로 불합격 처리될 수 있다."
+    },
+    {
+      "key": "pharmacy",
+      "heading": "약학전공 전형방법",
+      "pageStart": 8,
+      "pageEnd": 8,
+      "content": "약학대학 약학부 약학전공은 일반편입만 17명 뽑으며 필답고사 없이 일괄합산으로 전적대학 성적 40%, 공인어학성적 20%, 서류평가 40%를 반영한다. 전적대학 성적은 400점 만점으로, 1학기 이상 이수한 모든 전적대학의 (대학별 취득학점 × 평균평점/만점평점) 합계를 전체 취득학점으로 나눈 값에 400을 곱한다. 공인어학성적은 200점 만점으로 100 + 평가점수 × 10이다. 평가점수는 TOEFL(iBT) 100 이상·TOEIC 900 이상·TEPS 375 이상이 10점, TOEFL 93~99·TOEIC 845~899·TEPS 336~374가 7점, TOEFL 82~92·TOEIC 780~844·TEPS 300~335가 4점, TOEFL 81 이하·TOEIC 779 이하·TEPS 299 이하가 1점이다. TOEFL은 120점 만점 기준이고 MyBest Scores는 인정하지 않는다. 서류평가는 전공적합성, 발전가능성 등을 종합 평가한다. 서류는 지원자 전체가 2026년 12월 21일(월) 13:00부터 12월 23일(수) 13:00까지 낸다. 전형료는 80,000원이다."
+    },
+    {
+      "key": "documents",
+      "heading": "서류 제출 안내",
+      "pageStart": 9,
+      "pageEnd": 10,
+      "content": "서류 제출 대상은 약학전공을 제외한 모든 모집단위의 1단계 합격자와 약학전공 지원자 전체이며 기간은 2026년 12월 21일(월) 13:00부터 12월 23일(수) 13:00까지 인터넷 업로드로만 받는다(우편·방문 불가). 학업계획서는 본교 양식으로 인터넷에 입력한다. 성적증명서에는 전 학년 총 이수학점, 평균평점, 만점평점이 기재돼야 하고 성적 입력은 성적증명서와 같게 하되 만점평점은 전적대학의 공식 만점평점으로 넣는다. 계절학기와 학점은행제 학점은 12월 23일 기준 성적표에 기재된 경우만 인정하며, 최종학기(2026학년도 2학기) 성적이 등재되지 않았으면 직전 학기 성적까지 낸다. 전적대학이 2개 이상이면 모든 대학 성적증명서를 내야 하고, 학점은행제 이수자는 국가평생교육진흥원 발급 성적증명서를 내야 학점으로 인정한다. 학력증명서는 지원 자격에 맞는 졸업(예정)·학위(예정)·2학년(4학기) 이상 수료(예정)증명서를 내며, 수료(예정)증명서가 나오지 않으면 입학처 홈페이지의 수료예정확인서를 내고 최종 합격 시 수료증명서를 낸다. 공인어학성적표는 국제학부(TOEFL(iBT), TOEIC, TEPS, IELTS)와 약학전공(TOEFL(iBT), TOEIC, TEPS)만 내며, 2025년 3월 1일(토) 이후 응시하고 2026년 12월 23일(수) 13:00까지 공식 성적표 제출이 가능한 시험만 인정하고 성적 확인용 ID/PW나 코드/PIN을 정확히 입력해야 한다. 외국대학 출신자는 졸업소요학점, 이수 학기, 성적산출기준 증빙을 낸다. 성적증명서부터 외국대학 서류까지 순서대로 스캔해 PDF 1개로 올리며, 발행기관 원본을 스캔해야 하고 한국어·영어 외 서류는 공증 번역본을 함께 내지 않으면 평가에서 빠진다. 입학원서와 제출 서류에 부모(친인척 포함)의 실명이나 직업·직장·직위 등 사회적·경제적 지위를 암시하는 내용을 적으면 불이익을 받을 수 있다."
+    },
+    {
+      "key": "final-documents",
+      "heading": "최종 합격자 원본 서류 제출",
+      "pageStart": 10,
+      "pageEnd": 10,
+      "content": "최종 합격자 중 최종 등록자(약학전공 포함)는 업로드한 모든 서류의 원본을 우편으로 내야 하며 국내 발송은 2027년 2월 19일(금) 소인까지, 해외 발송은 2월 22일(월) 도착분까지 유효하다. 원본을 내지 않거나 업로드 파일과 다르면 합격 또는 입학이 취소될 수 있다. 최종학기가 반영된 수료(졸업)증명서와 성적증명서를 내야 하며 지원 자격을 충족하지 못하면 취소될 수 있다. 국외 발급 서류는 아포스티유 확인서를 원칙으로 하고, 불가능하면 재외교육기관확인서나 영사확인서 중 하나를 낸다."
+    },
+    {
+      "key": "notes",
+      "heading": "유의사항(지원·전형·등록)",
+      "pageStart": 11,
+      "pageEnd": 12,
+      "content": "원서접수 완료 후에는 지원 전형과 모집단위를 바꾸거나 접수를 취소할 수 없고 전형료도 돌려받을 수 없다. 단, 천재지변, 입시 시행 기관 과실 등 본인 귀책이 아닌 사유로 응시할 수 없다고 입학 관련 위원회가 판단하면 일부 또는 전액을 돌려받을 수 있다. 전적대학이 2개 이상이면 모두 입력해야 한다. 합격자는 입학처 홈페이지로 발표하며 확인 의무는 지원자에게 있다. 지원인원과 관계없이 적절한 학력수준에 미치지 못하면 선발하지 않을 수 있다. 서류 허위기재·대필·변조 등이 확인되면 합격 또는 입학을 취소하고 향후 입학할 수 없으며, 필답고사 부정행위로 불합격한 자는 향후 입학이 허가되지 않을 수 있다. 이의 신청은 지원자 본인만 입학처 이메일·전화로 할 수 있다. 편입생은 3학년 과정부터의 수업 연한 이상을 등록하고 졸업소요학점을 모두 취득해야 하며 교과과정에 따라 그보다 오래 걸릴 수 있다. 전적대학 교과목과 학점은 심사해 편입 학과 학점으로 인정될 수 있다. 정해진 기간에 등록금을 내지 않으면 등록포기로 처리한다. 결원은 2027년 2월 18일(목) 18:00까지 충원하며, 전화 통보 때 3회 통화까지 연락이 안 되면 등록 의사가 없는 것으로 본다. 본교에 등록하지 않거나 등록 후 환불받으려면 미등록 충원 시한까지 등록포기 신청을 해야 하며 등록금은 대학 등록금에 관한 규칙 제6조에 따라 돌려준다."
+    },
+    {
+      "key": "fee",
+      "heading": "전형료",
+      "pageStart": 13,
+      "pageEnd": 13,
+      "content": "전형료는 일반편입학·학사편입학 전 모집단위(약학전공 제외)가 100,000원이고 1단계 불합격자에게 20,000원을 원서접수 때 입력한 반환계좌로 돌려준다. 약학전공은 80,000원이며 반환 금액은 해당 없다. 전형료에는 원서접수 수수료가 포함돼 있다. 입학전형 수입·지출 잔액이 생기면 납부한 전형료에 비례해 반환한다."
+    },
+    {
+      "key": "contact",
+      "heading": "문의처",
+      "pageStart": 14,
+      "pageEnd": 14,
+      "content": "이화여자대학교 입학처 주소는 (03760) 서울특별시 서대문구 이화여대길 52이고 전화는 02-3277-7000, 팩스는 02-364-0208, 홈페이지는 http://admission.ewha.ac.kr이다."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "english",
+      "scopeType": "major",
+      "scopeValue": "인문과학대학, 사회과학대학, 경영대학, 신산업융합대학(식품영양학과·융합보건학과 포함), 사범대학(과학교육과·수학교육과 제외), 간호대학",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필답고사 영어, 2026. 12. 13.(일) 08:30~12:30",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "sourcePages": [
+        7,
+        5
+      ],
+      "notes": "1단계 필답고사 100%로 모집인원의 7배수를 뽑고 2단계에서 1단계 성적 60%와 서류평가 40%(전적대학 성적, 전공적합성, 발전가능성 등 종합)로 최종 선발한다. 필답고사 결시자는 불합격. 사범대학은 학사편입을 뽑지 않는다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문",
+          "자연"
+        ],
+        "subjectWeights": {
+          "영어": 100
+        },
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            7,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "key": "international",
+      "scopeType": "major",
+      "scopeValue": "스크랜튼대학 국제학부(국제학전공, 글로벌한국학전공)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필답고사 영어(영어에세이 포함), 2026. 12. 13.(일) 08:30~12:30",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "sourcePages": [
+        7,
+        9
+      ],
+      "notes": "1단계 필답고사 100%로 모집인원의 7배수를 뽑고 2단계에서 1단계 성적 60%와 서류평가 40%(전적대학 성적, 전공적합성, 발전가능성 등 종합)로 최종 선발한다. 필답고사 결시자는 불합격. 서류 제출 때 공인어학성적표(TOEFL(iBT), TOEIC, TEPS, IELTS, 2025. 3. 1. 이후 응시)를 함께 낸다. 학사편입은 국제계열 2명.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "인문"
+        ],
+        "subjectWeights": {
+          "영어": 100
+        },
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL(iBT)",
+            "TOEIC",
+            "TEPS",
+            "IELTS"
+          ],
+          "sourcePages": [
+            9
+          ],
+          "inDocumentReview": true,
+          "submissionRequired": true
+        }
+      }
+    },
+    {
+      "key": "math",
+      "scopeType": "major",
+      "scopeValue": "수학과, 통계학과, 공과대학(화공신소재공학과 제외, 융합전자반도체공학부 포함), 과학교육과(물리교육전공, 지구과학교육전공), 수학교육과, 인공지능대학(인공지능데이터사이언스학부 포함)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필답고사 수학, 2026. 12. 13.(일) 14:00~18:00",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "sourcePages": [
+        7,
+        5
+      ],
+      "notes": "1단계 필답고사 100%로 모집인원의 7배수를 뽑고 2단계에서 1단계 성적 60%와 서류평가 40%(전적대학 성적, 전공적합성, 발전가능성 등 종합)로 최종 선발한다. 필답고사 결시자는 불합격. 과학교육과·수학교육과, 융합전자반도체공학부, 인공지능데이터사이언스학부는 학사편입을 뽑지 않는다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "수학": 100
+        },
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            7,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "key": "physics",
+      "scopeType": "major",
+      "scopeValue": "물리학과",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "물리"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필답고사 물리, 2026. 12. 13.(일) 14:00~18:00",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "sourcePages": [
+        7,
+        5
+      ],
+      "notes": "1단계 필답고사 100%로 모집인원의 7배수를 뽑고 2단계에서 1단계 성적 60%와 서류평가 40%(전적대학 성적, 전공적합성, 발전가능성 등 종합)로 최종 선발한다. 필답고사 결시자는 불합격.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "물리": 100
+        },
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            7,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "key": "chemistry",
+      "scopeType": "major",
+      "scopeValue": "화학·나노과학과, 화공신소재공학과, 과학교육과(화학교육전공)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "화학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필답고사 화학, 2026. 12. 13.(일) 14:00~18:00",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "sourcePages": [
+        7,
+        5
+      ],
+      "notes": "1단계 필답고사 100%로 모집인원의 7배수를 뽑고 2단계에서 1단계 성적 60%와 서류평가 40%(전적대학 성적, 전공적합성, 발전가능성 등 종합)로 최종 선발한다. 필답고사 결시자는 불합격. 과학교육과 화학교육전공은 학사편입을 뽑지 않는다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "화학": 100
+        },
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            7,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "key": "biology",
+      "scopeType": "major",
+      "scopeValue": "생명과학과, 과학교육과(생물교육전공)",
+      "transferTypes": [
+        "일반편입",
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "생명과학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필답고사 생명과학(생물), 2026. 12. 13.(일) 14:00~18:00",
+      "stage1WrittenWeight": 100,
+      "finalWrittenWeight": 60,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": 7,
+      "stage1SelectionMaxMultiple": 7,
+      "sourcePages": [
+        7,
+        5
+      ],
+      "notes": "1단계 필답고사 100%로 모집인원의 7배수를 뽑고 2단계에서 1단계 성적 60%와 서류평가 40%(전적대학 성적, 전공적합성, 발전가능성 등 종합)로 최종 선발한다. 필답고사 결시자는 불합격. 과학교육과 생물교육전공은 학사편입을 뽑지 않는다.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "subjectWeights": {
+          "생명과학": 100
+        },
+        "englishTest": {
+          "role": "none",
+          "stage": null,
+          "weight": null,
+          "toeicMin": null,
+          "tests": [],
+          "sourcePages": [
+            7,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "key": "pharmacy",
+      "scopeType": "major",
+      "scopeValue": "약학대학 약학부 약학전공",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "필답고사 없이 전적대학 성적, 공인어학성적, 서류평가를 일괄합산해 선발",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 40,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": 0,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        8,
+        9
+      ],
+      "notes": "일반편입만 17명. 전적대학 성적 400점 만점(취득학점 가중 평균평점/만점평점 × 400), 공인어학성적 200점 만점(100 + 평가점수 × 10, TOEFL(iBT) 100·TOEIC 900·TEPS 375 이상이면 10점), 서류평가는 전공적합성·발전가능성 등. 공인어학은 2025. 3. 1. 이후 응시, MyBest Scores 불인정. 서류는 지원자 전체 제출. 전형료 80,000원.",
+      "metadata": {
+        "factStatus": "confirmed",
+        "tracks": [
+          "자연"
+        ],
+        "finalPriorUniversityWeight": 40,
+        "finalLanguageWeight": 20,
+        "englishTest": {
+          "role": "weighted",
+          "stage": "single",
+          "weight": 20,
+          "toeicMin": null,
+          "tests": [
+            "TOEFL(iBT)",
+            "TOEIC",
+            "TEPS"
+          ],
+          "sourcePages": [
+            8,
+            9
+          ]
+        }
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application",
+      "audience": "전체 지원자",
+      "label": "원서접수",
+      "startsAt": "2026-12-01T13:00:00+09:00",
+      "endsAt": "2026-12-03T17:00:00+09:00",
+      "startsOn": "2026-12-01",
+      "endsOn": "2026-12-03",
+      "displayText": "2026. 12. 1.(화) 13:00 ~ 12. 3.(목) 17:00",
+      "details": "접수 방법은 입학처 홈페이지(admission.ewha.ac.kr) 공지 예정. 접수 후 변경·취소 불가.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "venue-notice",
+      "audience": "일반편입(약학전공 제외)·학사편입 지원자",
+      "label": "고사장 확인",
+      "startsAt": "2026-12-11T17:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2026-12-11",
+      "endsOn": null,
+      "displayText": "2026. 12. 11.(금) 17:00 예정",
+      "details": "수험생 유의사항과 모집단위별 고사장을 입학처 홈페이지에 공지.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "written-exam",
+      "audience": "일반편입(약학전공 제외)·학사편입 지원자",
+      "label": "필답고사",
+      "startsAt": "2026-12-13T08:30:00+09:00",
+      "endsAt": "2026-12-13T18:00:00+09:00",
+      "startsOn": "2026-12-13",
+      "endsOn": null,
+      "displayText": "2026. 12. 13.(일) 08:30~12:30(영어), 14:00~18:00(수학·물리·화학·생명과학)",
+      "details": "영어: 인문과학·사회과학·경영·신산업융합대학, 사범대학(과학·수학교육과 제외), 간호대학, 국제학부(영어에세이 포함). 수학·과학: 자연과학·공과·인공지능대학, 과학교육과, 수학교육과. 결시하면 불합격.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "stage1-result",
+      "audience": "일반편입(약학전공 제외)·학사편입 지원자",
+      "label": "필답고사 합격자 발표",
+      "startsAt": "2026-12-18T17:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2026-12-18",
+      "endsOn": null,
+      "displayText": "2026. 12. 18.(금) 17:00 예정",
+      "details": "입학처 홈페이지 공지, 개별 안내 없음. 모집인원의 7배수.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "documents",
+      "audience": "필답고사 합격자, 약학전공 지원자 전체",
+      "label": "서류제출",
+      "startsAt": "2026-12-21T13:00:00+09:00",
+      "endsAt": "2026-12-23T13:00:00+09:00",
+      "startsOn": "2026-12-21",
+      "endsOn": "2026-12-23",
+      "displayText": "2026. 12. 21.(월) 13:00 ~ 12. 23.(수) 13:00",
+      "details": "성적·학업계획서 인터넷 입력과 서류 PDF 업로드. 우편·방문 제출 불가.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "result",
+      "audience": "전체 지원자",
+      "label": "최종 합격자 발표",
+      "startsAt": "2027-02-04T17:00:00+09:00",
+      "endsAt": null,
+      "startsOn": "2027-02-04",
+      "endsOn": null,
+      "displayText": "2027. 2. 4.(목) 17:00 예정",
+      "details": "입학처 홈페이지 공지, 개별 안내 없음.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "registration",
+      "audience": "최종 합격자",
+      "label": "등록금 납부",
+      "startsAt": "2027-02-10T09:00:00+09:00",
+      "endsAt": "2027-02-12T16:00:00+09:00",
+      "startsOn": "2027-02-10",
+      "endsOn": "2027-02-12",
+      "displayText": "2027. 2. 10.(수) ~ 2. 12.(금) 09:00~16:00",
+      "details": "납부 시간 외 납부 불가. 미납 시 등록포기 처리.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "additional-deadline",
+      "audience": "충원합격자",
+      "label": "충원합격 통보 마감",
+      "startsAt": null,
+      "endsAt": "2027-02-18T18:00:00+09:00",
+      "startsOn": "2027-02-18",
+      "endsOn": null,
+      "displayText": "2027. 2. 18.(목) 18:00까지",
+      "details": "미등록·환불 결원 충원 시한. 등록포기 신청도 이 시한까지. 전화 3회 미연결 시 등록 의사 없음으로 간주.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "scheduled"
+      }
+    },
+    {
+      "key": "original-documents",
+      "audience": "최종 등록자",
+      "label": "최종등록자 서류 제출 마감",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-02-19",
+      "endsOn": null,
+      "displayText": "2027. 2. 19.(금) 소인까지(국내 발송), 2. 22.(월) 도착분까지(해외 발송)",
+      "details": "업로드한 서류 원본 우편 제출. 국외 발급 서류는 아포스티유 등 확인서 필요.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "scheduled"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "college": "인문과학대학",
+      "category": "인문",
+      "major": "국어국문학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "인문과학대학",
+      "category": "인문",
+      "major": "중어중문학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "인문과학대학",
+      "category": "인문",
+      "major": "불어불문학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "인문과학대학",
+      "category": "인문",
+      "major": "독어독문학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 2,
+        "generalOffered": false
+      }
+    },
+    {
+      "college": "인문과학대학",
+      "category": "인문",
+      "major": "사학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "인문과학대학",
+      "category": "인문",
+      "major": "철학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "인문과학대학",
+      "category": "인문",
+      "major": "기독교학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "인문과학대학",
+      "category": "인문",
+      "major": "영어영문학부",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 3
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "정치외교학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "행정학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "경제학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "문헌정보학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "사회학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "사회복지학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "심리학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "소비자학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "커뮤니케이션·미디어학부",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 3
+      }
+    },
+    {
+      "college": "경영대학",
+      "category": "인문",
+      "major": "경영학부",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 4
+      }
+    },
+    {
+      "college": "신산업융합대학",
+      "category": "인문",
+      "major": "융합콘텐츠학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "신산업융합대학",
+      "category": "인문",
+      "major": "의류산업학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "신산업융합대학",
+      "category": "인문",
+      "major": "국제사무학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "인문",
+        "bachelorAndSpecialUnit": "인문계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "신산업융합대학",
+      "category": "자연",
+      "major": "식품영양학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "신산업융합대학",
+      "category": "자연",
+      "major": "융합보건학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "자연과학대학",
+      "category": "자연",
+      "major": "수학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "자연과학대학",
+      "category": "자연",
+      "major": "통계학과",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "자연과학대학",
+      "category": "자연",
+      "major": "물리학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "물리"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "자연과학대학",
+      "category": "자연",
+      "major": "화학·나노과학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "화학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "자연과학대학",
+      "category": "자연",
+      "major": "생명과학과",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "생명과학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "식품생명공학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "화공신소재공학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "화학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "건축학과(5년제)",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 1,
+        "programYears": 5
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "건축도시시스템공학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "환경공학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "기후에너지시스템공학과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "휴먼기계바이오공학과",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "인공지능대학",
+      "category": "자연",
+      "major": "컴퓨터공학과",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "인공지능대학",
+      "category": "자연",
+      "major": "사이버보안학과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "자연",
+        "bachelorAndSpecialUnit": "자연계열 단위",
+        "bachelorMax": 1
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "교육학과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "유아교육과",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "교육공학과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "특수교육과 유아특수교육전공",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "특수교육과 초등특수교육전공",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false,
+        "generalOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "특수교육과 중등특수교육전공",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "영어교육과",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "사회과교육과 역사교육전공",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "사회과교육과 사회교육전공",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "사회과교육과 지리교육전공",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "인문",
+      "major": "국어교육과",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "자연",
+      "major": "과학교육과 물리교육전공",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "자연",
+      "major": "과학교육과 화학교육전공",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "화학"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "자연",
+      "major": "과학교육과 생물교육전공",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "생명과학"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "자연",
+      "major": "과학교육과 지구과학교육전공",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "사범대학",
+      "category": "자연",
+      "major": "수학교육과",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "간호대학",
+      "category": "자연",
+      "major": "간호학부 간호학전공",
+      "general": 4,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "간호",
+        "bachelorAndSpecialUnit": "간호계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "간호대학",
+      "category": "자연",
+      "major": "간호학부 글로벌건강간호학전공",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "간호",
+        "bachelorAndSpecialUnit": "간호계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "약학대학",
+      "category": "자연",
+      "major": "약학부 약학전공",
+      "general": 17,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [],
+        "tableTrack": "-",
+        "bachelorOffered": false,
+        "selectionType": "일괄합산(전적대학 40%·공인어학 20%·서류 40%)"
+      }
+    },
+    {
+      "college": "스크랜튼대학",
+      "category": "인문",
+      "major": "국제학부 국제학전공",
+      "general": 3,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "국제",
+        "bachelorAndSpecialUnit": "국제계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "스크랜튼대학",
+      "category": "인문",
+      "major": "국제학부 글로벌한국학전공",
+      "general": 1,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "영어"
+        ],
+        "tableTrack": "국제",
+        "bachelorAndSpecialUnit": "국제계열 단위",
+        "bachelorMax": 2
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "융합전자반도체공학부 전자전기공학전공",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "융합전자반도체공학부 지능형반도체공학전공",
+      "general": 15,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "인공지능대학",
+      "category": "자연",
+      "major": "인공지능데이터사이언스학부 인공지능전공",
+      "general": 12,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "인공지능대학",
+      "category": "자연",
+      "major": "인공지능데이터사이언스학부 데이터사이언스전공",
+      "general": 14,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "writtenSubjects": [
+          "수학"
+        ],
+        "tableTrack": "-",
+        "bachelorOffered": false
+      }
+    },
+    {
+      "college": "학사편입 계열별 모집",
+      "category": "인문",
+      "major": "인문계열 단위(학사편입은 모집단위별 최대인원 범위 내에서 계열별 선발)",
+      "general": 0,
+      "bachelor": 36,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "unitLevel": "계열",
+        "tableTrack": "인문",
+        "majors": [
+          "국어국문학과",
+          "중어중문학과",
+          "불어불문학과",
+          "독어독문학과",
+          "사학과",
+          "철학과",
+          "기독교학과",
+          "영어영문학부",
+          "정치외교학과",
+          "행정학과",
+          "경제학과",
+          "문헌정보학과",
+          "사회학과",
+          "사회복지학과",
+          "심리학과",
+          "소비자학과",
+          "커뮤니케이션·미디어학부",
+          "경영학부",
+          "융합콘텐츠학과",
+          "의류산업학과",
+          "국제사무학과"
+        ],
+        "bachelorMaxByUnit": {
+          "국어국문학과": 2,
+          "중어중문학과": 2,
+          "불어불문학과": 2,
+          "독어독문학과": 2,
+          "사학과": 1,
+          "철학과": 1,
+          "기독교학과": 1,
+          "영어영문학부": 3,
+          "정치외교학과": 2,
+          "행정학과": 1,
+          "경제학과": 2,
+          "문헌정보학과": 1,
+          "사회학과": 1,
+          "사회복지학과": 1,
+          "심리학과": 2,
+          "소비자학과": 1,
+          "커뮤니케이션·미디어학부": 3,
+          "경영학부": 4,
+          "융합콘텐츠학과": 1,
+          "의류산업학과": 2,
+          "국제사무학과": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 계열별 모집",
+      "category": "자연",
+      "major": "자연계열 단위(학사편입은 모집단위별 최대인원 범위 내에서 계열별 선발)",
+      "general": 0,
+      "bachelor": 23,
+      "nursingNight": null,
+      "sourcePage": 3,
+      "metadata": {
+        "unitLevel": "계열",
+        "tableTrack": "자연",
+        "majors": [
+          "식품영양학과",
+          "융합보건학과",
+          "수학과",
+          "통계학과",
+          "물리학과",
+          "화학·나노과학과",
+          "생명과학과",
+          "식품생명공학과",
+          "화공신소재공학과",
+          "건축학과(5년제)",
+          "건축도시시스템공학과",
+          "환경공학과",
+          "기후에너지시스템공학과",
+          "휴먼기계바이오공학과",
+          "컴퓨터공학과",
+          "사이버보안학과"
+        ],
+        "bachelorMaxByUnit": {
+          "식품영양학과": 2,
+          "융합보건학과": 1,
+          "수학과": 1,
+          "통계학과": 2,
+          "물리학과": 1,
+          "화학·나노과학과": 2,
+          "생명과학과": 2,
+          "식품생명공학과": 1,
+          "화공신소재공학과": 2,
+          "건축학과(5년제)": 1,
+          "건축도시시스템공학과": 1,
+          "환경공학과": 1,
+          "기후에너지시스템공학과": 1,
+          "휴먼기계바이오공학과": 2,
+          "컴퓨터공학과": 2,
+          "사이버보안학과": 1
+        }
+      }
+    },
+    {
+      "college": "학사편입 계열별 모집",
+      "category": "자연",
+      "major": "간호계열 단위(학사편입은 모집단위별 최대인원 범위 내에서 계열별 선발)",
+      "general": 0,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "unitLevel": "계열",
+        "tableTrack": "간호",
+        "majors": [
+          "간호학부 간호학전공",
+          "간호학부 글로벌건강간호학전공"
+        ],
+        "bachelorMaxByUnit": {
+          "간호학부 간호학전공": 2,
+          "간호학부 글로벌건강간호학전공": 2
+        }
+      }
+    },
+    {
+      "college": "학사편입 계열별 모집",
+      "category": "인문",
+      "major": "국제계열 단위(학사편입은 모집단위별 최대인원 범위 내에서 계열별 선발)",
+      "general": 0,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "unitLevel": "계열",
+        "tableTrack": "국제",
+        "majors": [
+          "국제학부 국제학전공",
+          "국제학부 글로벌한국학전공"
+        ],
+        "bachelorMaxByUnit": {
+          "국제학부 국제학전공": 2,
+          "국제학부 글로벌한국학전공": 2
+        }
+      }
+    }
+  ],
+  "validation": {
+    "expectedProgramRows": 66,
+    "expectedGeneralTotal": 199,
+    "expectedBachelorTotal": 63,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 7,
+    "expectedScheduleRows": 9,
+    "tablesChecked": [
+      "PDF 3·4페이지 모집단위 및 모집인원 표(렌더링 육안 대조, 총계 일반 199·학사 63, 학사 계열별 인문 36·자연 23·간호 2·국제 2)",
+      "PDF 5페이지 전형 일정 표(렌더링 육안 대조, 요일 검산)",
+      "PDF 7페이지 단계별 전형·모집단위별 필답고사 과목, 8페이지 약학전공 반영비율·공인어학 환산표(렌더링 육안 대조)",
+      "PDF 13페이지 전형료"
+    ],
+    "notes": [
+      "PDF 텍스트 레이어 13/14페이지(1쪽 표지는 글꼴 인코딩 깨짐), 페이지 번호는 PDF 물리 페이지 기준(인쇄 쪽번호 = 물리 페이지 - 1)",
+      "학사편입은 모집단위별 최대인원 범위에서 계열별로 뽑으므로 모집단위 행은 bachelor 0과 metadata.bachelorMax·bachelorAndSpecialUnit으로 두고, 계열 단위 행 4개(인문 36·자연 23·간호 2·국제 2)에 계열 인원을 넣어 합계 63을 맞췄다.",
+      "인문·자연계열은 모집단위별 최대인원 합(36·23)이 계열 인원과 같고, 간호·국제계열은 최대인원 합이 4명이지만 계열 인원은 2명이다.",
+      "1단계 7배수가 학사편입에서 모집단위 기준인지 계열 기준인지는 요강에 적혀 있지 않다.",
+      "사범대학 계열은 표에서 '-'라 필답 과목 기준으로 영어 모집단위는 인문, 과학교육과·수학교육과는 자연으로 두고 metadata.tableTrack에 '-'를 남겼다."
+    ]
+  }
+}

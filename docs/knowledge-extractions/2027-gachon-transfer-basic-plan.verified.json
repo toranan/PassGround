@@ -1,0 +1,1142 @@
+{
+  "schemaVersion": 1,
+  "document": {
+    "examSlug": "transfer",
+    "university": "가천대학교",
+    "campus": "전체",
+    "admissionYear": 2027,
+    "documentType": "기본계획",
+    "title": "2027학년도 가천대학교 편입학 모집 안내(예정사항)",
+    "sourceFile": "2027학년도_가천대학교_기본계획.pdf",
+    "sourceUrl": null,
+    "sha256": "5cde20702c417f47ce21fc2d53fa4265fc3cad952c559cb4f2f1db995bdec1c0",
+    "fileSizeBytes": 380247,
+    "pageCount": 5,
+    "reviewStatus": "verified",
+    "lifecycleStatus": "active",
+    "verifiedAt": "2026-11-09T00:00:00+09:00",
+    "metadata": {
+      "language": "ko",
+      "textLayer": true,
+      "publicationStage": "basic_plan",
+      "factAvailability": {
+        "recruitmentQuota": "available",
+        "exactSchedule": "partial",
+        "detailedEligibility": "deferred",
+        "detailedSelection": "available",
+        "writtenSubjects": "available",
+        "examTime": "deferred"
+      },
+      "finalGuideExpected": "11월 중순 예정",
+      "notice": "가천대학교 2027학년도 편입학 모집 예정사항이며 교육부 지침 및 입시 여건의 변화 등에 따라 변경될 수 있다. 11월 중순 발표 예정인 편입학 모집요강을 확인해야 한다.",
+      "extractionScope": "전형요약, 모집인원, 전형일정 전체 전사. 지원자격 세부는 원문에 없음.",
+      "sourceLocalPath": "/Users/anseung-won/Desktop/편입학pdf모음/2027기본계획모음/완료/2027학년도_가천대학교_기본계획.pdf"
+    }
+  },
+  "sections": [
+    {
+      "key": "document-status",
+      "heading": "문서 상태",
+      "pageStart": 1,
+      "pageEnd": 1,
+      "content": "이 문서는 2027학년도 가천대학교 편입학 모집 예정사항이다. 교육부 지침 및 입시 여건의 변화 등에 따라 일정, 전형 운영 및 평가 방식은 변경될 수 있으며, 11월 중순 발표 예정인 편입학 모집요강을 반드시 확인해야 한다."
+    },
+    {
+      "key": "schedule",
+      "heading": "전형 일정",
+      "pageStart": 5,
+      "pageEnd": 5,
+      "content": "원서접수는 2026년 12월 2일(수) 09:00부터 12월 4일(금) 18:00까지 본 대학 입학처 홈페이지에서 한다. 서류제출은 2026년 12월 2일(수)부터 2027년 1월 22일(금) 13:00까지 원서접수 사이트에서 온라인으로 한다. 필기고사와 면접고사 고사장 확인은 2026년 12월 18일(금)이다. 필기고사는 2026년 12월 28일(월), 면접고사는 2027년 1월 20일(수)이다. 전형일은 원서접수 마감 후 지원자 수에 의해 변경될 수 있고, 세부일정은 개별 통지하지 않는다. 고사 시 신분증과 수험표를 지참해야 한다. 합격자 발표, 등록금 납부, 충원합격자 발표 및 등록은 추후 공지 예정이다."
+    },
+    {
+      "key": "selection-summary",
+      "heading": "전형요약 및 주요사항",
+      "pageStart": 3,
+      "pageEnd": 3,
+      "content": "우선선발(일반·학사편입) 경영학과·회계세무학과는 자격실적심사 55%와 면접고사 45%다. 일반편입학 영어고사 100% 모집단위는 경영학과, 회계세무학과, 관광경영학과, 의료산업경영학과, 미디어커뮤니케이션학과, 경제학과, 응용통계학과, 사회복지학과, 심리학과, 패션산업학과, 한국어문학과, 영미어문학과, 법학과, 경찰행정학과, 행정학과, 도시계획학전공, 조경학전공, 식품영양학과, 간호학과, 치위생학과, 물리치료학과, 방사선학과이다. 일반편입학 수학고사 100% 모집단위는 금융수학전공, 빅데이터경영전공, 건축공학전공, 화공생명공학전공, 배터리공학전공, 기계공학전공, 설비·소방공학전공, 스마트팩토리전공, 토목환경공학과, 신소재공학과, 바이오나노학과, 식품생명공학과, 생명과학과, 반도체물리학과, 화학과, 전자공학과, 반도체공학과, 시스템반도체학과, 인공지능학과, 컴퓨터공학과, 스마트보안학과, 전기공학과, 스마트시티학과, 의공학과, 바이오로직스학과이다. 학사편입학 영어고사 100% 모집단위는 경영학과, 회계세무학과, 관광경영학과, 의료산업경영학과, 미디어커뮤니케이션학과, 경제학과, 응용통계학과, 사회복지학과, 심리학과, 패션산업학과, 한국어문학과, 영미어문학과, 법학과, 경찰행정학과, 행정학과, 도시계획학전공, 식품영양학과, 치위생학과, 물리치료학과, 방사선학과이다. 학사편입학 수학고사 100% 모집단위는 금융수학전공, 빅데이터경영전공, 화공생명공학전공, 배터리공학전공, 기계공학전공, 설비·소방공학전공, 스마트팩토리전공, 토목환경공학과, 신소재공학과, 바이오나노학과, 식품생명공학과, 생명과학과, 반도체물리학과, 화학과, 전자공학과, 반도체공학과, 시스템반도체학과, 인공지능학과, 컴퓨터공학과, 스마트보안학과, 전기공학과, 스마트시티학과이다. 간호학과 일반·농어촌 지원자는 전적대학 전공이 간호학과인 경우에 한한다."
+    },
+    {
+      "key": "special-quotas",
+      "heading": "특별전형 전형방법과 모집인원",
+      "pageStart": 3,
+      "pageEnd": 4,
+      "content": "농어촌은 경제학과·응용통계학과·사회복지학과·법학과·간호학과·치위생학과가 영어고사 100%, 식품생명공학과·생명과학과·화학과·반도체공학과가 수학고사 100%이며 모집인원은 합계 11명(경제학과 1명, 응용통계학과 1명, 사회복지학과 1명, 법학과 1명, 식품생명공학과 1명, 생명과학과 1명, 화학과 1명, 반도체공학과 1명, 간호학과 1명, 치위생학과 2명)이다. 특성화고교는 경영학과·행정학과가 영어고사 100%, 화공생명공학전공이 수학고사 100%이며 합계 3명(경영학과 1명, 행정학과 1명, 화공생명공학전공 1명)이다. 의료인력 및 유치원교사 양성 관련학과 전문학사학위 소지자는 영어고사 40%, 면접고사 30%, 전적대학성적 30%이며 합계 42명(유아교육학과 5명, 간호학과 25명, 치위생학과 4명, 물리치료학과 4명, 방사선학과 4명)이다. 재외국민 및 외국인은 면접고사 100%이며 합계 12명(건축공학전공 2명, 전자공학과 1명, 반도체공학과 1명, 인공지능학과 1명, 컴퓨터공학과 1명, 운동재활학과 1명, 시각디자인전공 1명, 바이오로직스학과 1명, 간호학과 1명, 치위생학과 1명, 물리치료학과 1명)이다. 군위탁은 교육부 추천인원에 한하여 모집하며 면접고사 100%다."
+    },
+    {
+      "key": "quota-notes",
+      "heading": "모집인원 합계와 유의사항",
+      "pageStart": 4,
+      "pageEnd": 4,
+      "content": "모집인원 합계는 일반 442명, 학사 81명, 농어촌 11명, 특성화고교 3명, 재외국민 및 외국인 12명, 의료인력 및 유치원교사 42명이다. 간호학과, 치위생학과, 물리치료학과, 방사선학과는 메디컬캠퍼스(인천)에 개설된 모집단위다. 경영학과와 회계세무학과의 모집인원은 우선선발 인원을 포함하며, 우선선발은 모집인원 중 최대 30%(소수점 이하 버림)까지 선발할 수 있고 미충원분은 일반선발로 이월한다. 간호학과는 일반 및 농어촌 전형에 한하여 전적대학 전공이 간호학과인 경우에만 지원할 수 있다."
+    }
+  ],
+  "selectionRules": [
+    {
+      "key": "priority",
+      "scopeType": "major",
+      "scopeValue": "경영학과, 회계세무학과",
+      "transferTypes": [
+        "우선선발(일반편입)",
+        "우선선발(학사편입)"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "면접고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": null,
+      "finalDocumentWeight": 55,
+      "finalInterviewWeight": 45,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "자격실적심사 55% + 면접고사 45%. 우선선발은 모집인원 중 최대 30%(소수점 이하 버림)까지 선발하며 미충원분은 일반선발로 이월.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "인문"
+        ]
+      }
+    },
+    {
+      "key": "general-english",
+      "scopeType": "major",
+      "scopeValue": "경영학과, 회계세무학과, 관광경영학과, 의료산업경영학과, 미디어커뮤니케이션학과, 경제학과, 응용통계학과, 사회복지학과, 심리학과, 패션산업학과, 한국어문학과, 영미어문학과, 법학과, 경찰행정학과, 행정학과, 도시계획학전공, 조경학전공, 식품영양학과, 간호학과, 치위생학과, 물리치료학과, 방사선학과",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "영어고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "영어고사 100%. 필기 2026.12.28.(월). 간호학과는 전적대학 전공이 간호학과인 경우에 한해 지원 가능.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "인문"
+        ]
+      }
+    },
+    {
+      "key": "general-math",
+      "scopeType": "major",
+      "scopeValue": "금융수학전공, 빅데이터경영전공, 건축공학전공, 화공생명공학전공, 배터리공학전공, 기계공학전공, 설비·소방공학전공, 스마트팩토리전공, 토목환경공학과, 신소재공학과, 바이오나노학과, 식품생명공학과, 생명과학과, 반도체물리학과, 화학과, 전자공학과, 반도체공학과, 시스템반도체학과, 인공지능학과, 컴퓨터공학과, 스마트보안학과, 전기공학과, 스마트시티학과, 의공학과, 바이오로직스학과",
+      "transferTypes": [
+        "일반편입"
+      ],
+      "writtenSubjects": [
+        "수학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "수학고사 100%. 필기 2026.12.28.(월).",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "자연"
+        ]
+      }
+    },
+    {
+      "key": "bachelor-english",
+      "scopeType": "major",
+      "scopeValue": "경영학과, 회계세무학과, 관광경영학과, 의료산업경영학과, 미디어커뮤니케이션학과, 경제학과, 응용통계학과, 사회복지학과, 심리학과, 패션산업학과, 한국어문학과, 영미어문학과, 법학과, 경찰행정학과, 행정학과, 도시계획학전공, 식품영양학과, 치위생학과, 물리치료학과, 방사선학과",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "영어고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "영어고사 100%. 필기 2026.12.28.(월).",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "인문"
+        ]
+      }
+    },
+    {
+      "key": "bachelor-math",
+      "scopeType": "major",
+      "scopeValue": "금융수학전공, 빅데이터경영전공, 화공생명공학전공, 배터리공학전공, 기계공학전공, 설비·소방공학전공, 스마트팩토리전공, 토목환경공학과, 신소재공학과, 바이오나노학과, 식품생명공학과, 생명과학과, 반도체물리학과, 화학과, 전자공학과, 반도체공학과, 시스템반도체학과, 인공지능학과, 컴퓨터공학과, 스마트보안학과, 전기공학과, 스마트시티학과",
+      "transferTypes": [
+        "학사편입"
+      ],
+      "writtenSubjects": [
+        "수학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "수학고사 100%. 필기 2026.12.28.(월).",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "자연"
+        ]
+      }
+    },
+    {
+      "key": "rural-english",
+      "scopeType": "major",
+      "scopeValue": "경제학과, 응용통계학과, 사회복지학과, 법학과, 간호학과, 치위생학과",
+      "transferTypes": [
+        "농어촌 특별전형"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "영어고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "영어고사 100%. 간호학과는 전적대학 전공이 간호학과인 경우에 한해 지원 가능.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "인문"
+        ]
+      }
+    },
+    {
+      "key": "rural-math",
+      "scopeType": "major",
+      "scopeValue": "식품생명공학과, 생명과학과, 화학과, 반도체공학과",
+      "transferTypes": [
+        "농어촌 특별전형"
+      ],
+      "writtenSubjects": [
+        "수학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "수학고사 100%.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "자연"
+        ]
+      }
+    },
+    {
+      "key": "specialized-english",
+      "scopeType": "major",
+      "scopeValue": "경영학과, 행정학과",
+      "transferTypes": [
+        "특성화고교 특별전형"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "영어고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "영어고사 100%.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "인문"
+        ]
+      }
+    },
+    {
+      "key": "specialized-math",
+      "scopeType": "major",
+      "scopeValue": "화공생명공학전공",
+      "transferTypes": [
+        "특성화고교 특별전형"
+      ],
+      "writtenSubjects": [
+        "수학"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "수학고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 100,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 0,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "수학고사 100%.",
+      "metadata": {
+        "factStatus": "provisional",
+        "tracks": [
+          "자연"
+        ]
+      }
+    },
+    {
+      "key": "medical-teacher",
+      "scopeType": "major",
+      "scopeValue": "유아교육학과, 간호학과, 치위생학과, 방사선학과, 물리치료학과",
+      "transferTypes": [
+        "의료인력 및 유치원교사 양성 관련학과 전문학사학위 소지자"
+      ],
+      "writtenSubjects": [
+        "영어"
+      ],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "영어고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 40,
+      "finalDocumentWeight": 30,
+      "finalInterviewWeight": 30,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "영어고사 40% + 면접고사 30% + 전적대학성적 30%. finalDocumentWeight는 전적대학성적.",
+      "metadata": {
+        "factStatus": "provisional"
+      }
+    },
+    {
+      "key": "overseas-foreign",
+      "scopeType": "major",
+      "scopeValue": "건축공학전공, 전자공학과, 반도체공학과, 인공지능학과, 컴퓨터공학과, 시각디자인전공, 운동재활학과, 바이오로직스학과, 간호학과, 치위생학과, 물리치료학과",
+      "transferTypes": [
+        "재외국민 및 외국인"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "면접고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 100,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "면접고사 100%. 면접 2027.1.20.(수).",
+      "metadata": {
+        "factStatus": "provisional"
+      }
+    },
+    {
+      "key": "military",
+      "scopeType": "major",
+      "scopeValue": "교육부 추천인원",
+      "transferTypes": [
+        "군위탁"
+      ],
+      "writtenSubjects": [],
+      "examMinutes": null,
+      "questionCount": null,
+      "examFormat": "면접고사",
+      "stage1WrittenWeight": null,
+      "finalWrittenWeight": 0,
+      "finalDocumentWeight": 0,
+      "finalInterviewWeight": 100,
+      "finalPracticalWeight": null,
+      "stage1SelectionMinMultiple": null,
+      "stage1SelectionMaxMultiple": null,
+      "sourcePages": [
+        3
+      ],
+      "notes": "교육부 추천인원에 한하여 모집. 면접고사 100%.",
+      "metadata": {
+        "factStatus": "provisional"
+      }
+    }
+  ],
+  "scheduleEvents": [
+    {
+      "key": "application",
+      "audience": "전체 지원자",
+      "label": "원서접수",
+      "startsAt": "2026-12-02T09:00:00+09:00",
+      "endsAt": "2026-12-04T18:00:00+09:00",
+      "startsOn": "2026-12-02",
+      "endsOn": "2026-12-04",
+      "displayText": "2026. 12. 2.(수) 09:00 ~ 12. 4.(금) 18:00",
+      "details": "본 대학 입학처 홈페이지.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "minute",
+        "factStatus": "provisional"
+      }
+    },
+    {
+      "key": "documents-deadline",
+      "audience": "전체 지원자",
+      "label": "서류제출 마감",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-22",
+      "endsOn": null,
+      "displayText": "2026. 12. 2.(수) ~ 2027. 1. 22.(금) 13:00까지",
+      "details": "원서접수 사이트에서 온라인 제출.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "provisional"
+      }
+    },
+    {
+      "key": "venue-check",
+      "audience": "필기·면접 응시자",
+      "label": "필기·면접 고사장 확인",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2026-12-18",
+      "endsOn": null,
+      "displayText": "2026. 12. 18.(금)",
+      "details": "세부일정은 개별 통지하지 않으므로 입학처 홈페이지에서 직접 확인.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "provisional"
+      }
+    },
+    {
+      "key": "written-exam",
+      "audience": "필기고사 응시자",
+      "label": "필기고사",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2026-12-28",
+      "endsOn": null,
+      "displayText": "2026. 12. 28.(월)",
+      "details": "전형일은 원서접수 마감 후 지원자 수에 의해 변경될 수 있음. 신분증과 수험표 지참.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "provisional"
+      }
+    },
+    {
+      "key": "interview",
+      "audience": "면접고사 응시자",
+      "label": "면접고사",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": "2027-01-20",
+      "endsOn": null,
+      "displayText": "2027. 1. 20.(수)",
+      "details": "전형일은 원서접수 마감 후 지원자 수에 의해 변경될 수 있음. 신분증과 수험표 지참.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "day",
+        "factStatus": "provisional"
+      }
+    },
+    {
+      "key": "result",
+      "audience": "전체 지원자",
+      "label": "합격자 발표",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": null,
+      "endsOn": null,
+      "displayText": "추후 공지 예정",
+      "details": "본 대학 입학처 홈페이지.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "period",
+        "factStatus": "provisional"
+      }
+    },
+    {
+      "key": "registration",
+      "audience": "합격자",
+      "label": "등록금 납부",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": null,
+      "endsOn": null,
+      "displayText": "추후 공지 예정",
+      "details": "본 대학 입학처 홈페이지.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "period",
+        "factStatus": "provisional"
+      }
+    },
+    {
+      "key": "additional",
+      "audience": "충원 대상자",
+      "label": "충원합격자 발표 및 등록",
+      "startsAt": null,
+      "endsAt": null,
+      "startsOn": null,
+      "endsOn": null,
+      "displayText": "추후 공지 예정",
+      "details": "본 대학 입학처 홈페이지.",
+      "sourcePage": 5,
+      "metadata": {
+        "precision": "period",
+        "factStatus": "provisional"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "college": "경영대학",
+      "category": "인문",
+      "major": "경영학과",
+      "general": 25,
+      "bachelor": 6,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "specializedHighSchool": 1,
+        "priorityIncluded": true
+      }
+    },
+    {
+      "college": "경영대학",
+      "category": "인문",
+      "major": "회계세무학과",
+      "general": 5,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "priorityIncluded": true
+      }
+    },
+    {
+      "college": "경영대학",
+      "category": "인문",
+      "major": "관광경영학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "경영대학",
+      "category": "인문",
+      "major": "의료산업경영학과",
+      "general": 3,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "경영대학",
+      "category": "자연",
+      "major": "금융수학전공",
+      "general": 10,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "경영대학",
+      "category": "자연",
+      "major": "빅데이터경영전공",
+      "general": 7,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "미디어커뮤니케이션학과",
+      "general": 8,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "경제학과",
+      "general": 10,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "rural": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "응용통계학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "rural": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "사회복지학과",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "rural": 1
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "기타",
+      "major": "유아교육학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "medicalOrTeacher": 5
+      }
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "심리학과",
+      "general": 9,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "사회과학대학",
+      "category": "인문",
+      "major": "패션산업학과",
+      "general": 8,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "AI인문대학",
+      "category": "인문",
+      "major": "한국어문학과",
+      "general": 14,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "AI인문대학",
+      "category": "인문",
+      "major": "영미어문학과",
+      "general": 14,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "법과대학",
+      "category": "인문",
+      "major": "법학과",
+      "general": 7,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "rural": 1
+      }
+    },
+    {
+      "college": "법과대학",
+      "category": "인문",
+      "major": "경찰행정학과",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "법과대학",
+      "category": "인문",
+      "major": "행정학과",
+      "general": 15,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "specializedHighSchool": 1
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "인문",
+      "major": "도시계획학전공",
+      "general": 7,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "공과대학",
+      "category": "인문",
+      "major": "조경학전공",
+      "general": 2,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "건축공학전공",
+      "general": 11,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "overseasForeign": 2
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "화공생명공학전공",
+      "general": 27,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "specializedHighSchool": 1
+      }
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "배터리공학전공",
+      "general": 14,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "기계공학전공",
+      "general": 20,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "설비·소방공학전공",
+      "general": 3,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "스마트팩토리전공",
+      "general": 12,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "토목환경공학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "공과대학",
+      "category": "자연",
+      "major": "신소재공학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "바이오나노대학",
+      "category": "자연",
+      "major": "바이오나노학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "바이오나노대학",
+      "category": "자연",
+      "major": "식품생명공학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "rural": 1
+      }
+    },
+    {
+      "college": "바이오나노대학",
+      "category": "인문",
+      "major": "식품영양학과",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "바이오나노대학",
+      "category": "자연",
+      "major": "생명과학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "rural": 1
+      }
+    },
+    {
+      "college": "바이오나노대학",
+      "category": "자연",
+      "major": "반도체물리학과",
+      "general": 9,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "바이오나노대학",
+      "category": "자연",
+      "major": "화학과",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "rural": 1
+      }
+    },
+    {
+      "college": "반도체대학",
+      "category": "자연",
+      "major": "전자공학과",
+      "general": 25,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "overseasForeign": 1
+      }
+    },
+    {
+      "college": "반도체대학",
+      "category": "자연",
+      "major": "반도체공학과",
+      "general": 15,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "rural": 1,
+        "overseasForeign": 1
+      }
+    },
+    {
+      "college": "반도체대학",
+      "category": "자연",
+      "major": "시스템반도체학과",
+      "general": 2,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "AI·컴퓨팅대학",
+      "category": "자연",
+      "major": "인공지능학과",
+      "general": 26,
+      "bachelor": 4,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "overseasForeign": 1
+      }
+    },
+    {
+      "college": "AI·컴퓨팅대학",
+      "category": "자연",
+      "major": "컴퓨터공학과",
+      "general": 15,
+      "bachelor": 3,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "overseasForeign": 1
+      }
+    },
+    {
+      "college": "IT융합대학",
+      "category": "자연",
+      "major": "스마트보안학과",
+      "general": 6,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "IT융합대학",
+      "category": "자연",
+      "major": "전기공학과",
+      "general": 8,
+      "bachelor": 2,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "IT융합대학",
+      "category": "자연",
+      "major": "스마트시티학과",
+      "general": 7,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "IT융합대학",
+      "category": "자연",
+      "major": "의공학과",
+      "general": 10,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {}
+    },
+    {
+      "college": "예술·체육대학",
+      "category": "기타",
+      "major": "운동재활학과",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "overseasForeign": 1
+      }
+    },
+    {
+      "college": "예술·체육대학",
+      "category": "기타",
+      "major": "시각디자인전공",
+      "general": 0,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "overseasForeign": 1
+      }
+    },
+    {
+      "college": "약학대학",
+      "category": "자연",
+      "major": "바이오로직스학과",
+      "general": 22,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "overseasForeign": 1
+      }
+    },
+    {
+      "college": "간호대학",
+      "category": "인문",
+      "major": "간호학과",
+      "general": 5,
+      "bachelor": 0,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "rural": 1,
+        "overseasForeign": 1,
+        "medicalOrTeacher": 25,
+        "campus": "메디컬캠퍼스(인천)",
+        "nursingMajorOnly": true
+      }
+    },
+    {
+      "college": "의과학대학",
+      "category": "인문",
+      "major": "치위생학과",
+      "general": 5,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "rural": 2,
+        "overseasForeign": 1,
+        "medicalOrTeacher": 4,
+        "campus": "메디컬캠퍼스(인천)"
+      }
+    },
+    {
+      "college": "의과학대학",
+      "category": "인문",
+      "major": "물리치료학과",
+      "general": 3,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "overseasForeign": 1,
+        "medicalOrTeacher": 4,
+        "campus": "메디컬캠퍼스(인천)"
+      }
+    },
+    {
+      "college": "의과학대학",
+      "category": "인문",
+      "major": "방사선학과",
+      "general": 2,
+      "bachelor": 1,
+      "nursingNight": null,
+      "sourcePage": 4,
+      "metadata": {
+        "medicalOrTeacher": 4,
+        "campus": "메디컬캠퍼스(인천)"
+      }
+    }
+  ],
+  "validation": {
+    "expectedProgramRows": 50,
+    "expectedGeneralTotal": 442,
+    "expectedBachelorTotal": 81,
+    "expectedNursingNightTotal": 0,
+    "expectedSelectionRuleRows": 12,
+    "expectedScheduleRows": 8,
+    "tablesChecked": [
+      "PDF 3페이지 전형요약 표",
+      "PDF 4페이지 모집인원 표(열별 합계를 계 행과 대조)",
+      "PDF 5페이지 전형일정 표"
+    ],
+    "notes": [
+      "PDF 2~5페이지는 펼침면 원본을 cropBox로 잘라 쓴 구조다. 화면에 안 보이는 cropBox 밖 내용은 쓰지 않았다.",
+      "조경학전공·건축공학전공 등 빈칸은 0명으로 저장했다."
+    ]
+  }
+}
