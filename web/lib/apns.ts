@@ -131,7 +131,8 @@ export async function sendPushToUser(userId: string, message: PushMessage): Prom
 }
 
 // 최신뉴스가 올라오면 알림을 켜 둔 모든 기기에 보낸다.
-export async function sendNewsPush(params: { title: string; postId: string }): Promise<void> {
+// postId가 없으면 글 없이 알림만 간다(마감 임박 안내 등). 앱은 누르면 앱만 연다.
+export async function sendNewsPush(params: { title: string; postId?: string }): Promise<{ sent: number; failed: number }> {
   const { data, error } = await getSupabaseAdmin()
     .from("push_devices")
     .select("token,environment")
@@ -139,12 +140,13 @@ export async function sendNewsPush(params: { title: string; postId: string }): P
     .limit(10000);
   if (error) {
     console.warn("push_devices 조회 실패:", error.message);
-    return;
+    return { sent: 0, failed: 0 };
   }
   const result = await sendPushToDevices((data ?? []) as PushDevice[], {
     title: "합격판 최신뉴스",
     body: params.title,
-    data: { type: "news", postId: params.postId, boardSlug: "news" },
+    data: params.postId ? { type: "news", postId: params.postId, boardSlug: "news" } : { type: "news" },
   });
-  console.info(`news push sent=${result.sent} failed=${result.failed}`);
+  console.info(`news push sent=${result.sent} failed=${result.failed}${params.postId ? "" : " (push only)"}`);
+  return result;
 }

@@ -929,6 +929,37 @@ export default function AdminPage() {
     }
   };
 
+  // 글 없이 최신뉴스 알림만 보낸다(오늘 마감 안내 등). 문구는 알림 문구 칸을 쓴다.
+  const handleSendPushOnly = async () => {
+    const pushText = newsPushMessage.trim();
+    if (!pushText) {
+      setMessage("알림 문구를 입력해줘.");
+      return;
+    }
+    const token = await resolveUsableAccessToken();
+    if (!token) return;
+    setSubmitting(true);
+    setMessage("");
+    try {
+      const res = await fetch("/api/admin/push", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify({ message: pushText }),
+      });
+      const payload = (await res.json().catch(() => null)) as { ok?: boolean; sent?: number; failed?: number; error?: string } | null;
+      if (!res.ok || !payload?.ok) {
+        setMessage(payload?.error || "알림 보내기에 실패했습니다.");
+        return;
+      }
+      setNewsPushMessage("");
+      setMessage(`알림만 보냈습니다. (성공 ${payload.sent ?? 0}, 실패 ${payload.failed ?? 0})`);
+    } catch {
+      setMessage("알림 보내기 중 오류가 발생했습니다.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
   const handleSaveNews = async () => {
     let token = await resolveUsableAccessToken();
     if (!token) return;
@@ -1967,12 +1998,22 @@ export default function AdminPage() {
                             앱 알림 보내기
                           </label>
                           {newsSendPush ? (
-                            <Input
-                              placeholder="알림 문구 (비우면 뉴스 제목)"
-                              value={newsPushMessage}
-                              onChange={(e) => setNewsPushMessage(e.target.value)}
-                              disabled={submitting}
-                            />
+                            <>
+                              <Input
+                                placeholder="알림 문구 (비우면 뉴스 제목)"
+                                value={newsPushMessage}
+                                onChange={(e) => setNewsPushMessage(e.target.value)}
+                                disabled={submitting}
+                              />
+                              <Button
+                                variant="outline"
+                                size="sm"
+                                onClick={handleSendPushOnly}
+                                disabled={submitting || !newsPushMessage.trim()}
+                              >
+                                글 없이 알림만 보내기
+                              </Button>
+                            </>
                           ) : (
                             <p className="text-xs text-muted-foreground">이 글은 알림 없이 올라갑니다.</p>
                           )}
