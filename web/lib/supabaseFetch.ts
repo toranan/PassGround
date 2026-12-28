@@ -18,7 +18,7 @@ export const supabaseFetch: typeof fetch = async (input, init) => {
 };
 
 // 앱 첫 화면(/api/mobile/home)은 글 목록으로 채워진다. 점검 중이면 이 안내 글 하나를 목록에 넣어 새 앱 버전 없이도 보이게 한다.
-export function maintenanceFeedItem() {
+export function maintenanceFeedItem(message: string = MAINTENANCE_MESSAGE) {
   return {
     id: "service-maintenance",
     boardSlug: "news",
@@ -26,7 +26,7 @@ export function maintenanceFeedItem() {
     post: {
       id: "service-maintenance",
       title: "🛠 더 나은 서비스를 위한 개편 작업 중이에요",
-      content: MAINTENANCE_MESSAGE,
+      content: message,
       authorName: "합격판",
       verificationLevel: "none",
       commentCount: 0,

@@ -5,6 +5,7 @@ import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
 import { getSupabaseServer } from "@/lib/supabaseServer";
 import { stripNewsResources } from "@/lib/newsResources";
 import { MAINTENANCE_MESSAGE, maintenanceFeedItem } from "@/lib/supabaseFetch";
+import { readMaintenance } from "@/lib/maintenance";
 
 type PostRow = {
   id: string;
@@ -166,6 +167,22 @@ export async function GET(request: Request) {
         source: "no-board",
       }),
       bypassCache
+    );
+  }
+
+  const maintenance = await readMaintenance();
+  if (maintenance.on) {
+    const notice = maintenanceFeedItem(maintenance.message);
+    return NextResponse.json(
+      {
+        ok: true,
+        exam: { slug: examInfo.examSlug, name: examInfo.examName, description: examInfo.description },
+        realtimePosts: [notice],
+        latestPosts: [notice],
+        latestNewsPosts: [notice],
+        source: "maintenance",
+      },
+      { headers: { "Cache-Control": "no-store" } }
     );
   }
 
