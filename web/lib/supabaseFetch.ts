@@ -16,3 +16,25 @@ export const supabaseFetch: typeof fetch = async (input, init) => {
     headers: { "Content-Type": "application/json", "Retry-After": "600", "Cache-Control": "no-store" },
   });
 };
+
+// 앱 첫 화면(/api/mobile/home)은 글 목록으로 채워진다. 점검 중이면 이 안내 글 하나를 목록에 넣어 새 앱 버전 없이도 보이게 한다.
+export function maintenanceFeedItem() {
+  return {
+    id: "service-maintenance",
+    boardSlug: "news",
+    boardName: "공지",
+    post: {
+      id: "service-maintenance",
+      title: "서비스 점검 중입니다",
+      content: MAINTENANCE_MESSAGE,
+      authorName: "합격판",
+      verificationLevel: "none",
+      commentCount: 0,
+      likeCount: 0,
+      viewCount: 0,
+      timeLabel: "방금",
+      createdAt: new Date().toISOString(),
+      isSample: false,
+    },
+  };
+}

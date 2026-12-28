@@ -4,6 +4,7 @@ import { ENABLE_CPA, SHOW_VERIFICATION_BADGES } from "@/lib/featureFlags";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
 import { getSupabaseServer } from "@/lib/supabaseServer";
 import { stripNewsResources } from "@/lib/newsResources";
+import { MAINTENANCE_MESSAGE, maintenanceFeedItem } from "@/lib/supabaseFetch";
 
 type PostRow = {
   id: string;
@@ -171,11 +172,26 @@ export async function GET(request: Request) {
   const supabase = getSupabaseServer();
   const admin = getSupabaseAdmin();
 
-  const { data: boardRows } = await supabase
+  const { data: boardRows, error: boardError } = await supabase
     .from("boards")
     .select("id,slug,name,exams!inner(slug)")
     .eq("exams.slug", exam)
     .in("slug", allBoardSlugs);
+
+  if (boardError?.message === MAINTENANCE_MESSAGE) {
+    const notice = maintenanceFeedItem();
+    return NextResponse.json(
+      {
+        ok: true,
+        exam: { slug: examInfo.examSlug, name: examInfo.examName, description: examInfo.description },
+        realtimePosts: [notice],
+        latestPosts: [notice],
+        latestNewsPosts: [notice],
+        source: "maintenance",
+      },
+      { headers: { "Cache-Control": "no-store" } }
+    );
+  }
 
   const boardMetaById = new Map<string, { slug: string; name: string }>();
   (boardRows as BoardRow[] | null | undefined)?.forEach((row) => {
