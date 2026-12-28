@@ -6,7 +6,7 @@ export default function ServiceNoticeBanner() {
   return (
     <div
       role="status"
-      style={{ background: "#fff4e5", color: "#7a4100", borderBottom: "1px solid #ffd8a8", padding: "10px 16px", textAlign: "center", fontSize: 14, lineHeight: 1.5 }}
+      style={{ background: "linear-gradient(90deg, #eef2ff, #f5f3ff)", color: "#3730a3", borderBottom: "1px solid #c7d2fe", padding: "12px 16px", textAlign: "center", fontSize: 14, fontWeight: 500, lineHeight: 1.6, wordBreak: "keep-all" }}
     >
       {SERVICE_NOTICE}
     </div>
