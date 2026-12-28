@@ -1,4 +1,7 @@
 // 기출문제 탭: upload-past-exams.mjs가 Storage(past-exams)에 올린 index.json을 읽는다.
+import { getSiteUrl } from "@/lib/siteUrl";
+import { storageProxyUrl } from "@/lib/storageProxy";
+
 export type PastExamFile = {
   year: number;
   school: string;
@@ -33,14 +36,15 @@ export async function loadPastExams(): Promise<PastExamFile[]> {
   }
 }
 
+// 파일은 Supabase 공개 주소 대신 합격판 /files/ 주소로 내보낸다(lib/storageProxy.ts).
 // 앱에서 PDF를 바로 열 때는 download 없이 연다.
 export function pastExamViewUrl(file: PastExamFile): string {
-  return `${storagePublicBase()}/${file.path}`;
+  return storageProxyUrl(getSiteUrl(), BUCKET, file.path);
 }
 
 // download 파라미터로 받을 때 한글 파일 이름이 그대로 저장되게 한다.
 export function pastExamDownloadUrl(file: PastExamFile): string {
-  return `${storagePublicBase()}/${file.path}?download=${encodeURIComponent(file.filename)}`;
+  return storageProxyUrl(getSiteUrl(), BUCKET, file.path, file.filename);
 }
 
 // "정답" → 정답, "정답(영어)" → 영어 정답, "해설" → 해설. 정답이 해설보다 앞에 온다.

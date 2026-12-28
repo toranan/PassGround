@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist_Mono, Noto_Sans_KR, Noto_Serif_KR } from "next/font/google";
 import "./globals.css";
 import FirebaseAnalytics from "@/components/FirebaseAnalytics";
+import ServiceNoticeBanner from "@/components/ServiceNoticeBanner";
 import { getSiteUrlObject } from "@/lib/siteUrl";
 
 const geistMono = Geist_Mono({
@@ -52,6 +53,7 @@ export default function RootLayout({
       <body
         className={`${notoSans.variable} ${notoSerif.variable} ${geistMono.variable} antialiased`}
       >
+        <ServiceNoticeBanner />
         {children}
         <FirebaseAnalytics />
       </body>

@@ -1,6 +1,8 @@
 import { NextResponse } from "next/server";
 import { getBearerToken, getUserByAccessToken, isAdminUser } from "@/lib/authServer";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
+import { getSiteUrl } from "@/lib/siteUrl";
+import { storageProxyUrl } from "@/lib/storageProxy";
 
 async function ensureAdmin(request: Request) {
   const token = getBearerToken(request);
@@ -123,15 +125,14 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: error?.message || "업로드 URL 발급에 실패했습니다." }, { status: 400 });
   }
 
-  const { data: publicUrlData } = admin.storage.from("attachments").getPublicUrl(path);
-
   return NextResponse.json({
     ok: true,
     bucket: "attachments",
     path,
     signedUrl: data.signedUrl,
     token: data.token,
-    publicUrl: publicUrlData.publicUrl,
+    // 공지 본문에는 Supabase 공개 주소 대신 합격판 주소를 넣는다(lib/storageProxy.ts).
+    publicUrl: storageProxyUrl(getSiteUrl(), "attachments", path),
     filename,
     mimeType,
   });

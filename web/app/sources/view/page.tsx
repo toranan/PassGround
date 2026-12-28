@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { SourcePdfViewer } from "@/components/SourcePdfViewer";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
-import { loadSourcePdfPaths, sourcePdfPublicUrl } from "@/lib/sourcePdfs";
+import { loadSourcePdfPaths, sourcePdfUrl } from "@/lib/sourcePdfs";
 
 export const dynamic = "force-dynamic";
 
@@ -33,7 +33,7 @@ export default async function SourceViewPage({
 
   return (
     <SourcePdfViewer
-      pdfUrl={sourcePdfPublicUrl(admin, path)}
+      pdfUrl={sourcePdfUrl(path)}
       title={document.title}
       initialPage={pageNumber}
       highlights={highlights}
