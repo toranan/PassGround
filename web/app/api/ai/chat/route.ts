@@ -45,6 +45,7 @@ import { loadSourcePdfPaths } from "@/lib/sourcePdfs";
 import { EVIDENCE_ANSWER_POLICY, formatEvidenceContext, type EvidenceInput } from "@/lib/knowledgeEvidence";
 import { COUNSELING_ANSWER_POLICY, COUNSELING_FALLBACK } from "@/lib/counselingPolicy";
 import { asksAdmissionFacts, smalltalkReply } from "@/lib/chatRoutingPolicy";
+import { MAINTENANCE_MESSAGE } from "@/lib/supabaseFetch";
 import {
   buildMockExamCoachingPrompts,
   isMockExamCounselingQuestion,
@@ -1350,7 +1351,7 @@ async function runChatWorkflow(params: {
         answerLength: 0,
         errorMessage: matchError.message,
       });
-      throw new ChatHttpError(400, matchError.message);
+      throw new ChatHttpError(matchError.message === MAINTENANCE_MESSAGE ? 503 : 400, matchError.message);
     }
 
     const yearToken = String(cutoff.year);
