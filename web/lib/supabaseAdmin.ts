@@ -1,4 +1,5 @@
 import { createClient } from "@supabase/supabase-js";
+import { supabaseFetch } from "@/lib/supabaseFetch";
 
 export function getSupabaseAdmin() {
   const url = process.env.SUPABASE_URL;
@@ -14,5 +15,6 @@ export function getSupabaseAdmin() {
       persistSession: false,
       detectSessionInUrl: false,
     },
+    global: { fetch: supabaseFetch },
   });
 }

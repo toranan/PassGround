@@ -1,4 +1,5 @@
 import { createClient } from "@supabase/supabase-js";
+import { supabaseFetch } from "@/lib/supabaseFetch";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
 
 export type AuthenticatedUser = {
@@ -19,6 +20,7 @@ function getSupabaseAnonClient() {
       persistSession: false,
       detectSessionInUrl: false,
     },
+    global: { fetch: supabaseFetch },
   });
 }
 
