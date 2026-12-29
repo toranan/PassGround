@@ -1,0 +1,9 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Robots-Tag: noindex, nofollow
+/past-exams/download/*
+  Content-Disposition: attachment
+/past-exams/20*
+  Cache-Control: public, max-age=31536000, immutable
+/past-exams/download/*
+  Cache-Control: public, max-age=31536000, immutable
