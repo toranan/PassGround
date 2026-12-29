@@ -22,6 +22,12 @@ const FILE_KINDS: Record<string, StorageFileKind> = {
   hwp: { contentType: "application/x-hwp", inline: false },
   hwpx: { contentType: "application/octet-stream", inline: false },
   zip: { contentType: "application/zip", inline: false },
+  doc: { contentType: "application/msword", inline: false },
+  docx: { contentType: "application/vnd.openxmlformats-officedocument.wordprocessingml.document", inline: false },
+  xls: { contentType: "application/vnd.ms-excel", inline: false },
+  xlsx: { contentType: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", inline: false },
+  ppt: { contentType: "application/vnd.ms-powerpoint", inline: false },
+  pptx: { contentType: "application/vnd.openxmlformats-officedocument.presentationml.presentation", inline: false },
 };
 
 // attachments는 게시글 첨부(posts/)만 내보낸다. 인증 서류(verification/)와 지식 PDF(knowledge/)는 제외.
@@ -37,7 +43,8 @@ function isProxiedBucket(bucket: string): bucket is ProxiedBucket {
 export function storageFileKind(bucket: string, path: string): StorageFileKind | null {
   if (!isProxiedBucket(bucket) || !ALLOWED_PREFIX[bucket].test(path)) return null;
   const segments = path.split("/");
-  if (segments.some((segment) => segment === "" || segment === "." || segment === "..")) return null;
+  if (segments.some((segment) => !segment || segment === "." || segment === ".." ||
+    [...segment].some((character) => character.charCodeAt(0) < 32 || character === "\\"))) return null;
   const ext = segments[segments.length - 1].split(".").pop()?.toLowerCase() ?? "";
   return FILE_KINDS[ext] ?? null;
 }
@@ -72,7 +79,9 @@ export function toStorageProxyUrl(url: string, supabaseUrl: string, siteUrl: str
   const bucket = match[1];
   let path: string;
   try {
-    path = match[2].split("/").map(decodeURIComponent).join("/");
+    const segments = match[2].split("/").map(decodeURIComponent);
+    if (segments.some((segment) => segment.includes("/"))) return url;
+    path = segments.join("/");
   } catch {
     return url;
   }

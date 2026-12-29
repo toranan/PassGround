@@ -1,3 +1,4 @@
+import { getPublicFileOrigin, isolatedPublicFileUrl } from "@/lib/publicFileOrigin";
 import { storageFileKind } from "@/lib/storageProxy";
 
 // 공지 첨부·기출 파일을 합격판 주소로 내보낸다(배경은 lib/storageProxy.ts).
@@ -22,6 +23,23 @@ async function serve(request: Request, context: Context, method: "GET" | "HEAD")
   const path = segments.join("/");
   const kind = storageFileKind(bucket, path);
   if (!kind) return notFound();
+
+  // 기출 파일은 대역폭 제한이 없는 정적 호스트(Cloudflare)에서 내려받는다. Supabase를 거치지 않는다.
+  if (bucket === "past-exams") {
+    try {
+      const origin = getPublicFileOrigin();
+      const download = new URL(request.url).searchParams.get("download") ?? undefined;
+      const target = origin && isolatedPublicFileUrl(origin, bucket, path, download);
+      if (target) {
+        return new Response(null, {
+          status: 307,
+          headers: { Location: target, "Cache-Control": "public, max-age=60, s-maxage=300", "X-Robots-Tag": "noindex, nofollow" },
+        });
+      }
+    } catch {
+      // 설정이 잘못되면 아래의 Supabase 경로로 처리한다.
+    }
+  }
 
   const supabaseUrl = String(process.env.SUPABASE_URL || "").replace(/\/+$/, "");
   const serviceKey = String(process.env.SUPABASE_SERVICE_ROLE_KEY || "");

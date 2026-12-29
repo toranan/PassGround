@@ -1,6 +1,7 @@
-// 기출문제 탭: upload-past-exams.mjs가 Storage(past-exams)에 올린 index.json을 읽는다.
+// 기출문제 목록은 정적 호스트에 배포한 index.json에서 읽는다.
 import { getSiteUrl } from "@/lib/siteUrl";
 import { storageProxyUrl } from "@/lib/storageProxy";
+import { getPublicFileOrigin, isolatedPublicFileUrl } from "@/lib/publicFileOrigin";
 
 export type PastExamFile = {
   year: number;
@@ -20,14 +21,12 @@ export type PastExamSchool = { school: string; years: Array<{ year: number; rows
 
 const BUCKET = "past-exams";
 
-function storagePublicBase(): string {
-  const url = String(process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || "").trim().replace(/\/$/, "");
-  return `${url}/storage/v1/object/public/${BUCKET}`;
-}
-
 export async function loadPastExams(): Promise<PastExamFile[]> {
   try {
-    const response = await fetch(`${storagePublicBase()}/index.json`, { next: { revalidate: 300 } });
+    const origin = getPublicFileOrigin();
+    const url = origin && isolatedPublicFileUrl(origin, BUCKET, "index.json");
+    if (!url) return [];
+    const response = await fetch(url, { redirect: "error", next: { revalidate: 300 } });
     if (!response.ok) return [];
     const data = (await response.json()) as { items?: PastExamFile[] };
     return Array.isArray(data.items) ? data.items : [];

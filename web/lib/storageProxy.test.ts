@@ -2,10 +2,22 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 // @ts-expect-error Node's native TypeScript test runner requires the explicit extension.
 import { isBlockedFileFetcher, rewriteStorageUrls, storageFileKind, storageProxyPath, toStorageProxyUrl } from "./storageProxy.ts";
+// @ts-expect-error Node's native TypeScript test runner requires the explicit extension.
+import { getPublicFileOrigin, isolatedPublicFileUrl } from "./publicFileOrigin.ts";
 
 const supabase = "https://abc.supabase.co";
 const site = "https://pass-ground.vercel.app";
 const pdf = `${supabase}/storage/v1/object/public/attachments/posts/1796970182535-nths1d55.pdf`;
+
+test("격리된 공개 파일은 허용한 경로에서만 별도 정적 사이트로 보내고 다운로드 파일명을 보존한다", () => {
+  const origin = getPublicFileOrigin("https://example.pages.dev/", supabase)!;
+  assert.equal(isolatedPublicFileUrl(origin, "past-exams", "2025/1.pdf", "문제.pdf"),
+    "https://example.pages.dev/past-exams/download/2025/1.pdf/%EB%AC%B8%EC%A0%9C.pdf");
+  assert.equal(isolatedPublicFileUrl(origin, "attachments", "verification/private.png"), null);
+  assert.equal(isolatedPublicFileUrl(origin, "attachments", "posts/../verification/private.png"), null);
+  assert.throws(() => getPublicFileOrigin("https://abc.supabase.co.", supabase));
+  assert.throws(() => getPublicFileOrigin("http://example.pages.dev", supabase));
+});
 
 test("공지 첨부 PDF 주소를 합격판 /files/ 주소로 바꾼다", () => {
   assert.equal(toStorageProxyUrl(pdf, supabase, site), `${site}/files/attachments/posts/1796970182535-nths1d55.pdf`);
