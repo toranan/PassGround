@@ -1,10 +1,10 @@
 import { getPublicFileOrigin, isolatedPublicFileUrl } from "@/lib/publicFileOrigin";
+import migratedPdfs from "@/data/public-post-pdfs.json";
 import { storageFileKind } from "@/lib/storageProxy";
 
-// 공지 첨부·기출 파일을 합격판 주소로 내보낸다(배경은 lib/storageProxy.ts).
-// Vercel CDN이 1년 캐시하므로 Supabase에서는 지역별 첫 요청 때만 받아 온다.
-// 막을 수집기는 proxy.ts가 캐시보다 먼저 거른다. CDN 캐시 한도(10MB)를 넘는 파일은 매번 Supabase에서 받는다.
-// authenticated 경로로 받아 두면 나중에 버킷을 비공개로 돌려도 그대로 동작한다.
+// 전환한 파일은 정적 호스트 장애나 설정 누락 때도 Storage로 우회하지 않는다.
+// 신규 공지와 이미지 등 이전 대상 밖의 첨부는 기존 업로드 경로를 유지한다.
+const publishedPdfs = new Set<string>(migratedPdfs);
 
 type Context = { params: Promise<{ bucket: string; path: string[] }> };
 
@@ -24,21 +24,24 @@ async function serve(request: Request, context: Context, method: "GET" | "HEAD")
   const kind = storageFileKind(bucket, path);
   if (!kind) return notFound();
 
-  // 기출 파일은 대역폭 제한이 없는 정적 호스트(Cloudflare)에서 내려받는다. Supabase를 거치지 않는다.
-  if (bucket === "past-exams") {
+  const migrated = bucket === "attachments" && process.env.PUBLIC_POST_PDFS !== "false" && publishedPdfs.has(path);
+  if (bucket === "past-exams" || migrated) {
+    let origin: string | null;
     try {
-      const origin = getPublicFileOrigin();
-      const download = new URL(request.url).searchParams.get("download") ?? undefined;
-      const target = origin && isolatedPublicFileUrl(origin, bucket, path, download);
-      if (target) {
-        return new Response(null, {
-          status: 307,
-          headers: { Location: target, "Cache-Control": "public, max-age=60, s-maxage=300", "X-Robots-Tag": "noindex, nofollow" },
-        });
-      }
+      origin = getPublicFileOrigin();
     } catch {
-      // 설정이 잘못되면 아래의 Supabase 경로로 처리한다.
+      origin = null;
     }
+    if (!origin) {
+      return new Response("Static files unavailable", { status: 503, headers: { "Cache-Control": "no-store" } });
+    }
+    const download = new URL(request.url).searchParams.get("download") ?? undefined;
+    const target = isolatedPublicFileUrl(origin, bucket, path, download);
+    if (!target) return notFound();
+    return new Response(null, {
+      status: 307,
+      headers: { Location: target, "Cache-Control": "public, max-age=60, s-maxage=300", "X-Robots-Tag": "noindex, nofollow" },
+    });
   }
 
   const supabaseUrl = String(process.env.SUPABASE_URL || "").replace(/\/+$/, "");

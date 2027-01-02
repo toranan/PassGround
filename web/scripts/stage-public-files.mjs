@@ -84,6 +84,10 @@ if (values.target === "vercel") {
         ],
       },
       {
+        source: "/attachments/posts/:path*",
+        headers: [{ key: "Access-Control-Allow-Origin", value: "*" }],
+      },
+      {
         source: "/past-exams/download/:path*",
         headers: [{ key: "Content-Disposition", value: "attachment" }],
       },
@@ -98,6 +102,8 @@ if (values.target === "vercel") {
     "/*",
     "  X-Content-Type-Options: nosniff",
     "  X-Robots-Tag: noindex, nofollow",
+    "/attachments/posts/*",
+    "  Access-Control-Allow-Origin: *",
     "/past-exams/download/*",
     "  Content-Disposition: attachment",
     "",

@@ -1,3 +1,4 @@
+import { preservePublicFileLinks } from "@/lib/portableStorageLinks";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -428,7 +429,7 @@ export default async function PostDetailPage({ params }: PostDetailPageProps) {
 
   const comments = commentsData;
   const viewCount = postData.view_count ?? 0;
-  const parsedContent = parsePostBodyAndResources(postData.content);
+  const parsedContent = parsePostBodyAndResources(preservePublicFileLinks(postData.content));
   const postVerificationBadge = verificationLabel(postVerificationLevel);
   const examSuffix = exam === "transfer" ? "편입 " : "";
 

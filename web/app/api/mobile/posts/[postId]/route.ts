@@ -1,3 +1,4 @@
+import { preservePublicFileLinks } from "@/lib/portableStorageLinks";
 import { NextResponse } from "next/server";
 import { COMMUNITY_BOARD_GROUPS, TRANSFER_MERGED_BOARD_SLUGS } from "@/lib/data";
 import { ENABLE_CPA, ENABLE_CPA_WRITE, SHOW_VERIFICATION_BADGES } from "@/lib/featureFlags";
@@ -413,7 +414,7 @@ export async function GET(
       post: {
         id: postData.id,
         title: postData.title,
-        content: postData.content,
+        content: preservePublicFileLinks(postData.content),
         authorName: postData.author_name ?? "익명",
         authorId: postData.author_id ?? null,
         verificationLevel: !SHOW_VERIFICATION_BADGES ? "none" :
