@@ -1,34 +1,8 @@
+import { ensureAttachmentsBucket } from "@/lib/attachmentsBucket";
 import { NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
 import { getSiteUrl } from "@/lib/siteUrl";
 import { storageProxyUrl } from "@/lib/storageProxy";
-
-async function ensureAttachmentsBucket(admin: ReturnType<typeof getSupabaseAdmin>): Promise<string | null> {
-  const { data: bucket, error: bucketError } = await admin.storage.getBucket("attachments");
-
-  if (bucketError) {
-    const message = bucketError.message || "";
-    const isNotFound = /not found|does not exist/i.test(message);
-    if (!isNotFound) {
-      return message || "attachments 버킷 조회에 실패했습니다.";
-    }
-
-    const { error: createError } = await admin.storage.createBucket("attachments", { public: true });
-    if (createError && !/already exists/i.test(createError.message || "")) {
-      return createError.message || "attachments 버킷 생성에 실패했습니다.";
-    }
-    return null;
-  }
-
-  if (bucket && bucket.public === false) {
-    const { error: updateError } = await admin.storage.updateBucket("attachments", { public: true });
-    if (updateError) {
-      return updateError.message || "attachments 버킷 공개 설정에 실패했습니다.";
-    }
-  }
-
-  return null;
-}
 
 export async function POST(request: Request) {
   try {
@@ -81,8 +55,10 @@ export async function POST(request: Request) {
     }
 
     const timestamp = Date.now();
-    const fileExt = file.name.split(".").pop() || "jpg";
-    const filename = `${timestamp}-${Math.random().toString(36).substring(7)}.${fileExt}`;
+    const fileExt = isVerification
+      ? ({ "image/jpeg":"jpg", "image/png":"png", "image/gif":"gif", "image/webp":"webp" }[file.type] || "jpg")
+      : ext || "bin";
+    const filename = `${timestamp}-${crypto.randomUUID()}.${fileExt}`;
     const folder = isVerification ? "verification" : "posts";
     const filepath = `${folder}/${filename}`;
 
@@ -99,7 +75,7 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: uploadError.message }, { status: 400 });
     }
 
-    // 게시글 첨부는 합격판 주소로(lib/storageProxy.ts). 인증 서류는 /files/로 내보내지 않으므로 기존 주소를 쓴다.
+    // 게시글 첨부는 합격판 주소로(lib/storageProxy.ts). 인증 서류는 저장 위치만 기록하고 관리자 조회 시 서명한다.
     const url = isVerification
       ? admin.storage.from("attachments").getPublicUrl(filepath).data.publicUrl
       : storageProxyUrl(getSiteUrl(), "attachments", filepath);

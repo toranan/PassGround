@@ -22,8 +22,8 @@ export default async function SourceViewPage({
 
   const admin = getSupabaseAdmin();
   const [paths, { data: document }] = await Promise.all([
-    loadSourcePdfPaths(admin),
-    admin.from("ai_source_documents").select("title,source_url,page_count").eq("sha256", doc).limit(1).maybeSingle(),
+    loadSourcePdfPaths([doc]),
+    admin.from("ai_source_documents").select("title,source_url,page_count").eq("sha256", doc).eq("exam_slug", "transfer").eq("lifecycle_status", "active").limit(1).maybeSingle(),
   ]);
   const path = paths.get(doc);
   if (!path || !document) notFound();

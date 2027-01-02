@@ -1065,7 +1065,7 @@ async function runLlmRouterWorkflow(params: {
       matchedContextCount = lookups.filter((item) => item.grounded).length + advice.length;
       knowledgeIds = [...advice.map((item) => item.id), ...result.mockExamReferenceIds];
       if (result.citations.length) {
-        const pdfPaths = await loadSourcePdfPaths(admin).catch(() => new Map<string, string>());
+        const pdfPaths = await loadSourcePdfPaths(result.citations.map(item => item.sha256)).catch(() => new Map<string, string>());
         citations = result.citations
           .filter((citation) => pdfPaths.has(citation.sha256))
           .map((citation) => ({

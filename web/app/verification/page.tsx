@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Navbar } from "@/components/Navbar";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -18,6 +18,7 @@ type User = {
 type UploadedEvidence = {
   url: string;
   filename: string;
+  previewUrl: string;
 };
 
 const transferTypes = [
@@ -39,6 +40,10 @@ export default function VerificationPage() {
   const [memo, setMemo] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [message, setMessage] = useState("");
+  const previewUrl = evidence?.previewUrl;
+  useEffect(() => {
+    if (previewUrl) return () => URL.revokeObjectURL(previewUrl);
+  }, [previewUrl]);
 
   const user: User | null = useMemo(() => {
     if (typeof window === "undefined") return null;
@@ -128,7 +133,7 @@ export default function VerificationPage() {
         return;
       }
 
-      setEvidence({ url: data.url, filename: data.filename || inputFile.name });
+      setEvidence({ url: data.url, filename: data.filename || inputFile.name, previewUrl: URL.createObjectURL(inputFile) });
       setMessage("합격증 이미지가 업로드되었습니다. 제출하면 운영진 검수 대기로 접수됩니다.");
     } catch {
       setMessage("이미지 업로드 중 오류가 발생했습니다.");
@@ -221,7 +226,7 @@ export default function VerificationPage() {
                     {evidence ? (
                       <div className="flex items-center gap-3">
                         <img
-                          src={evidence.url}
+                          src={evidence.previewUrl}
                           alt={evidence.filename}
                           className="h-16 w-16 rounded-md object-cover border"
                         />

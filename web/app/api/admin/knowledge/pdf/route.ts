@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { ENABLE_CPA } from "@/lib/featureFlags";
 import { getBearerToken, getUserByAccessToken, isAdminUser } from "@/lib/authServer";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
+import { ensureAttachmentsBucket } from "@/lib/attachmentsBucket";
 import { inferKnowledgeTags, mergeKnowledgeTags } from "@/lib/knowledgeTags";
 
 type Exam = "transfer" | "cpa";
@@ -63,32 +64,6 @@ async function ensureAdmin(request: Request) {
   return { ok: true as const, user };
 }
 
-async function ensureAttachmentsBucket(admin: ReturnType<typeof getSupabaseAdmin>): Promise<string | null> {
-  const { data: bucket, error: bucketError } = await admin.storage.getBucket("attachments");
-
-  if (bucketError) {
-    const message = bucketError.message || "";
-    const isNotFound = /not found|does not exist/i.test(message);
-    if (!isNotFound) {
-      return message || "attachments 버킷 조회에 실패했습니다.";
-    }
-
-    const { error: createError } = await admin.storage.createBucket("attachments", { public: true });
-    if (createError && !/already exists/i.test(createError.message || "")) {
-      return createError.message || "attachments 버킷 생성에 실패했습니다.";
-    }
-    return null;
-  }
-
-  if (bucket && bucket.public === false) {
-    const { error: updateError } = await admin.storage.updateBucket("attachments", { public: true });
-    if (updateError) {
-      return updateError.message || "attachments 버킷 공개 설정에 실패했습니다.";
-    }
-  }
-
-  return null;
-}
 
 export async function POST(request: Request) {
   const auth = await ensureAdmin(request);
@@ -176,7 +151,7 @@ export async function POST(request: Request) {
 
   return NextResponse.json({
     ok: true,
-    pdfUrl,
+    pdfUrl: (await admin.storage.from("attachments").createSignedUrl(filepath, 900)).data?.signedUrl,
     draft: inserted,
   });
 }

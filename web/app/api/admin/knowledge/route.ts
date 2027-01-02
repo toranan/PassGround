@@ -217,7 +217,24 @@ async function loadKnowledge(exam: Exam) {
     return { error: error.message };
   }
 
-  const mapped = ((data as KnowledgeRow[] | null) ?? []).map((row) => ({
+  const rows = (data as KnowledgeRow[] | null) ?? [];
+  const prefix = admin.storage.from("attachments").getPublicUrl("knowledge/").data.publicUrl;
+  const paths = rows.map(row => {
+    const url = row.raw_input?.match(/^PDF URL: (\S+)$/m)?.[1];
+    if (!url?.startsWith(prefix)) return null;
+    const suffix = url.slice(prefix.length);
+    return /^(transfer|cpa)\/[a-zA-Z0-9_.-]+\.pdf$/i.test(suffix) ? "knowledge/" + suffix : null;
+  });
+  const toSign = [...new Set(paths.filter((p): p is string => !!p))];
+  const links = new Map<string, string>();
+  if (toSign.length) {
+    const { data: signed } = await admin.storage.from("attachments").createSignedUrls(toSign, 900);
+    for (const item of signed ?? []) {
+      if (!item.error && item.path && item.signedUrl) links.set(item.path, item.signedUrl);
+    }
+  }
+  const mapped = rows.map((row, index) => ({
+    privatePdf: links.get(paths[index] ?? ""),
     id: row.id,
     examSlug: row.exam_slug,
     rawInput: row.raw_input ?? "",
@@ -250,7 +267,7 @@ export async function GET(request: Request) {
     return NextResponse.json({ error: result.error }, { status: 400 });
   }
 
-  return NextResponse.json({ ok: true, ...result });
+  return NextResponse.json({ ok: true, ...result }, { headers: { "Cache-Control": "private, no-store" } });
 }
 
 export async function POST(request: Request) {

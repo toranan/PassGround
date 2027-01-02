@@ -5,6 +5,7 @@ import { ENABLE_CPA } from "@/lib/featureFlags";
 import { getBearerToken, getUserByAccessToken, isAdminUser } from "@/lib/authServer";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
 import { buildNewsContent, normalizeHttpUrl, parseNewsContent, type NewsAttachment } from "@/lib/newsResources";
+import { preservePublicFileLinks } from "@/lib/portableStorageLinks";
 
 type Exam = "transfer" | "cpa";
 
@@ -115,7 +116,7 @@ async function loadNews(boardId: string) {
 
   return {
     news: (data as NewsRow[] | null | undefined)?.map((item) => {
-      const parsedContent = parseNewsContent(item.content);
+      const parsedContent = parseNewsContent(preservePublicFileLinks(item.content));
       return {
         id: item.id,
         title: item.title,

@@ -89,6 +89,7 @@ type UploadedAsset = {
 };
 
 type KnowledgeItem = {
+  privatePdf?: string;
   id: string;
   examSlug: string;
   rawInput: string;
@@ -1077,7 +1078,7 @@ export default function AdminPage() {
       return;
     }
 
-    let token = await resolveUsableAccessToken();
+    const token = await resolveUsableAccessToken();
     if (!token) {
       setMessage("로그인 후 다시 시도해줘.");
       return;
@@ -1086,35 +1087,20 @@ export default function AdminPage() {
     setUploadingNewsAttachment(true);
     setMessage("");
     try {
-      let signRes = await fetch("/api/admin/news/upload-url", {
+      const pdf = file.type === "application/pdf" || /\.pdf$/i.test(file.name);
+      const sha256 = pdf
+        ? Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256", await file.arrayBuffer())),
+            byte => byte.toString(16).padStart(2, "0")).join("")
+        : undefined;
+      const sign = (accessToken: string) => fetch("/api/admin/news/upload-url", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: `Bearer ${token}`,
-        },
-        body: JSON.stringify({
-          filename: file.name,
-          mimeType: file.type || "application/octet-stream",
-          size: file.size,
-        }),
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${accessToken}` },
+        body: JSON.stringify({ filename: file.name, mimeType: file.type || "application/octet-stream", size: file.size, sha256 }),
       });
+      let signRes = await sign(token);
       if (signRes.status === 401) {
         const refreshed = await refreshAccessTokenIfPossible();
-        if (refreshed) {
-          token = refreshed;
-          signRes = await fetch("/api/admin/news/upload-url", {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-              Authorization: `Bearer ${token}`,
-            },
-            body: JSON.stringify({
-              filename: file.name,
-              mimeType: file.type || "application/octet-stream",
-              size: file.size,
-            }),
-          });
-        }
+        if (refreshed) signRes = await sign(refreshed);
       }
       const signPayload = (await signRes.json().catch(() => null)) as
         | {
@@ -1144,12 +1130,14 @@ export default function AdminPage() {
       const uploadFormData = new FormData();
       uploadFormData.append("cacheControl", "3600");
       uploadFormData.append("", file);
+      const direct = signPayload.bucket === "notice-pdfs";
+      if (pdf !== direct) throw new Error("Unexpected upload destination");
       const uploadRes = await fetch(signPayload.signedUrl, {
         method: "PUT",
-        headers: {
-          "x-upsert": "false",
-        },
-        body: uploadFormData,
+        headers: direct
+          ? { "Content-Type": "application/pdf", Authorization: `Bearer ${signPayload.token}` }
+          : { "x-upsert": "false" },
+        body: direct ? file : uploadFormData,
       });
       if (!uploadRes.ok) {
         const uploadText = await uploadRes.text().catch(() => "");
@@ -1157,6 +1145,24 @@ export default function AdminPage() {
         return;
       }
 
+      if (direct) {
+        setMessage("PDF를 저장했어요. 열람 가능 여부를 확인하고 있어요.");
+        let ready = false;
+        for (const delay of [0, 1500, 3000, 5000, 10000, 15000, 15000, 15000]) {
+          await new Promise(resolve => setTimeout(resolve, delay));
+          const probe = await fetch(signPayload.publicUrl, {
+            method: "HEAD", cache: "no-store", signal: AbortSignal.timeout(5000),
+          }).catch(() => null);
+          if (probe?.ok && probe.headers.get("content-type") === "application/pdf") {
+            ready = true;
+            break;
+          }
+        }
+        if (!ready) {
+          setMessage("PDF 저장 후 열람을 확인하지 못했어요. 잠시 뒤 같은 파일을 다시 선택해 주세요.");
+          return;
+        }
+      }
       setNewsAttachment({
         url: signPayload.publicUrl,
         filename: signPayload.filename || file.name,
@@ -2021,7 +2027,7 @@ export default function AdminPage() {
                       )}
                       <div>
                         <div className="flex flex-wrap gap-2">
-                          <Button onClick={handleSaveNews} disabled={submitting}>
+                          <Button onClick={handleSaveNews} disabled={submitting || uploadingNewsAttachment}>
                             {submitting
                               ? (editingNewsId ? "수정 저장 중..." : "저장 중...")
                               : (editingNewsId ? "최신뉴스 수정 저장" : "최신뉴스 업로드")}
@@ -2030,7 +2036,7 @@ export default function AdminPage() {
                             <Button
                               variant="outline"
                               onClick={handleCancelEditNews}
-                              disabled={submitting}
+                              disabled={submitting || uploadingNewsAttachment}
                             >
                               수정 취소
                             </Button>
@@ -2085,7 +2091,7 @@ export default function AdminPage() {
                                 size="sm"
                                 variant="outline"
                                 onClick={() => handleStartEditNews(item)}
-                                disabled={submitting}
+                                disabled={submitting || uploadingNewsAttachment}
                               >
                                 수정
                               </Button>
@@ -2518,6 +2524,9 @@ export default function AdminPage() {
                             <div className="text-xs text-muted-foreground">
                               생성일: {formatDateLabel(item.createdAt)}
                             </div>
+                            {item.privatePdf && (
+                              <a href={item.privatePdf} target="_blank" rel="noreferrer" className="text-sm underline">관리자 PDF 열기</a>
+                            )}
                             <textarea
                               className="min-h-[80px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm"
                               placeholder="원문(날것)"

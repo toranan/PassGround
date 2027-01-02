@@ -1,0 +1,8 @@
+name = "passground-notices"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "PDFS"
+id = "aec4e8d4a78b4412898ac61c494507fe"

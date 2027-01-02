@@ -1,3 +1,5 @@
+import { signNoticePdf } from "@/lib/noticePdf";
+import { ensureAttachmentsBucket } from "@/lib/attachmentsBucket";
 import { NextResponse } from "next/server";
 import { getBearerToken, getUserByAccessToken, isAdminUser } from "@/lib/authServer";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
@@ -23,33 +25,6 @@ async function ensureAdmin(request: Request) {
   }
 
   return { ok: true as const };
-}
-
-async function ensureAttachmentsBucket(admin: ReturnType<typeof getSupabaseAdmin>): Promise<string | null> {
-  const { data: bucket, error: bucketError } = await admin.storage.getBucket("attachments");
-
-  if (bucketError) {
-    const message = bucketError.message || "";
-    const isNotFound = /not found|does not exist/i.test(message);
-    if (!isNotFound) {
-      return message || "attachments 버킷 조회에 실패했습니다.";
-    }
-
-    const { error: createError } = await admin.storage.createBucket("attachments", { public: true });
-    if (createError && !/already exists/i.test(createError.message || "")) {
-      return createError.message || "attachments 버킷 생성에 실패했습니다.";
-    }
-    return null;
-  }
-
-  if (bucket && bucket.public === false) {
-    const { error: updateError } = await admin.storage.updateBucket("attachments", { public: true });
-    if (updateError) {
-      return updateError.message || "attachments 버킷 공개 설정에 실패했습니다.";
-    }
-  }
-
-  return null;
 }
 
 function normalizeFilename(name: unknown): string {
@@ -87,12 +62,26 @@ export async function POST(request: Request) {
   }
 
   const ext = filename.split(".").pop()?.toLowerCase() || "";
+  if (ext === "pdf" || mimeType === "application/pdf") {
+    const sha = typeof body.sha256 === "string" ? body.sha256 : "";
+    if (ext !== "pdf" || !/^[a-f0-9]{64}$/.test(sha) || size < 5) {
+      return NextResponse.json({ error: "새로고침 후 PDF 파일을 다시 선택해 주세요." }, { status: 400 });
+    }
+    const key = process.env.NOTICE_UPLOAD_KEY?.trim();
+    if (!key || key.length < 32) {
+      return NextResponse.json({ error: "공지 PDF 저장소가 설정되지 않았습니다." }, { status: 503 });
+    }
+    const upload = signNoticePdf(sha, size, key);
+    return NextResponse.json({
+      ok: true, bucket: "notice-pdfs", path: sha+".pdf", ...upload,
+      publicUrl: upload.signedUrl, filename, mimeType: "application/pdf",
+    }, { headers: { "Cache-Control": "no-store" } });
+  }
   const allowedTypes = new Set([
     "image/jpeg",
     "image/png",
     "image/gif",
     "image/webp",
-    "application/pdf",
     "application/msword",
     "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
     "application/vnd.ms-excel",

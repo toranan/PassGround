@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { getBearerToken, getUserByAccessToken, isAdminUser } from "@/lib/authServer";
 import { getSupabaseAdmin } from "@/lib/supabaseAdmin";
+import { verificationStoragePath } from "@/lib/portableStorageLinks";
 
 type ReviewStatus = "pending" | "approved" | "rejected";
 
@@ -63,7 +64,18 @@ async function toVerificationItems(
     });
   }
 
-  return rows.map((row) => {
+  const supabase = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || "";
+  const paths = rows.map((row) => verificationStoragePath(row.evidence_url, supabase));
+  const toSign = [...new Set(paths.filter((path): path is string => path !== null))];
+  const signedByPath = new Map<string, string>();
+  if (toSign.length) {
+    const { data } = await admin.storage.from("attachments").createSignedUrls(toSign, 15 * 60);
+    for (const signed of data ?? []) {
+      if (!signed.error && signed.path && signed.signedUrl) signedByPath.set(signed.path, signed.signedUrl);
+    }
+  }
+
+  return rows.map((row, index) => {
     const parsed = parseMemo(row.memo);
     const profile = row.profile_id ? profileById.get(row.profile_id) : undefined;
     return {
@@ -74,7 +86,7 @@ async function toVerificationItems(
       requesterName: row.requester_name,
       examSlug: row.exam_slug,
       verificationType: row.verification_type,
-      evidenceUrl: row.evidence_url,
+      evidenceUrl: signedByPath.get(paths[index] ?? "") ?? row.evidence_url,
       userMemo: parsed.userMemo,
       verifiedUniversity: parsed.verifiedUniversity,
       status: row.status,
@@ -173,7 +185,7 @@ export async function GET(request: Request) {
   return NextResponse.json({
     ok: true,
     items,
-  });
+  }, { headers: { "Cache-Control": "private, no-store" } });
 }
 
 export async function PATCH(request: Request) {
